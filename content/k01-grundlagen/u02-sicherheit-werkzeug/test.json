@@ -1,0 +1,121 @@
+{
+  "titel": "Abschlusstest: Sicher arbeiten & Werkzeug",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "auswahl",
+      "id": "t1",
+      "frage": "Was ist beim Anheben eines Autos die wichtigste Regel?",
+      "optionen": [
+        "Nie unter ein Auto, das nur auf dem Wagenheber steht",
+        "Immer zwei Wagenheber benutzen",
+        "Das Auto möglichst hoch anheben",
+        "Den Motor laufen lassen, damit die Bremse wirkt"
+      ],
+      "richtig": "Nie unter ein Auto, das nur auf dem Wagenheber steht",
+      "erklaerung": "Der Wagenheber hebt nur an. Zum Arbeiten unter dem Fahrzeug braucht man Unterstellböcke oder eine Hebebühne.",
+      "sicherheitshinweis": "Ein vom Wagenheber fallendes Auto kann tödlich sein."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t2",
+      "aussage": "Einen Unterlegkeil legt man an ein Rad, das beim Anheben auf dem Boden bleibt.",
+      "richtig": true,
+      "erklaerung": "Ein Keil an einem angehobenen Rad würde nichts bringen. Am besten legt man ihn diagonal gegenüber dem angehobenen Rad an."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "t3",
+      "frage": "In welcher Reihenfolge wird die Batterie ab- und wieder angeklemmt?",
+      "schritte": ["Minuspol abklemmen", "Pluspol abklemmen", "Pluspol anklemmen", "Minuspol anklemmen"],
+      "erklaerung": "Minus zuerst ab, Minus zuletzt dran. So kann ein Werkzeug am Pluspol keinen Kurzschluss über die Karosserie verursachen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t4",
+      "frage": "Der Motor ist heiß und du willst den Kühlmittelstand prüfen. Was tust du?",
+      "optionen": [
+        "Warten, bis der Motor abgekühlt ist, dann den Deckel langsam öffnen",
+        "Den Deckel schnell öffnen, damit der Druck entweicht",
+        "Kaltes Wasser über den Kühler gießen",
+        "Den Motor laufen lassen und den Deckel öffnen"
+      ],
+      "richtig": "Warten, bis der Motor abgekühlt ist, dann den Deckel langsam öffnen",
+      "erklaerung": "Heißes Kühlmittel steht unter Druck und kann herausschießen. Erst abkühlen lassen.",
+      "sicherheitshinweis": "Verbrühungsgefahr durch heißes Kühlmittel."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "t5",
+      "frage": "Welches Werkzeug passt zu welcher Beschreibung?",
+      "paare": [
+        { "links": "Ringschlüssel", "rechts": "umschließt den Schraubenkopf" },
+        { "links": "Knarre", "rechts": "dreht ohne Umsetzen" },
+        { "links": "Drehmomentschlüssel", "rechts": "zieht mit festem Wert an" },
+        { "links": "Unterstellbock", "rechts": "trägt das angehobene Auto" }
+      ],
+      "erklaerung": "Für jede Aufgabe das passende Werkzeug: Das schont Schrauben, Auto und dich selbst."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "t6",
+      "text": "Bei Rechtsgewinde gilt mit Blick auf den Schraubenkopf: rechts {{fest}}, links {{lose}}.",
+      "ablenker": ["locker", "stramm"],
+      "erklaerung": "Im Uhrzeigersinn festziehen, gegen den Uhrzeigersinn lösen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t7",
+      "aussage": "Der elektrische Kühlerlüfter kann auch nach dem Abstellen des Motors noch anlaufen.",
+      "richtig": true,
+      "erklaerung": "Bei vielen Autos läuft er nach, um den heißen Motor weiter zu kühlen. Halte deshalb Hände und Kleidung fern."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t8",
+      "frage": "Welches Gas im Abgas ist unsichtbar, geruchlos und kann tödlich sein?",
+      "optionen": ["Kohlenmonoxid (CO)", "Sauerstoff (O₂)", "Stickstoff (N₂)", "Wasserdampf (H₂O)"],
+      "richtig": "Kohlenmonoxid (CO)",
+      "erklaerung": "Kohlenmonoxid verhindert, dass das Blut Sauerstoff transportiert. Motoren deshalb nie in geschlossenen Räumen laufen lassen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t9",
+      "aussage": "Radschrauben zieht man mit dem Drehmomentschlüssel auf den Wert an, den der Hersteller vorgibt.",
+      "richtig": true,
+      "erklaerung": "Das Anzugsmoment ist fahrzeugspezifisch. Es steht in der Betriebsanleitung."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t10",
+      "frage": "Eine Schraube sitzt sehr fest. Welcher Schlüssel ist am besten geeignet?",
+      "optionen": ["Ringschlüssel", "Maulschlüssel", "Drehmomentschlüssel", "Rohrzange"],
+      "richtig": "Ringschlüssel",
+      "erklaerung": "Der Ringschlüssel umschließt den Schraubenkopf und rutscht am wenigsten ab. Den Drehmomentschlüssel nutzt man zum Festziehen, nicht zum Lösen.",
+      "erklaerungen_falsch": {
+        "Drehmomentschlüssel": "Ein Drehmomentschlüssel ist ein Messwerkzeug zum Festziehen. Beim Lösen festsitzender Schrauben kann er Schaden nehmen."
+      }
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "t11",
+      "frage": "Radwechsel: Bring die Schritte in die richtige Reihenfolge.",
+      "schritte": [
+        "Radschrauben am Boden anlösen",
+        "Fahrzeug sicher anheben",
+        "Rad tauschen, Schrauben über Kreuz handfest anziehen",
+        "Fahrzeug ablassen",
+        "Mit Drehmomentschlüssel über Kreuz festziehen"
+      ],
+      "erklaerung": "Lösen und Festziehen am Boden, Rad tauschen in der Luft. Nach etwa 50 km die Radschrauben nochmals prüfen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t12",
+      "aussage": "Kleine Mengen Altöl darf man gut verpackt in den Hausmüll geben.",
+      "richtig": false,
+      "erklaerung": "Altöl gehört zu einer Annahmestelle. Händler, die Motoröl verkaufen, nehmen es bis zur gekauften Menge kostenlos zurück."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "titel": "Fahrzeug sicher anheben",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Der Wagenheber ist nur zum Anheben da",
+      "text": "Ein Wagenheber hebt das Auto an, zum Beispiel für einen Radwechsel. **Tragen** soll er es nicht: Er kann kippen, wegrutschen oder nachgeben.\n\nWer unter dem Auto arbeiten will, setzt es auf passende **Unterstellböcke** ab, die für das Gewicht zugelassen sind, oder nutzt eine **Hebebühne**.",
+      "sicherheitshinweis": "Niemals unter ein Fahrzeug legen oder greifen, das nur auf einem Wagenheber steht – auch nicht „nur kurz“. Ein herabfallendes Auto kann tödlich sein."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "Du willst unter dein Auto schauen. Was ist sicher?",
+      "optionen": [
+        "Anheben und auf passende Unterstellböcke absetzen",
+        "Mit dem Bordwagenheber anheben – für kurze Zeit reicht das",
+        "Anheben und auf Ziegelsteine stellen",
+        "Mit zwei Wagenhebern gleichzeitig anheben"
+      ],
+      "richtig": "Anheben und auf passende Unterstellböcke absetzen",
+      "erklaerung": "Unterstellböcke sind dafür gebaut, ein Fahrzeug stabil zu **tragen**. Der Wagenheber dient nur zum Anheben und Absenken.",
+      "erklaerungen_falsch": {
+        "Mit dem Bordwagenheber anheben – für kurze Zeit reicht das": "Ein Wagenheber kann jederzeit kippen oder nachgeben – auch in den ersten Sekunden.",
+        "Anheben und auf Ziegelsteine stellen": "Ziegel und Hohlblocksteine können unter Last plötzlich brechen. Das ist eine bekannte Unfallursache.",
+        "Mit zwei Wagenhebern gleichzeitig anheben": "Zwei Wagenheber sind nicht sicherer als einer. Beide können kippen."
+      },
+      "sicherheitshinweis": "Arbeiten unter dem Fahrzeug nur, wenn es sicher auf Unterstellböcken oder einer Hebebühne steht."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "Für einen kurzen Blick unter das Auto genügt der Wagenheber.",
+      "richtig": false,
+      "erklaerung": "Ein Unfall dauert nur einen Moment, egal wie kurz du drunter bist. Auch für einen kurzen Blick gilt: Fahrzeug sicher abstützen oder gar nicht drunter.",
+      "sicherheitshinweis": "Kein Körperteil unter ein Fahrzeug, das nur auf dem Wagenheber steht."
+    },
+    {
+      "typ": "info",
+      "titel": "Vor dem Anheben: sichern",
+      "text": "1. **Fester, ebener Untergrund** – kein Gefälle, kein Kies, kein Rasen.\n2. **Feststellbremse** anziehen und einen **Gang** einlegen (Automatik: **P**).\n3. **Unterlegkeil** an ein Rad legen, das am Boden bleibt, am besten diagonal gegenüber dem angehobenen Rad.\n4. Mitfahrer aussteigen lassen."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a3",
+      "frage": "Bring die Schritte zum sicheren Anheben in die richtige Reihenfolge.",
+      "schritte": [
+        "Auto auf festem, ebenem Untergrund abstellen",
+        "Feststellbremse, Gang bzw. P und Unterlegkeil",
+        "Aufnahmepunkt in der Betriebsanleitung nachsehen",
+        "Wagenheber am Aufnahmepunkt ansetzen",
+        "Fahrzeug anheben"
+      ],
+      "erklaerung": "Erst wird das Auto gegen Wegrollen gesichert, dann angehoben. Ein Auto, das beim Anheben ins Rollen kommt, kann vom Wagenheber fallen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a4",
+      "aussage": "Bei einem Auto mit Automatikgetriebe sollte vor dem Anheben die Stellung P eingelegt sein.",
+      "richtig": true,
+      "erklaerung": "**P** (Parken) sperrt das Getriebe mechanisch. Zusammen mit Feststellbremse und Unterlegkeil kann das Auto so nicht wegrollen."
+    },
+    {
+      "typ": "info",
+      "titel": "Die richtigen Aufnahmepunkte",
+      "text": "Den Wagenheber nur an den **vom Hersteller vorgesehenen Aufnahmepunkten** ansetzen. Wo sie sind, steht in der Betriebsanleitung. Oft sind sie am Schweller unter den Türen markiert, z. B. durch kleine Kerben oder Pfeile.\n\nAn anderen Stellen kann sich das Blech verbiegen, oder das Auto rutscht ab. Der mitgelieferte Bordwagenheber ist meist nur für den Radwechsel gedacht."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Wo setzt man den Wagenheber an?",
+      "optionen": [
+        "An den vom Hersteller vorgesehenen Aufnahmepunkten",
+        "An der Ölwanne, weil sie stabil ist",
+        "An einer beliebigen Stelle am Unterboden",
+        "Am Auspuff"
+      ],
+      "richtig": "An den vom Hersteller vorgesehenen Aufnahmepunkten",
+      "erklaerung": "Nur die Aufnahmepunkte sind dafür gebaut, das Gewicht des Autos punktuell aufzunehmen.",
+      "erklaerungen_falsch": {
+        "An der Ölwanne, weil sie stabil ist": "Die Ölwanne kann sich verbiegen oder reißen. Dann läuft Öl aus, und der Motor kann Schaden nehmen."
+      }
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a6",
+      "text": "Ein Wagenheber dient nur zum {{Anheben}}. Zum Arbeiten unter dem Fahrzeug braucht man {{Unterstellböcke}} oder eine Hebebühne.",
+      "ablenker": ["Abstützen", "Ziegelsteine"],
+      "erklaerung": "Anheben und Abstützen sind zwei verschiedene Aufgaben mit verschiedenen Werkzeugen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a7",
+      "frage": "Wozu dient ein Unterlegkeil?",
+      "optionen": [
+        "Er verhindert, dass das Fahrzeug wegrollt.",
+        "Er hebt das Auto ein Stück an.",
+        "Er ersetzt die Feststellbremse.",
+        "Er schützt den Reifen vor Schmutz."
+      ],
+      "richtig": "Er verhindert, dass das Fahrzeug wegrollt.",
+      "erklaerung": "Wird eine Achse angehoben, hält die Feststellbremse oft nur noch an den Rädern, die am Boden bleiben. Der Keil ist eine zusätzliche Sicherung.",
+      "erklaerungen_falsch": {
+        "Er ersetzt die Feststellbremse.": "Er **ergänzt** sie. Feststellbremse, Gang bzw. P und Keil zusammen sichern das Auto."
+      }
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a8",
+      "frage": "Was hat welche Aufgabe?",
+      "paare": [
+        { "links": "Wagenheber", "rechts": "nur zum Anheben" },
+        { "links": "Unterstellbock", "rechts": "trägt das Auto sicher" },
+        { "links": "Unterlegkeil", "rechts": "verhindert Wegrollen" },
+        { "links": "Aufnahmepunkt", "rechts": "vorgesehene Ansatzstelle" }
+      ],
+      "erklaerung": "Mit diesen vier Begriffen kannst du jede Anleitung zum Anheben verstehen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a9",
+      "aussage": "Weicher Boden wie Rasen oder Kies ist zum Anheben gut geeignet, weil er nachgibt.",
+      "richtig": false,
+      "erklaerung": "Gerade weil er nachgibt, ist er gefährlich: Der Wagenheber kann einsinken oder schief stehen und kippen. Man braucht **festen, ebenen** Untergrund."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Unit",
+  "type": "object",
+  "required": ["titel", "quellen", "lektionen"],
+  "additionalProperties": false,
+  "properties": {
+    "titel": { "type": "string" },
+    "beschreibung": { "type": "string" },
+    "quellen": { "type": "string", "description": "Auf welchem Wissensstand / welcher Art Quelle die Unit basiert." },
+    "gegenpruefen": { "type": "array", "items": { "type": "string" }, "description": "Konkrete Punkte zum Gegenprüfen." },
+    "lektionen": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Dateinamen der Lektionen ohne .json, in Reihenfolge. test.json wird automatisch angehängt."
+    },
+    "hinweis_autor": { "type": "string" }
+  }
+}

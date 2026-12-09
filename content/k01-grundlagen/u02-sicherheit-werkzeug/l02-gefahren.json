@@ -1,0 +1,147 @@
+{
+  "titel": "Gefahren am Auto",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Heiß und in Bewegung",
+      "text": "Motor, Auspuff und Kühler bleiben auch lange nach dem Abstellen sehr heiß.\n\nDer elektrische **Kühlerlüfter** kann bei vielen Autos auch nach dem Abstellen nachlaufen oder plötzlich anspringen. Halte Hände, Haare und Kleidung fern.\n\nBei laufendem Motor nie in Riemen oder andere drehende Teile greifen. Schmuck ablegen, lange Haare zusammenbinden, keine weite Kleidung tragen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a1",
+      "aussage": "Wenn die Zündung aus ist, kann der elektrische Kühlerlüfter nicht anlaufen.",
+      "richtig": false,
+      "erklaerung": "Bei vielen Fahrzeugen läuft der Lüfter nach dem Abstellen nach, um den heißen Motor weiter zu kühlen. Er kann dabei auch plötzlich anspringen.",
+      "sicherheitshinweis": "Bei warmem Motor Finger weg vom Lüfterbereich – auch bei ausgeschalteter Zündung."
+    },
+    {
+      "typ": "info",
+      "titel": "Das Kühlsystem steht unter Druck",
+      "text": "Bei warmem Motor steht das Kühlsystem unter **Überdruck**. Dadurch kann das Kühlmittel heißer als 100 °C werden, ohne zu kochen.\n\nÖffnet man den Deckel des Ausgleichsbehälters bei heißem Motor, kann heißes Kühlmittel herausschießen.",
+      "sicherheitshinweis": "Kühlmittel-Deckel nur bei abgekühltem Motor öffnen. Verbrühungsgefahr!"
+    },
+    {
+      "typ": "auswahl",
+      "id": "a2",
+      "frage": "Warum darf man den Kühlmittel-Deckel bei heißem Motor nicht öffnen?",
+      "optionen": [
+        "Das System steht unter Druck, heißes Kühlmittel kann herausspritzen.",
+        "Sonst gelangt Luft in den Motor.",
+        "Das Kühlmittel würde sonst gefrieren.",
+        "Der Deckel geht nur mit Spezialwerkzeug auf."
+      ],
+      "richtig": "Das System steht unter Druck, heißes Kühlmittel kann herausspritzen.",
+      "erklaerung": "Sinkt der Druck schlagartig, kann das über 100 °C heiße Kühlmittel sofort aufkochen und herausschießen. Das kann schwere Verbrühungen verursachen.",
+      "sicherheitshinweis": "Erst abkühlen lassen, dann den Deckel langsam öffnen."
+    },
+    {
+      "typ": "info",
+      "titel": "Die Starterbatterie",
+      "text": "Beim Laden kann **Knallgas** entstehen, ein explosives Gemisch aus Wasserstoff und Sauerstoff. Also keine Funken, keine Flammen, nicht rauchen und gut lüften.\n\nBatteriesäure ist ätzend. Trag Schutzbrille und Handschuhe.\n\n**Abklemmen:** zuerst Minus, dann Plus. **Anklemmen:** zuerst Plus, dann Minus. Der Minuspol ist mit der Karosserie verbunden (Masse).",
+      "sicherheitshinweis": "Bei manchen Autos gehen beim Abklemmen Einstellungen verloren oder Systeme müssen neu angelernt werden. Vorher in die Betriebsanleitung schauen."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a3",
+      "frage": "Batterie abklemmen und wieder anklemmen: In welcher Reihenfolge?",
+      "schritte": [
+        "Minuspol abklemmen",
+        "Pluspol abklemmen",
+        "Arbeiten durchführen",
+        "Pluspol anklemmen",
+        "Minuspol anklemmen"
+      ],
+      "erklaerung": "Merksatz: **Minus zuerst ab, Minus zuletzt dran.** So ist die Verbindung zur Karosserie getrennt, während du am Pluspol mit Werkzeug hantierst."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a4",
+      "frage": "Warum klemmt man beim Abklemmen zuerst den Minuspol ab?",
+      "optionen": [
+        "Weil er mit der Karosserie verbunden ist. So verursacht ein Werkzeug am Pluspol keinen Kurzschluss, wenn es die Karosserie berührt.",
+        "Weil am Minuspol die höhere Spannung anliegt.",
+        "Weil die Batterie sonst ausläuft.",
+        "Das ist egal, beide Reihenfolgen sind gleich sicher."
+      ],
+      "richtig": "Weil er mit der Karosserie verbunden ist. So verursacht ein Werkzeug am Pluspol keinen Kurzschluss, wenn es die Karosserie berührt.",
+      "erklaerung": "Würdest du zuerst Plus lösen und der Schlüssel berührt dabei die Karosserie, schließt du die Batterie kurz. Dann fließen sehr hohe Ströme, es gibt Funken, das Werkzeug kann glühend heiß werden, und im schlimmsten Fall zündet Knallgas.",
+      "erklaerungen_falsch": {
+        "Das ist egal, beide Reihenfolgen sind gleich sicher.": "Nein. Mit der falschen Reihenfolge riskierst du einen Kurzschluss über die Karosserie."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a5",
+      "aussage": "Beim Laden einer Autobatterie kann ein explosives Gasgemisch entstehen.",
+      "richtig": true,
+      "erklaerung": "Beim Laden einer Blei-Säure-Batterie entsteht Wasserstoff. Zusammen mit Luftsauerstoff bildet er **Knallgas**, das schon ein kleiner Funke entzünden kann.",
+      "sicherheitshinweis": "Beim Laden gut lüften, Funken und offenes Feuer fernhalten."
+    },
+    {
+      "typ": "info",
+      "titel": "Abgase und Kraftstoff",
+      "text": "Abgase enthalten **Kohlenmonoxid (CO)**. Es ist unsichtbar, geruchlos und kann schon in geringer Menge tödlich sein. Lass den Motor nie in geschlossenen Räumen laufen.\n\n**Benzindämpfe** sind leicht entzündlich und schwerer als Luft. Sie sammeln sich deshalb am Boden und in Gruben.",
+      "sicherheitshinweis": "Beim Umgang mit Kraftstoff: kein Feuer, nicht rauchen, keine Funken, für gute Belüftung sorgen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a6",
+      "frage": "Warum darf man einen Motor nicht in einer geschlossenen Garage laufen lassen?",
+      "optionen": [
+        "Das Abgas enthält Kohlenmonoxid, das man weder sieht noch riecht und das tödlich sein kann.",
+        "Weil der Motor sonst überhitzt.",
+        "Weil das Garagentor Schaden nimmt.",
+        "Weil der Motor ohne Fahrtwind nicht genug Luft bekommt."
+      ],
+      "richtig": "Das Abgas enthält Kohlenmonoxid, das man weder sieht noch riecht und das tödlich sein kann.",
+      "erklaerung": "Kohlenmonoxid verhindert, dass das Blut Sauerstoff transportiert. Weil man es nicht bemerkt, sind Vergiftungen besonders tückisch.",
+      "sicherheitshinweis": "Motor nur im Freien oder mit einer geeigneten Abgasabsaugung laufen lassen."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a7",
+      "text": "Benzindämpfe sind leicht {{entzündlich}} und {{schwerer}} als Luft, deshalb sammeln sie sich am Boden.",
+      "ablenker": ["leichter", "ungefährlich"],
+      "erklaerung": "Deshalb sind Gruben und Kellerräume beim Umgang mit Kraftstoff besonders gefährlich: Die Dämpfe sammeln sich unten, und schon ein Funke kann sie entzünden."
+    },
+    {
+      "typ": "info",
+      "titel": "Altöl und andere Flüssigkeiten",
+      "text": "Altöl, Bremsflüssigkeit und Kühlmittel sind gesundheits- und umweltschädlich. Trag Handschuhe (z. B. aus Nitril), und gib die Flüssigkeiten nie in Abfluss, Boden oder Hausmüll.\n\nWer Motoröl verkauft, muss in Deutschland eine Annahmestelle für Altöl anbieten. Dort wird Altöl **bis zur gekauften Menge kostenlos** zurückgenommen, auch der Ölfilter. Heb den Kassenbon als Nachweis auf."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a8",
+      "frage": "Wohin mit dem Altöl nach einem Ölwechsel?",
+      "optionen": [
+        "Zu einer Altöl-Annahmestelle, z. B. beim Händler, der Motoröl verkauft",
+        "Mit viel Wasser in den Abfluss",
+        "In einer verschlossenen Flasche in den Hausmüll",
+        "Auf den Kompost, weil es biologisch abbaubar ist"
+      ],
+      "richtig": "Zu einer Altöl-Annahmestelle, z. B. beim Händler, der Motoröl verkauft",
+      "erklaerung": "Schon kleine Mengen Altöl können sehr viel Wasser verunreinigen. Händler, die Motoröl verkaufen, müssen Altöl bis zur verkauften Menge kostenlos annehmen (Altölverordnung)."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a9",
+      "frage": "Welche Gefahr passt zu welchem Stoff?",
+      "paare": [
+        { "links": "Kohlenmonoxid", "rechts": "geruchlos und giftig" },
+        { "links": "Batteriesäure", "rechts": "ätzend" },
+        { "links": "Benzindampf", "rechts": "leicht entzündlich" },
+        { "links": "heißes Kühlmittel", "rechts": "steht unter Druck" }
+      ],
+      "erklaerung": "Wer die Gefahr kennt, weiß auch, wie er sich schützt: lüften, Schutzbrille und Handschuhe tragen, Funken vermeiden, abkühlen lassen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a10",
+      "aussage": "Orangefarbene Leitungen in Hybrid- und Elektroautos darf man berühren, wenn die Zündung aus ist.",
+      "richtig": false,
+      "erklaerung": "Auch bei ausgeschalteter Zündung kann das Hochvolt-System unter Spannung stehen. Spannungsfrei schalten darf es nur eine Fachkraft mit Hochvolt-Qualifikation.",
+      "sicherheitshinweis": "Orangefarbene Hochvolt-Leitungen und -Bauteile niemals berühren, öffnen oder trennen. Lebensgefahr!"
+    }
+  ]
+}

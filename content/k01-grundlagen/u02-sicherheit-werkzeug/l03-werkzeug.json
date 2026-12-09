@@ -1,0 +1,117 @@
+{
+  "titel": "Grundwerkzeug",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Schraubenschlüssel",
+      "text": "**Maulschlüssel:** offen, greift an zwei Flächen des Schraubenkopfs. Er ist schnell angesetzt, rutscht aber leichter ab.\n\n**Ringschlüssel:** umschließt den Schraubenkopf ganz. Er sitzt sicherer und ist besser für festsitzende Schrauben.\n\n**Ring-Maul-Schlüssel:** an einem Ende Ring, am anderen Maul.\n\nDie Größe heißt **Schlüsselweite (SW)** und wird in Millimetern angegeben. SW 13 passt auf Schraubenköpfe mit 13 mm Abstand zwischen zwei gegenüberliegenden Flächen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "Welcher Schlüssel umschließt den Schraubenkopf ganz und rutscht deshalb am wenigsten ab?",
+      "optionen": ["Ringschlüssel", "Maulschlüssel", "Schraubendreher", "Rohrzange"],
+      "richtig": "Ringschlüssel",
+      "erklaerung": "Der Ringschlüssel greift rundum an allen Flächen. Für festsitzende Schrauben ist er deshalb die bessere Wahl als der Maulschlüssel.",
+      "erklaerungen_falsch": {
+        "Rohrzange": "Eine Zange beschädigt Schraubenköpfe leicht. Für Schrauben ist sie nur ein Notbehelf."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "SW 13 bedeutet: Der Schlüssel passt auf Schraubenköpfe mit 13 mm Abstand zwischen zwei gegenüberliegenden Flächen.",
+      "richtig": true,
+      "erklaerung": "Die Schlüsselweite misst den Abstand zwischen zwei **parallelen Flächen**, nicht den Gewindedurchmesser der Schraube. Eine Schraube mit SW 13 hat z. B. oft ein M8-Gewinde."
+    },
+    {
+      "typ": "info",
+      "titel": "Knarre und Nüsse",
+      "text": "Eine **Knarre** (auch Ratsche) dreht in eine Richtung und läuft in der anderen frei. So musst du den Schlüssel nicht nach jeder Teildrehung neu ansetzen. Ein kleiner Hebel schaltet die Richtung um.\n\nAuf die Knarre steckt man **Nüsse** in verschiedenen Größen. **Sechskant-Nüsse** greifen an den Flächen des Schraubenkopfs und runden ihn seltener ab als Zwölfkant-Nüsse."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a3",
+      "frage": "Warum sind Sechskant-Nüsse für festsitzende Schrauben meist besser als Zwölfkant-Nüsse?",
+      "optionen": [
+        "Sie greifen großflächiger an den Flächen und runden den Kopf seltener ab.",
+        "Sie passen auf mehr verschiedene Schraubengrößen.",
+        "Sie sind immer aus härterem Stahl.",
+        "Sie drehen automatisch in die richtige Richtung."
+      ],
+      "richtig": "Sie greifen großflächiger an den Flächen und runden den Kopf seltener ab.",
+      "erklaerung": "Eine Zwölfkant-Nuss lässt sich in mehr Positionen ansetzen. Sie drückt aber stärker auf die Ecken des Schraubenkopfs, und bei viel Kraft können diese abrunden."
+    },
+    {
+      "typ": "info",
+      "titel": "Schraubenprofile",
+      "text": "**Schlitz** – ein gerader Schlitz.\n**Kreuzschlitz** – PH (Phillips) und PZ (Pozidriv) sehen ähnlich aus, passen aber nicht richtig ineinander.\n**Torx** (TX) – Sternprofil.\n**Innensechskant** – umgangssprachlich oft „Inbus“.\n\nNimm immer das passende Profil in der passenden Größe, sonst beschädigst du den Schraubenkopf."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a4",
+      "frage": "Welches Profil sieht wie aus?",
+      "paare": [
+        { "links": "Torx", "rechts": "Sternprofil" },
+        { "links": "Innensechskant", "rechts": "sechseckige Vertiefung" },
+        { "links": "Kreuzschlitz", "rechts": "zwei gekreuzte Schlitze" },
+        { "links": "Schlitz", "rechts": "ein gerader Schlitz" }
+      ],
+      "erklaerung": "Am Auto findest du viele Torx- und Innensechskant-Schrauben. Ein kleiner Bit-Satz mit diesen Profilen ist deshalb sehr nützlich."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Du nimmst einen PH-Schraubendreher für eine PZ-Schraube. Was passiert?",
+      "optionen": [
+        "Er sitzt nicht richtig und kann den Schraubenkopf beschädigen.",
+        "Er passt genauso gut, PH und PZ sind dasselbe.",
+        "Die Schraube dreht sich in die falsche Richtung.",
+        "Es funktioniert nur bei Linksgewinde."
+      ],
+      "richtig": "Er sitzt nicht richtig und kann den Schraubenkopf beschädigen.",
+      "erklaerung": "PZ-Schrauben haben zusätzliche feine Kerben zwischen den Kreuzarmen. Ein PH-Dreher greift darin nicht sauber, rutscht heraus und beschädigt den Kopf (man sagt: er „dreht durch“)."
+    },
+    {
+      "typ": "info",
+      "titel": "Der Drehmomentschlüssel",
+      "text": "Ein **Drehmomentschlüssel** zieht eine Schraube mit einem genau festgelegten **Anzugsmoment** an. Das wird in **Newtonmeter (Nm)** angegeben. Ist der eingestellte Wert erreicht, klickt oder knickt der Schlüssel kurz.\n\nDen richtigen Wert für jede Schraube gibt der Fahrzeughersteller vor. Zum Lösen festsitzender Schrauben ist der Drehmomentschlüssel nicht gedacht."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a6",
+      "text": "Ein Drehmomentschlüssel zeigt das Anzugsmoment in {{Newtonmeter}} an. Den richtigen Wert gibt der {{Fahrzeughersteller}} vor.",
+      "ablenker": ["Bar", "Baumarkt"],
+      "erklaerung": "**Bar** ist eine Einheit für Druck, z. B. beim Reifendruck. Das Drehmoment wird in Newtonmeter (Nm) gemessen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a7",
+      "aussage": "Mit einem Drehmomentschlüssel löst man am besten festgerostete Schrauben.",
+      "richtig": false,
+      "erklaerung": "Ein Drehmomentschlüssel ist ein Messwerkzeug. Zum Lösen festsitzender Schrauben nimmt man einen Ringschlüssel oder eine Knarre mit Verlängerung. Beim Lösen kann der Drehmomentschlüssel Schaden nehmen und danach falsch messen.",
+      "hinweis_autor": "Manche Hersteller erlauben das Lösen mit bestimmten Modellen. Die allgemeine Empfehlung ist aber, es nicht zu tun."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a8",
+      "frage": "Welches Werkzeug hat welche Stärke?",
+      "paare": [
+        { "links": "Maulschlüssel", "rechts": "schnell angesetzt, offen" },
+        { "links": "Ringschlüssel", "rechts": "umschließt den Schraubenkopf" },
+        { "links": "Knarre", "rechts": "dreht ohne Umsetzen" },
+        { "links": "Drehmomentschlüssel", "rechts": "zieht mit festem Wert an" }
+      ],
+      "erklaerung": "Mit Ring-Maul-Schlüsseln, einem Knarrenkasten mit Nüssen, Schraubendrehern bzw. Bits und einem Drehmomentschlüssel kannst du schon viele einfache Arbeiten am Auto erledigen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a9",
+      "frage": "Was ist mit „Inbus“ umgangssprachlich gemeint?",
+      "optionen": ["Ein Innensechskant-Schlüssel", "Ein Torx-Schlüssel", "Ein Kreuzschlitz-Schraubendreher", "Ein Drehmomentschlüssel"],
+      "richtig": "Ein Innensechskant-Schlüssel",
+      "erklaerung": "„Inbus“ ist eigentlich ein Markenname, der sich für Innensechskant eingebürgert hat. Der Fachbegriff lautet **Innensechskant**."
+    }
+  ]
+}

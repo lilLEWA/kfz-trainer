@@ -1,0 +1,127 @@
+{
+  "titel": "Warnleuchten und Herstellerangaben",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Kontrollleuchten nach Farben",
+      "text": "Die Farbe einer Kontrollleuchte zeigt, wie dringend es ist:\n\n**Rot** – Gefahr: sobald es sicher möglich ist anhalten und in der Betriebsanleitung nachsehen.\n**Gelb/Orange** – Warnung: Es liegt ein Fehler vor, zeitnah prüfen lassen.\n**Grün/Blau** – Information: Eine Funktion ist eingeschaltet, z. B. Blinker oder (blau) Fernlicht.\n\nWas jede einzelne Leuchte bedeutet, steht in der Betriebsanleitung deines Autos."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a1",
+      "frage": "Was bedeuten die Farben der Kontrollleuchten?",
+      "paare": [
+        { "links": "Rot", "rechts": "Gefahr: sicher anhalten" },
+        { "links": "Gelb", "rechts": "Warnung: bald prüfen lassen" },
+        { "links": "Grün", "rechts": "Info: Funktion ist aktiv" },
+        { "links": "Blau", "rechts": "Fernlicht ist an" }
+      ],
+      "erklaerung": "Wie bei einer Ampel: Rot heißt stopp, Gelb heißt Achtung, Grün heißt alles in Ordnung."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a2",
+      "frage": "Während der Fahrt geht eine rote Kontrollleuchte an. Was ist richtig?",
+      "optionen": [
+        "Sobald es sicher möglich ist anhalten und in der Betriebsanleitung nachsehen",
+        "Sofort auf der Fahrbahn bremsen und stehen bleiben",
+        "Weiterfahren bis zur nächsten Inspektion",
+        "Ignorieren, solange das Auto normal fährt"
+      ],
+      "richtig": "Sobald es sicher möglich ist anhalten und in der Betriebsanleitung nachsehen",
+      "erklaerung": "Rot bedeutet: Weiterfahren kann Schäden oder Gefahr verursachen. Trotzdem gilt immer: zuerst einen **sicheren** Halteplatz suchen.",
+      "erklaerungen_falsch": {
+        "Sofort auf der Fahrbahn bremsen und stehen bleiben": "Abruptes Anhalten mitten auf der Fahrbahn kann gefährlicher sein als die Störung selbst. Erst einen sicheren Platz ansteuern.",
+        "Ignorieren, solange das Auto normal fährt": "Viele ernste Schäden (z. B. fehlender Öldruck) merkt man erst, wenn es zu spät ist."
+      }
+    },
+    {
+      "typ": "info",
+      "titel": "Zwei wichtige Leuchten",
+      "text": "**Öldruckleuchte** (rot, Ölkännchen): Der Motor wird nicht mehr ausreichend geschmiert. Motor so schnell wie sicher möglich abstellen, sonst kann er in kurzer Zeit schwer beschädigt werden.\n\n**Motorkontrollleuchte** (gelb, Motorsymbol): Die Motorsteuerung hat einen Fehler erkannt, z. B. im Motor oder in der Abgasanlage. Den Fehler zeitnah in einer Werkstatt auslesen lassen. Blinkt sie, ist es dringender – dann gilt die Betriebsanleitung.",
+      "hinweis_autor": "„Blinkt = dringender (oft Zündaussetzer, Gefahr für den Katalysator)“ gilt für viele, aber nicht alle Hersteller. Bitte mit eigener Betriebsanleitung abgleichen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a3",
+      "aussage": "Leuchtet die rote Öldruckleuchte, kann man ruhig noch bis nach Hause fahren.",
+      "richtig": false,
+      "erklaerung": "Ohne Öldruck laufen Metallteile im Motor ohne Schmierfilm aufeinander. Das kann den Motor innerhalb kurzer Zeit zerstören. **Sicher anhalten und Motor abstellen.**"
+    },
+    {
+      "typ": "auswahl",
+      "id": "a4",
+      "frage": "Was bedeutet die gelbe Motorkontrollleuchte im Allgemeinen?",
+      "optionen": [
+        "Die Motorsteuerung hat einen Fehler erkannt.",
+        "Die nächste Inspektion ist fällig.",
+        "Der Tank ist fast leer.",
+        "Der Motor ist noch kalt."
+      ],
+      "richtig": "Die Motorsteuerung hat einen Fehler erkannt.",
+      "erklaerung": "Die Motorkontrollleuchte meldet einen Fehler, den die Motorsteuerung gespeichert hat. Eine Werkstatt kann ihn über die Diagnose-Schnittstelle (OBD) auslesen. Das lernst du in einem späteren Kapitel.",
+      "erklaerungen_falsch": {
+        "Die nächste Inspektion ist fällig.": "Dafür haben Autos eine eigene Service-Anzeige. Die Motorkontrollleuchte meldet einen echten Fehler."
+      }
+    },
+    {
+      "typ": "info",
+      "titel": "Die wichtigste Quelle: der Hersteller",
+      "text": "Für dein Auto gilt immer, was der **Hersteller** angibt. In der **Betriebsanleitung** stehen z. B. die richtige Ölsorte, der Reifendruck, Füllmengen, Wartungsintervalle und die Aufnahmepunkte für den Wagenheber.\n\nDen Reifendruck findest du oft zusätzlich auf einem Aufkleber in der Tankklappe oder am Rahmen der Fahrertür.\n\nDiese App nennt bewusst keine fahrzeugspezifischen Werte, weil sie von Auto zu Auto verschieden sind."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Wo findest du die zuverlässigste Angabe zur richtigen Motorölsorte für dein Auto?",
+      "optionen": [
+        "In der Betriebsanleitung bzw. bei den Herstellerangaben",
+        "Auf einer beliebigen Ölflasche im Baumarkt",
+        "In einem Internetforum",
+        "Nirgends – die Sorte ist bei allen Autos gleich"
+      ],
+      "richtig": "In der Betriebsanleitung bzw. bei den Herstellerangaben",
+      "erklaerung": "Motoren brauchen unterschiedliche Öle (Viskosität und Hersteller-Freigaben). Das falsche Öl kann Verschleiß erhöhen oder die Garantie gefährden. Maßgeblich ist die Herstellerangabe."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a6",
+      "text": "Den vorgeschriebenen Reifendruck findest du in der {{Betriebsanleitung}} und oft auf einem Aufkleber in der {{Tankklappe}} oder an der Fahrertür.",
+      "ablenker": ["Zulassungsbescheinigung", "Motorhaube"],
+      "erklaerung": "Der Reifendruck hängt oft von der Beladung und der Reifengröße ab. Deshalb gibt es meist eine kleine Tabelle mit mehreren Werten.",
+      "hinweis_autor": "„Motorhaube“ als Ablenker: Bei einzelnen Modellen kann der Aufkleber auch dort sitzen. Ggf. Ablenker tauschen."
+    },
+    {
+      "typ": "info",
+      "titel": "Die Fahrzeugpapiere",
+      "text": "**Zulassungsbescheinigung Teil I** (früher Fahrzeugschein): enthält die wichtigsten Fahrzeugdaten und muss beim Fahren mitgeführt werden.\n\n**Zulassungsbescheinigung Teil II** (früher Fahrzeugbrief): weist aus, auf wen das Auto zugelassen ist. Sie gehört sicher nach Hause, nicht ins Auto.\n\nDie **Fahrzeug-Identifizierungsnummer (FIN)** hat 17 Zeichen und ist für jedes Auto einmalig. Sie hilft z. B. beim Kauf passender Ersatzteile."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a7",
+      "aussage": "Die Zulassungsbescheinigung Teil II (früher Fahrzeugbrief) bewahrt man am besten im Handschuhfach auf.",
+      "richtig": false,
+      "erklaerung": "Wird das Auto gestohlen, hätte der Dieb sonst auch gleich den Brief, und das Auto ließe sich leichter weiterverkaufen. Teil II gehört an einen sicheren Ort zu Hause. Im Auto mitführen musst du nur **Teil I**."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a8",
+      "frage": "Wie viele Zeichen hat die Fahrzeug-Identifizierungsnummer (FIN)?",
+      "optionen": ["17", "10", "12", "21"],
+      "richtig": "17",
+      "erklaerung": "Die FIN hat **17 Zeichen** (Buchstaben und Ziffern) und ist weltweit einheitlich aufgebaut. Mit ihr findet ein Teilehändler genau die Teile, die zu deinem Auto passen."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a9",
+      "frage": "Während der Fahrt leuchtet die rote Öldruckleuchte. Was tust du in welcher Reihenfolge?",
+      "schritte": [
+        "Warnblinker einschalten und sicheren Halteplatz ansteuern",
+        "Anhalten und Motor abstellen",
+        "In der Betriebsanleitung nachsehen und nach einigen Minuten den Ölstand prüfen",
+        "Bei unklarer Ursache nicht weiterfahren, sondern Pannenhilfe rufen"
+      ],
+      "erklaerung": "Zuerst kommt die Sicherheit, dann der Motorschutz. Den Ölstand prüft man erst nach ein paar Minuten, weil das Öl erst in die Ölwanne zurücklaufen muss. Auch bei normalem Ölstand kann die Ursache ernst sein, z. B. eine defekte Ölpumpe."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "titel": "Sicher arbeiten & Werkzeug",
+  "beschreibung": "Fahrzeug sicher anheben, typische Gefahren am Auto, Grundwerkzeug und Schrauben richtig anziehen.",
+  "quellen": "Allgemeines Grundlagenwissen der Kfz-Technik und des Arbeitsschutzes, wie es in Ausbildungs-Fachbüchern (z. B. „Fachkunde Kraftfahrzeugtechnik“) und in Betriebsanleitungen behandelt wird. Erstellt aus dem Trainingswissen der KI (Claude). Im Dezember 2026 per Web-Recherche abgeglichen: Reihenfolge beim Ab- und Anklemmen der Batterie (u. a. ADAC-Ratgeber „Autobatterie wechseln“), Altöl-Rücknahme (Altölverordnung § 8 auf gesetze-im-internet.de, Verbraucherzentrale NRW) und das Nachprüfen der Radschrauben nach ca. 50 km (ADAC-Ratgeber „Reifenwechsel“).",
+  "gegenpruefen": [
+    "Aufnahmepunkte und Hinweise zum Wagenheber in der Betriebsanleitung deines Autos.",
+    "Ob dein Auto nach dem Abklemmen der Batterie etwas neu anlernen muss (Fensterheber, Lenkwinkel o. Ä.) – steht in der Betriebsanleitung.",
+    "Hinweise des Herstellers deines Drehmomentschlüssels zum Zurückstellen nach Gebrauch.",
+    "Intervall für das Nachprüfen der Radschrauben (ADAC: ca. 50 km; manche Quellen nennen 50–100 km)."
+  ],
+  "lektionen": ["l01-anheben", "l02-gefahren", "l03-werkzeug", "l04-schrauben-anziehen"]
+}

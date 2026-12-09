@@ -1,0 +1,12 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": ["/content/*/*/l*.json", "/content/*/*/test.json"],
+      "url": "./content-schema/lektion.schema.json"
+    },
+    {
+      "fileMatch": ["/content/*/*/unit.json"],
+      "url": "./content-schema/unit.schema.json"
+    }
+  ]
+}

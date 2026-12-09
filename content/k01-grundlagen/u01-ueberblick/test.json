@@ -1,0 +1,115 @@
+{
+  "titel": "Abschlusstest: Das Auto im Überblick",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "auswahl",
+      "id": "t1",
+      "frage": "Zu welcher Baugruppe gehören Räder, Federung, Lenkung und Bremsen?",
+      "optionen": ["Fahrwerk", "Antriebsstrang", "Karosserie", "Motor"],
+      "richtig": "Fahrwerk",
+      "erklaerung": "Das **Fahrwerk** verbindet das Auto mit der Straße: Es führt, federt, lenkt und bremst die Räder."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t2",
+      "aussage": "Bei einem Auto mit Frontantrieb werden die Hinterräder angetrieben.",
+      "richtig": false,
+      "erklaerung": "Frontantrieb heißt: Die **Vorderräder** werden angetrieben. Hinterräder wären Heckantrieb."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "t3",
+      "frage": "Welches Bauteil hat welche Aufgabe?",
+      "paare": [
+        { "links": "Zündkerze", "rechts": "zündet das Gemisch im Ottomotor" },
+        { "links": "Glühkerze", "rechts": "hilft dem Diesel beim Kaltstart" },
+        { "links": "Lichtmaschine", "rechts": "erzeugt Strom bei laufendem Motor" },
+        { "links": "Anlasser", "rechts": "dreht den Motor zum Starten an" }
+      ],
+      "erklaerung": "Zündkerze (Benzin) und Glühkerze (Diesel) werden oft verwechselt. Die Zündkerze zündet bei jeder Verbrennung, die Glühkerze heizt nur beim Kaltstart vor."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "t4",
+      "text": "Eine {{rote}} Kontrollleuchte bedeutet Gefahr, eine {{gelbe}} bedeutet eine Warnung.",
+      "ablenker": ["grüne", "blaue"],
+      "erklaerung": "Rot: sicher anhalten und nachsehen. Gelb/Orange: Fehler zeitnah prüfen lassen. Grün/Blau: reine Information."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t5",
+      "aussage": "Die Knautschzone verformt sich bei einem Unfall gezielt und baut dabei Energie ab.",
+      "richtig": true,
+      "erklaerung": "Genau dafür ist sie da. Die Fahrgastzelle dazwischen soll dagegen möglichst steif bleiben."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t6",
+      "frage": "Was haben alle Hybridfahrzeuge gemeinsam?",
+      "optionen": [
+        "Sie haben einen Verbrennungsmotor und einen Elektromotor.",
+        "Man kann sie an der Steckdose laden.",
+        "Sie fahren nur elektrisch.",
+        "Sie haben keine 12-Volt-Batterie."
+      ],
+      "richtig": "Sie haben einen Verbrennungsmotor und einen Elektromotor.",
+      "erklaerung": "„Hybrid“ heißt gemischt: Verbrenner und Elektromotor arbeiten zusammen. An der Steckdose laden kann man nur **Plug-in**-Hybride."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "t7",
+      "frage": "Bring den Kraftfluss bei einem Auto mit Schaltgetriebe in die richtige Reihenfolge.",
+      "schritte": ["Motor", "Kupplung", "Getriebe", "Antriebswelle", "Rad"],
+      "erklaerung": "Motor → Kupplung → Getriebe (mit Differential) → Antriebswellen → Räder."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t8",
+      "frage": "Die gelbe Motorkontrollleuchte leuchtet dauerhaft, das Auto fährt normal. Was ist sinnvoll?",
+      "optionen": [
+        "Den Fehlerspeicher zeitnah in einer Werkstatt auslesen lassen",
+        "Sofort auf dem Seitenstreifen anhalten und abschleppen lassen",
+        "Ignorieren, solange das Auto fährt",
+        "Die Batterie abklemmen, damit die Leuchte ausgeht"
+      ],
+      "richtig": "Den Fehlerspeicher zeitnah in einer Werkstatt auslesen lassen",
+      "erklaerung": "Gelb heißt: Es ist ein Fehler gespeichert. Das ist meist kein Notfall, sollte aber bald geklärt werden. Bei einer **blinkenden** Leuchte gilt die Betriebsanleitung.",
+      "erklaerungen_falsch": {
+        "Die Batterie abklemmen, damit die Leuchte ausgeht": "Damit beseitigst du nicht die Ursache. Die Leuchte geht wieder an, und du verlierst unter Umständen wichtige Diagnose-Informationen."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t9",
+      "aussage": "Allradantrieb verbessert vor allem das Anfahren auf rutschigem Untergrund.",
+      "richtig": true,
+      "erklaerung": "Weil alle vier Räder Kraft übertragen, drehen sie weniger leicht durch. Beim Bremsen und in Kurven hilft der Allradantrieb dagegen kaum."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t10",
+      "frage": "Welches Dokument solltest du NICHT im Auto aufbewahren?",
+      "optionen": ["Zulassungsbescheinigung Teil II", "Zulassungsbescheinigung Teil I", "Betriebsanleitung", "Serviceheft"],
+      "richtig": "Zulassungsbescheinigung Teil II",
+      "erklaerung": "Teil II (früher Fahrzeugbrief) gehört an einen sicheren Ort zu Hause. Teil I musst du beim Fahren dabeihaben."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t11",
+      "aussage": "Mit etwas handwerklicher Erfahrung darf man Hochvolt-Bauteile in Elektroautos selbst reparieren.",
+      "richtig": false,
+      "erklaerung": "Arbeiten am Hochvolt-System sind nur Fachkräften mit Hochvolt-Qualifikation erlaubt. Die Spannung ist lebensgefährlich.",
+      "sicherheitshinweis": "Orangefarbene Leitungen und Hochvolt-Bauteile niemals berühren, öffnen oder trennen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t12",
+      "frage": "Wie wird beim Ottomotor das Kraftstoff-Luft-Gemisch entzündet?",
+      "optionen": ["Durch einen Funken der Zündkerze", "Durch die Hitze der verdichteten Luft", "Durch die Glühkerze", "Durch den Anlasser"],
+      "richtig": "Durch einen Funken der Zündkerze",
+      "erklaerung": "Der Ottomotor arbeitet mit **Fremdzündung**: Die Zündkerze erzeugt im richtigen Moment einen Funken. Selbstzündung durch heiße Luft ist das Diesel-Prinzip."
+    }
+  ]
+}

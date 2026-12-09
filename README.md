@@ -1,0 +1,94 @@
+# KFZ Trainer
+
+Eine Lern-App für Kfz-Technik nach dem Duolingo-Prinzip: kurze Lektionen, ein Lernpfad, XP, Streak und
+sofortiges Feedback mit Erklärung. Für technisch Interessierte ohne Ausbildung, die verstehen wollen,
+wie ein Auto funktioniert, und einfache Wartung selbst machen möchten.
+
+Kein Login, keine Werbung, kein Server – der Fortschritt bleibt auf deinem Gerät.
+
+> ⚠️ Alle Inhalte sind als **„ungeprüft“** markiert, bis sie fachlich gegengeprüft wurden. Für dein Auto gelten
+> immer die Angaben des Herstellers (Betriebsanleitung).
+
+## Stand
+
+**Phase 1 von 5 fertig:** Lern-Loop mit Lernpfad, 5 Aufgabentypen + Info-Karten, XP, Streak, Tagesziel,
+optionale Herzen. Inhalt: Kapitel 1 „Grundlagen“ mit 2 Units (7 Lektionen + 2 Abschlusstests).
+
+| Phase | Inhalt | Status |
+|---|---|---|
+| 1 | Grundgerüst, Lektions-Engine, Lernpfad, XP/Streak, Kapitel 1 | ✅ |
+| 2 | Bild-Aufgaben (SVG), Diagnose-Szenarien, Elektrik-Grundlagen, Kapitel 2 Motor | ⏳ |
+| 3 | Wiederholungsmodus (Leitner), Statistik, Export/Import | ⏳ |
+| 4 | PWA/Offline, iPhone-Installation, Feinschliff, Töne | ⏳ |
+| 5 | Weitere Kapitel, einzeln zur Prüfung | ⏳ |
+
+## Starten
+
+Voraussetzung: [Node.js](https://nodejs.org) (Version 20 oder neuer).
+
+```powershell
+npm install        # einmalig: Abhängigkeiten installieren
+npm run dev        # App starten → Adresse im Terminal öffnen (meist http://localhost:5173)
+```
+
+### Auf dem iPhone testen (im selben WLAN)
+
+```powershell
+npm run handy
+```
+
+Im Terminal erscheint eine Zeile `Network: http://192.168.x.x:5173/`. Diese Adresse in Safari auf dem iPhone
+öffnen. Fragt Windows nach der Firewall, für **private Netzwerke** erlauben.
+(Installieren als App und Offline-Nutzung kommen in Phase 4.)
+
+## Alle Befehle
+
+| Befehl | Was er tut |
+|---|---|
+| `npm run dev` | Entwicklungsserver mit automatischem Neuladen |
+| `npm run handy` | wie `dev`, aber auch im WLAN erreichbar (fürs Handy) |
+| `npm test` | Unit-Tests (Vitest) einmal ausführen |
+| `npm run test:watch` | Tests bei jeder Änderung neu ausführen |
+| `npm run check-content` | Lerninhalte auf Fehler prüfen |
+| `npm run typecheck` | TypeScript-Prüfung |
+| `npm run build` | Content prüfen + fertige App nach `dist/` bauen |
+| `npm run preview` | gebaute App lokal ansehen |
+
+## Inhalte bearbeiten
+
+Alle Lerninhalte liegen als JSON im Ordner [`content/`](content/). Das Format mit Beispielen steht in der
+**[CONTENT_GUIDE.md](CONTENT_GUIDE.md)**.
+
+## Projektaufbau
+
+```
+content/            Lerninhalte (JSON) – ohne Programmieren bearbeitbar
+content-schema/     Format-Beschreibung für VS Code (Vorschläge + Fehlermarkierung)
+scripts/            check-content.ts (Prüfskript)
+src/
+  content/          lädt und prüft den Content (build.ts wird auch vom Prüfskript genutzt)
+  engine/           reine Logik mit Tests: Lektionsablauf, XP, Streak, Freischalten
+  tasks/            ein Ordner pro Aufgabentyp (logic.ts + View.tsx) und registry.ts
+  storage/          Fortschritt in localStorage
+  screens/          Lernpfad, Lektion, Einstellungen
+  components/       wiederverwendbare Bausteine
+  styles/           Gestaltung (eine CSS-Datei, hell/dunkel automatisch)
+```
+
+**Neuen Aufgabentyp hinzufügen:** einen Ordner in `src/tasks/` kopieren (z. B. `richtig-falsch`),
+anpassen und in `src/tasks/registry.ts` eintragen. Prüfung des Contents, Antwortprüfung und Anzeige
+stecken dann alle im neuen Ordner.
+
+## Technik
+
+React 19 + TypeScript + Vite, Tests mit Vitest. Keine weiteren Laufzeit-Bibliotheken.
+Navigation über `#`-Adressen, damit die App später ohne Server-Konfiguration auf GitHub Pages läuft.
+
+## Spielregeln
+
+- **XP:** 10 pro neuer Lektion (+5 wenn fehlerfrei), 20 für einen bestandenen Abschlusstest, 5 für Wiederholungen.
+- **Tagesziel:** 10 / 20 / 30 / 50 XP, einstellbar.
+- **Streak:** Tage in Folge mit mindestens einer abgeschlossenen Lektion. Einmal pro 7 Tage wird ein verpasster Tag verziehen.
+- **Herzen:** standardmäßig aus. Eingeschaltet: 5 pro Lektion, bei 0 startet die Lektion neu.
+- **Falsche Antworten** kommen am Ende der Lektion erneut, bis sie sitzen. Bewertet wird der erste Versuch.
+- **Abschlusstest:** bestanden ab 80 %, beliebig oft wiederholbar, schaltet die nächste Unit frei.

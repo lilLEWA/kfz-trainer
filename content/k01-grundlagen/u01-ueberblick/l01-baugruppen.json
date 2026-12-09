@@ -1,0 +1,114 @@
+{
+  "titel": "Die Baugruppen eines Autos",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Ein Auto besteht aus Baugruppen",
+      "text": "Damit man den Überblick behält, teilt man ein Auto in **Baugruppen** ein:\n\n**Motor** – erzeugt die Antriebskraft.\n**Antriebsstrang** – leitet die Kraft vom Motor zu den Rädern: Kupplung, Getriebe, Differential und Antriebswellen.\n**Fahrwerk** – verbindet das Auto mit der Straße: Räder, Federung, Stoßdämpfer, Lenkung und Bremsen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "Welche Baugruppe leitet die Kraft vom Motor zu den Rädern?",
+      "optionen": ["Antriebsstrang", "Fahrwerk", "Karosserie", "Elektrik"],
+      "richtig": "Antriebsstrang",
+      "erklaerung": "Der **Antriebsstrang** (auch Kraftübertragung) besteht aus Kupplung, Getriebe, Differential und Antriebswellen. Er bringt die Kraft des Motors bis zu den angetriebenen Rädern.",
+      "erklaerungen_falsch": {
+        "Fahrwerk": "Das Fahrwerk führt, federt, lenkt und bremst die Räder – die Motorkraft überträgt es aber nicht.",
+        "Karosserie": "Die Karosserie ist das tragende Gerüst und die Hülle des Autos. Kraft überträgt sie nicht."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "Die Lenkung gehört zur Baugruppe Karosserie.",
+      "richtig": false,
+      "erklaerung": "Die Lenkung gehört zum **Fahrwerk** – genau wie Räder, Federung, Stoßdämpfer und Bremsen. Alles, was die Räder führt und mit der Straße verbindet, zählt dazu."
+    },
+    {
+      "typ": "info",
+      "titel": "Karosserie und Elektrik",
+      "text": "**Karosserie** – bei heutigen Pkw meist **selbsttragend**: Sie ist zugleich das Gerüst, an dem alle anderen Baugruppen befestigt sind. Einen separaten Rahmen haben heute vor allem Lkw und manche Geländewagen.\n\nVorne und hinten liegen **Knautschzonen**. Sie verformen sich bei einem Unfall gezielt und bauen so Bewegungsenergie ab. Die Fahrgastzelle dazwischen soll dagegen möglichst steif bleiben."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a3",
+      "frage": "Welche Aufgabe hat welche Baugruppe?",
+      "paare": [
+        { "links": "Motor", "rechts": "erzeugt die Antriebskraft" },
+        { "links": "Antriebsstrang", "rechts": "überträgt die Kraft zu den Rädern" },
+        { "links": "Fahrwerk", "rechts": "führt, federt und bremst die Räder" },
+        { "links": "Karosserie", "rechts": "trägt alles und schützt die Insassen" }
+      ],
+      "erklaerung": "Diese vier Baugruppen plus die **Elektrik** bilden das ganze Auto. Wenn du später ein Bauteil kennenlernst, frag dich immer: Zu welcher Baugruppe gehört es?"
+    },
+    {
+      "typ": "auswahl",
+      "id": "a4",
+      "frage": "Wozu dient die Knautschzone?",
+      "optionen": [
+        "Sie verformt sich bei einem Aufprall gezielt und baut dabei Energie ab.",
+        "Sie dämpft Fahrbahnstöße während der Fahrt.",
+        "Sie macht das Auto leichter.",
+        "Sie schützt die Karosserie vor Rost."
+      ],
+      "richtig": "Sie verformt sich bei einem Aufprall gezielt und baut dabei Energie ab.",
+      "erklaerung": "Je mehr Bewegungsenergie die Knautschzone durch Verformung „verbraucht“, desto weniger kommt bei den Insassen an. Deshalb sieht ein modernes Auto nach einem Unfall oft schlimm aus – das ist Absicht.",
+      "erklaerungen_falsch": {
+        "Sie dämpft Fahrbahnstöße während der Fahrt.": "Das übernehmen Federn und Stoßdämpfer im Fahrwerk. Die Knautschzone wirkt nur bei einem Aufprall."
+      }
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a5",
+      "text": "Bei den meisten heutigen Pkw ist die Karosserie {{selbsttragend}}. Sie übernimmt damit die Aufgabe eines separaten {{Rahmens}}.",
+      "ablenker": ["beweglich", "Getriebes"],
+      "erklaerung": "Eine selbsttragende Karosserie spart Gewicht, weil kein zusätzlicher Rahmen nötig ist. Motor, Achsen und alle anderen Baugruppen sind direkt an ihr befestigt."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a6",
+      "aussage": "Eine Knautschzone soll bei einem Unfall möglichst steif bleiben.",
+      "richtig": false,
+      "erklaerung": "Steif bleiben soll die **Fahrgastzelle**. Die Knautschzonen davor und dahinter sollen sich gerade verformen, um Energie abzubauen."
+    },
+    {
+      "typ": "info",
+      "titel": "Die Elektrik",
+      "text": "Die **Batterie** speichert Strom, vor allem für den Start und für Verbraucher bei stehendem Motor.\n\nDer **Anlasser** (Starter) ist ein Elektromotor, der den Verbrennungsmotor zum Starten andreht.\n\nLäuft der Motor, erzeugt die **Lichtmaschine** (Generator) den Strom und lädt dabei die Batterie wieder auf.\n\n**Steuergeräte** sind kleine Computer, die z. B. Motor, ABS oder Airbags regeln."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a7",
+      "frage": "Ordne die Bauteile der Elektrik ihrer Aufgabe zu.",
+      "paare": [
+        { "links": "Batterie", "rechts": "speichert Strom für den Start" },
+        { "links": "Anlasser", "rechts": "dreht den Motor zum Starten an" },
+        { "links": "Lichtmaschine", "rechts": "erzeugt Strom bei laufendem Motor" },
+        { "links": "Steuergerät", "rechts": "regelt Systeme elektronisch" }
+      ],
+      "erklaerung": "Merke den Kreislauf: Die Batterie versorgt den Anlasser, der Motor springt an, und dann lädt die Lichtmaschine die Batterie wieder auf."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a8",
+      "frage": "Woher kommt der Strom im Auto, während der Motor läuft?",
+      "optionen": ["Von der Lichtmaschine", "Nur aus der Batterie", "Vom Anlasser", "Von den Steuergeräten"],
+      "richtig": "Von der Lichtmaschine",
+      "erklaerung": "Bei laufendem Motor treibt der Motor die **Lichtmaschine** an. Sie versorgt alle Verbraucher und lädt nebenbei die Batterie.",
+      "erklaerungen_falsch": {
+        "Nur aus der Batterie": "Die Batterie liefert vor allem den Strom zum Starten. Würde sie alles allein versorgen, wäre sie schnell leer.",
+        "Vom Anlasser": "Der Anlasser verbraucht Strom, er erzeugt keinen. Nach dem Start ist er gar nicht mehr in Betrieb.",
+        "Von den Steuergeräten": "Steuergeräte verbrauchen Strom und regeln andere Systeme – erzeugen können sie keinen."
+      }
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a9",
+      "frage": "Auto mit Schaltgetriebe: Bring den Weg der Kraft vom Motor zum Rad in die richtige Reihenfolge.",
+      "schritte": ["Motor", "Kupplung", "Getriebe", "Antriebswelle", "Rad"],
+      "erklaerung": "Die Kraft fließt vom **Motor** über die **Kupplung** ins **Getriebe** und über die **Antriebswellen** zu den **Rädern**. Zwischen Getriebe und Antriebswellen sitzt noch das Differential – bei Frontantrieb meist direkt im Getriebegehäuse."
+    }
+  ]
+}

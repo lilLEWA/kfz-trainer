@@ -1,0 +1,124 @@
+{
+  "titel": "Antriebs- und Motorarten",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Welche Räder werden angetrieben?",
+      "text": "**Frontantrieb:** Die Vorderräder werden angetrieben. Das ist heute bei den meisten Klein- und Kompaktwagen üblich.\n\n**Heckantrieb:** Die Hinterräder werden angetrieben, z. B. bei vielen Sportwagen, Oberklasse-Autos und Transportern.\n\n**Allradantrieb:** Alle vier Räder können angetrieben werden. Das bringt mehr Traktion, also besseren Vortrieb auf Schnee, Matsch oder im Gelände."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "Welche Räder treibt ein Frontantrieb an?",
+      "optionen": ["Die Vorderräder", "Die Hinterräder", "Alle vier Räder", "Abwechselnd vorne und hinten"],
+      "richtig": "Die Vorderräder",
+      "erklaerung": "„Front“ heißt vorne: Beim Frontantrieb ziehen die Vorderräder das Auto. Sie werden also gleichzeitig angetrieben und gelenkt."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a2",
+      "frage": "Ordne die Antriebsart zu.",
+      "paare": [
+        { "links": "Frontantrieb", "rechts": "Vorderräder angetrieben" },
+        { "links": "Heckantrieb", "rechts": "Hinterräder angetrieben" },
+        { "links": "Allradantrieb", "rechts": "alle vier Räder angetrieben" }
+      ],
+      "erklaerung": "Die Antriebsart sagt nur, welche Räder die Kraft auf die Straße bringen. Wo der Motor sitzt, ist eine andere Frage – meistens aber vorne."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a3",
+      "aussage": "Allradantrieb verkürzt den Bremsweg.",
+      "richtig": false,
+      "erklaerung": "Allradantrieb hilft beim **Anfahren und Beschleunigen** auf rutschigem Untergrund. Gebremst wird bei jedem Auto mit allen vier Rädern. Wie lang der Bremsweg ist, hängt vor allem von Reifen, Bremsen und Fahrbahn ab. Ein häufiger und gefährlicher Irrtum!"
+    },
+    {
+      "typ": "info",
+      "titel": "Ottomotor und Dieselmotor",
+      "text": "Beide sind Verbrennungsmotoren, entzünden den Kraftstoff aber unterschiedlich:\n\n**Ottomotor** (Benzin): Ein Funke der **Zündkerze** entzündet das Kraftstoff-Luft-Gemisch. Das nennt man **Fremdzündung**.\n\n**Dieselmotor:** Die Luft wird so stark verdichtet, dass sie sehr heiß wird. Der eingespritzte Diesel entzündet sich darin von selbst. Das nennt man **Selbstzündung**. **Glühkerzen** helfen nur beim Kaltstart."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a4",
+      "frage": "Wie wird beim Dieselmotor der Kraftstoff entzündet?",
+      "optionen": [
+        "Durch die Hitze der stark verdichteten Luft",
+        "Durch einen Funken der Zündkerze",
+        "Durch die Glühkerze bei jeder Verbrennung",
+        "Durch die heißen Abgase"
+      ],
+      "richtig": "Durch die Hitze der stark verdichteten Luft",
+      "erklaerung": "Beim Verdichten erhitzt sich Luft stark, ähnlich wie eine Fahrradpumpe beim Pumpen warm wird. Beim Diesel ist sie so heiß, dass sich der eingespritzte Kraftstoff von selbst entzündet.",
+      "erklaerungen_falsch": {
+        "Durch einen Funken der Zündkerze": "Das ist das Prinzip des Ottomotors (Benzin). Ein Dieselmotor hat keine Zündkerzen.",
+        "Durch die Glühkerze bei jeder Verbrennung": "Glühkerzen helfen nur beim Kaltstart bzw. in der Warmlaufphase. Im normalen Betrieb zündet der Diesel von selbst."
+      }
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a5",
+      "text": "Der Ottomotor arbeitet mit {{Fremdzündung}} durch eine {{Zündkerze}}. Der Dieselmotor arbeitet mit {{Selbstzündung}}.",
+      "ablenker": ["Glühkerze", "Einspritzdüse"],
+      "erklaerung": "„Fremd“ heißt: Ein Bauteil (die Zündkerze) löst die Zündung aus. „Selbst“ heißt: Die heiße, verdichtete Luft reicht aus."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a6",
+      "aussage": "Ein Dieselmotor braucht Zündkerzen.",
+      "richtig": false,
+      "erklaerung": "Ein Diesel hat **Glühkerzen**, keine Zündkerzen. Die Glühkerzen heizen nur beim Kaltstart vor. Gezündet wird durch die heiße, verdichtete Luft."
+    },
+    {
+      "typ": "info",
+      "titel": "Elektro und Hybrid",
+      "text": "**Elektroauto:** Ein Elektromotor treibt das Auto an, die Energie kommt aus einer großen **Hochvolt-Batterie**. Meist gibt es nur eine feste Übersetzung statt eines Schaltgetriebes.\n\n**Hybrid:** Verbrennungsmotor **und** Elektromotor arbeiten zusammen.\n\n**Plug-in-Hybrid:** Ein Hybrid, dessen Batterie man zusätzlich an der Steckdose oder Ladesäule laden kann.",
+      "sicherheitshinweis": "Hochvolt-Bauteile (an orangefarbenen Leitungen erkennbar) stehen unter lebensgefährlicher Spannung. Arbeiten daran sind nur Fachkräften mit entsprechender Hochvolt-Qualifikation erlaubt."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a7",
+      "frage": "Was unterscheidet einen Plug-in-Hybrid von einem normalen Hybrid?",
+      "optionen": [
+        "Seine Batterie kann zusätzlich an der Steckdose geladen werden.",
+        "Er hat keinen Verbrennungsmotor.",
+        "Er hat kein Getriebe.",
+        "Er fährt ausschließlich elektrisch."
+      ],
+      "richtig": "Seine Batterie kann zusätzlich an der Steckdose geladen werden.",
+      "erklaerung": "„Plug-in“ heißt „einstecken“. Ein normaler Hybrid lädt seine (kleinere) Batterie nur während der Fahrt, z. B. beim Bremsen.",
+      "erklaerungen_falsch": {
+        "Er hat keinen Verbrennungsmotor.": "Jeder Hybrid hat einen Verbrennungsmotor – sonst wäre er ein reines Elektroauto."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a8",
+      "aussage": "Die meisten Elektroautos haben ein Schaltgetriebe mit fünf oder sechs Gängen.",
+      "richtig": false,
+      "erklaerung": "Ein Elektromotor liefert schon aus dem Stand viel Kraft und dreht sehr hoch. Deshalb reicht meist **eine feste Übersetzung**. Nur wenige Modelle haben zwei Gänge.",
+      "hinweis_autor": "Stand der Modellpalette prüfen: Mir sind nur einzelne Modelle mit Zweiganggetriebe bekannt (z. B. Porsche Taycan)."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a9",
+      "frage": "Was passt zu welcher Antriebsart?",
+      "paare": [
+        { "links": "Ottomotor", "rechts": "Zündkerze" },
+        { "links": "Dieselmotor", "rechts": "Selbstzündung" },
+        { "links": "Elektroauto", "rechts": "Hochvolt-Batterie" },
+        { "links": "Hybrid", "rechts": "Verbrenner + Elektromotor" }
+      ],
+      "erklaerung": "Diese Begriffe helfen dir später bei Wartung und Diagnose: Zündkerzen wechselt man z. B. nur beim Ottomotor, und am Hochvolt-System eines E-Autos arbeitet man als Laie gar nicht."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a10",
+      "frage": "Woran erkennst du in Elektro- und Hybridautos die Hochvolt-Leitungen?",
+      "optionen": ["An der orangefarbenen Farbe", "An der roten Farbe", "An einem gelben Aufkleber", "Man kann sie nicht erkennen"],
+      "richtig": "An der orangefarbenen Farbe",
+      "erklaerung": "Hochvolt-Leitungen sind **orange** gekennzeichnet. Rote und schwarze Kabel gehören meist zum normalen 12-Volt-Bordnetz.",
+      "sicherheitshinweis": "Orangefarbene Leitungen und Hochvolt-Bauteile niemals berühren, öffnen oder trennen. Lebensgefahr!"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+// Mischt eine Liste zufällig (Fisher-Yates-Verfahren) und gibt eine NEUE Liste zurück.
+// "random" kann in Tests durch eine feste Zahlenfolge ersetzt werden.
+export function shuffle<T>(items: readonly T[], random: () => number = Math.random): T[] {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
+}

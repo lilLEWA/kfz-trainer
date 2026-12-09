@@ -1,0 +1,115 @@
+{
+  "titel": "Schrauben richtig anziehen",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Rechts fest, links lose",
+      "text": "Fast alle Schrauben haben **Rechtsgewinde**. Mit Blick auf den Schraubenkopf zieht man sie **im Uhrzeigersinn** fest und löst sie **gegen den Uhrzeigersinn**.\n\nMerksatz: **rechts fest, links lose.**\n\nEs gibt Ausnahmen mit Linksgewinde, z. B. das linke Pedal am Fahrrad. Solche Stellen sind in Anleitungen meist extra vermerkt."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "In welche Richtung löst man eine Schraube mit Rechtsgewinde (mit Blick auf den Schraubenkopf)?",
+      "optionen": ["Gegen den Uhrzeigersinn", "Im Uhrzeigersinn", "Das hängt von der Schlüsselweite ab", "Das ist bei jeder Schraube anders"],
+      "richtig": "Gegen den Uhrzeigersinn",
+      "erklaerung": "Rechts fest, links lose. Links herum heißt gegen den Uhrzeigersinn."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "Eine Schraube mit Rechtsgewinde zieht man im Uhrzeigersinn fest.",
+      "richtig": true,
+      "erklaerung": "Genau – **rechts fest**. Achte darauf, von welcher Seite du schaust: Die Regel gilt mit Blick auf den Schraubenkopf."
+    },
+    {
+      "typ": "info",
+      "titel": "Warum das Anzugsmoment wichtig ist",
+      "text": "**Zu locker:** Die Schraube kann sich durch Vibrationen lösen.\n**Zu fest:** Gewinde oder Schraube können beschädigt werden oder abreißen, und Bauteile können sich verziehen.\n\nDeshalb gibt der Hersteller für wichtige Schrauben ein **Anzugsmoment** vor, und man zieht sie mit dem Drehmomentschlüssel an. Die Werte unterscheiden sich von Auto zu Auto, deshalb nennt diese App keine Zahlen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a3",
+      "frage": "Was kann passieren, wenn man eine Schraube zu fest anzieht?",
+      "optionen": [
+        "Gewinde oder Schraube können beschädigt werden oder abreißen.",
+        "Nichts – fester ist immer besser.",
+        "Die Schraube wird dadurch stabiler.",
+        "Sie lässt sich danach leichter lösen."
+      ],
+      "richtig": "Gewinde oder Schraube können beschädigt werden oder abreißen.",
+      "erklaerung": "Eine Schraube wirkt wie eine sehr steife Feder. Wird sie zu stark gedehnt, verformt sie sich dauerhaft oder reißt. Gerade Gewinde in Aluminiumteilen sind schnell beschädigt."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a4",
+      "aussage": "Das richtige Anzugsmoment für Radschrauben ist bei allen Autos gleich.",
+      "richtig": false,
+      "erklaerung": "Es hängt von Fahrzeug, Schraubengröße und Felge ab. Den richtigen Wert findest du in der **Betriebsanleitung** oder bei den Herstellerangaben."
+    },
+    {
+      "typ": "info",
+      "titel": "Radschrauben: die richtige Reihenfolge",
+      "text": "1. Radschrauben **anlösen, solange das Rad noch auf dem Boden steht** – sonst dreht es sich mit.\n2. Fahrzeug sicher anheben, Rad wechseln.\n3. Schrauben **über Kreuz handfest** anziehen.\n4. Fahrzeug ablassen.\n5. Mit dem Drehmomentschlüssel **über Kreuz** auf den Herstellerwert anziehen.\n6. Nach etwa **50 km** das Anzugsmoment prüfen.",
+      "sicherheitshinweis": "Nicht richtig angezogene Radschrauben können sich während der Fahrt lösen. Ein verlorenes Rad ist lebensgefährlich, auch für andere."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a5",
+      "frage": "Radwechsel: Bring die Schritte in die richtige Reihenfolge.",
+      "schritte": [
+        "Radschrauben anlösen, Rad steht noch am Boden",
+        "Fahrzeug anheben",
+        "Schrauben herausdrehen und Rad tauschen",
+        "Schrauben über Kreuz handfest anziehen",
+        "Fahrzeug ablassen",
+        "Mit Drehmomentschlüssel über Kreuz festziehen"
+      ],
+      "erklaerung": "Angelöst und festgezogen wird, wenn das Rad auf dem Boden steht. Dann dreht es nicht mit, und du musst keine große Kraft auf ein angehobenes Auto ausüben.",
+      "sicherheitshinweis": "Vor dem Anheben sichern: fester Untergrund, Feststellbremse, Gang bzw. P, Unterlegkeil."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a6",
+      "aussage": "Radschrauben löst man am besten erst, wenn das Rad schon in der Luft hängt.",
+      "richtig": false,
+      "erklaerung": "In der Luft dreht sich das Rad einfach mit. Außerdem kann die Kraft, die man zum Lösen braucht, das Auto auf dem Wagenheber ins Wanken bringen. Deshalb: **am Boden anlösen**, dann anheben."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a7",
+      "frage": "Warum zieht man Radschrauben über Kreuz an?",
+      "optionen": [
+        "Damit das Rad gleichmäßig und mittig an der Radnabe anliegt",
+        "Damit es schneller geht",
+        "Damit man weniger Kraft braucht",
+        "Weil sich die Schrauben sonst nach links drehen"
+      ],
+      "richtig": "Damit das Rad gleichmäßig und mittig an der Radnabe anliegt",
+      "erklaerung": "Zieht man reihum an, kann sich das Rad leicht schief an die Nabe ziehen. Über Kreuz wird es gleichmäßig angedrückt und sitzt zentriert."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a8",
+      "text": "Nach einem Radwechsel sollte man das Anzugsmoment der Radschrauben nach etwa {{50}} km nochmals prüfen.",
+      "ablenker": ["500", "5.000"],
+      "erklaerung": "Der ADAC und Reifenhersteller empfehlen, die Radschrauben nach etwa 50 km zu kontrollieren, manche Quellen nennen bis zu 100 km. In der ersten Zeit können sich die Auflageflächen noch etwas setzen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a9",
+      "frage": "Woher bekommst du das richtige Anzugsmoment für die Radschrauben deines Autos?",
+      "optionen": [
+        "Aus der Betriebsanleitung bzw. den Herstellerangaben",
+        "Ich ziehe so fest an, wie ich kann",
+        "Aus einer allgemeinen Tabelle im Internet",
+        "Jeder Drehmomentschlüssel ist schon richtig eingestellt"
+      ],
+      "richtig": "Aus der Betriebsanleitung bzw. den Herstellerangaben",
+      "erklaerung": "Nur der Hersteller kennt den richtigen Wert für Schraube, Felge und Nabe deines Autos. Bei Felgen aus dem Zubehör gelten unter Umständen die Angaben des Felgenherstellers.",
+      "erklaerungen_falsch": {
+        "Ich ziehe so fest an, wie ich kann": "So riskierst du überdehnte Schrauben oder beschädigte Gewinde. Und wer nicht fest genug anzieht, riskiert lose Räder."
+      }
+    }
+  ]
+}

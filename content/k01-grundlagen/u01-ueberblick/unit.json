@@ -1,0 +1,11 @@
+{
+  "titel": "Das Auto im Überblick",
+  "beschreibung": "Baugruppen, Antriebsarten, Motorarten, Warnleuchten und wo du verlässliche Angaben zu deinem Auto findest.",
+  "quellen": "Allgemeines Grundlagenwissen der Kfz-Technik, wie es in Ausbildungs-Fachbüchern (z. B. „Fachkunde Kraftfahrzeugtechnik“, Europa-Lehrmittel) und in Betriebsanleitungen von Fahrzeugherstellern behandelt wird. Erstellt aus dem Trainingswissen der KI (Claude), nicht wörtlich mit einer bestimmten Quelle abgeglichen. Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "Bedeutung der Kontrollleuchten-Farben und der blinkenden Motorkontrollleuchte – mit der Betriebsanleitung deines eigenen Autos vergleichen.",
+    "Aussage, dass die meisten Elektroautos nur einen festen Gang haben (Stand der aktuell verkauften Modelle).",
+    "Zuordnung von Lenkung und Bremsen zur Baugruppe Fahrwerk (je nach Lehrbuch leicht unterschiedlich gegliedert)."
+  ],
+  "lektionen": ["l01-baugruppen", "l02-antriebsarten", "l03-warnleuchten-unterlagen"]
+}

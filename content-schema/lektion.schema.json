@@ -1,0 +1,128 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Lektion oder Abschlusstest",
+  "description": "Format einer Lektion im KFZ Trainer. Siehe CONTENT_GUIDE.md. Hilft VS Code bei Vorschlägen und Fehlermarkierungen – die verbindliche Prüfung macht 'npm run check-content'.",
+  "type": "object",
+  "required": ["status", "aufgaben"],
+  "additionalProperties": false,
+  "properties": {
+    "titel": { "type": "string", "description": "Name der Lektion (bei Tests optional)." },
+    "status": {
+      "enum": ["ungeprüft", "geprüft"],
+      "description": "Erst auf \"geprüft\" setzen, wenn alle Aussagen fachlich gegengeprüft sind."
+    },
+    "bestehensgrenze": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Nur in test.json: Anteil richtiger Antworten zum Bestehen, z. B. 0.8."
+    },
+    "hinweis_autor": { "type": "string", "description": "Notiz für die Prüfung, wird nicht angezeigt." },
+    "aufgaben": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["typ"],
+        "properties": {
+          "typ": {
+            "enum": ["info", "auswahl", "richtig_falsch", "zuordnen", "reihenfolge", "lueckentext"],
+            "description": "Art der Aufgabe."
+          },
+          "id": { "type": "string", "description": "Kurze, in dieser Datei eindeutige ID, z. B. \"a1\". Später nicht mehr ändern!" },
+          "sicherheitshinweis": { "type": "string", "description": "Wird deutlich als Warnung angezeigt." },
+          "hinweis_autor": { "type": "string", "description": "Unsicherheit/Notiz für die Prüfung. Nur im Prüfmodus sichtbar." }
+        },
+        "allOf": [
+          {
+            "if": { "properties": { "typ": { "const": "info" } } },
+            "then": {
+              "required": ["text"],
+              "properties": {
+                "titel": { "type": "string" },
+                "text": { "type": "string", "maxLength": 600, "description": "Absätze mit \\n\\n trennen, **fett** möglich." }
+              }
+            }
+          },
+          {
+            "if": { "properties": { "typ": { "const": "auswahl" } } },
+            "then": {
+              "required": ["id", "frage", "optionen", "richtig", "erklaerung"],
+              "properties": {
+                "frage": { "type": "string" },
+                "optionen": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 6, "uniqueItems": true },
+                "richtig": { "type": "string", "description": "Muss wortgleich in \"optionen\" stehen." },
+                "erklaerung": { "type": "string" },
+                "erklaerungen_falsch": {
+                  "type": "object",
+                  "additionalProperties": { "type": "string" },
+                  "description": "{ \"falsche Option\": \"Warum sie falsch ist\" }"
+                }
+              }
+            }
+          },
+          {
+            "if": { "properties": { "typ": { "const": "richtig_falsch" } } },
+            "then": {
+              "required": ["id", "aussage", "richtig", "erklaerung"],
+              "properties": {
+                "aussage": { "type": "string" },
+                "richtig": { "type": "boolean", "description": "true oder false – ohne Anführungszeichen." },
+                "erklaerung": { "type": "string" }
+              }
+            }
+          },
+          {
+            "if": { "properties": { "typ": { "const": "zuordnen" } } },
+            "then": {
+              "required": ["id", "frage", "paare", "erklaerung"],
+              "properties": {
+                "frage": { "type": "string" },
+                "paare": {
+                  "type": "array",
+                  "minItems": 3,
+                  "maxItems": 5,
+                  "items": {
+                    "type": "object",
+                    "required": ["links", "rechts"],
+                    "additionalProperties": false,
+                    "properties": { "links": { "type": "string" }, "rechts": { "type": "string" } }
+                  }
+                },
+                "erklaerung": { "type": "string" }
+              }
+            }
+          },
+          {
+            "if": { "properties": { "typ": { "const": "reihenfolge" } } },
+            "then": {
+              "required": ["id", "frage", "schritte", "erklaerung"],
+              "properties": {
+                "frage": { "type": "string" },
+                "schritte": {
+                  "type": "array",
+                  "items": { "type": "string" },
+                  "minItems": 3,
+                  "maxItems": 7,
+                  "uniqueItems": true,
+                  "description": "In der RICHTIGEN Reihenfolge eintragen – die App mischt selbst."
+                },
+                "erklaerung": { "type": "string" }
+              }
+            }
+          },
+          {
+            "if": { "properties": { "typ": { "const": "lueckentext" } } },
+            "then": {
+              "required": ["id", "text", "ablenker", "erklaerung"],
+              "properties": {
+                "text": { "type": "string", "description": "Lücken so markieren: {{Wort}}" },
+                "ablenker": { "type": "array", "items": { "type": "string" }, "minItems": 1, "maxItems": 5 },
+                "erklaerung": { "type": "string" }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
