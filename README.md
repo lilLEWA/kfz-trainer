@@ -11,13 +11,17 @@ Kein Login, keine Werbung, kein Server – der Fortschritt bleibt auf deinem Ger
 
 ## Stand
 
-**Phase 1 von 5 fertig:** Lern-Loop mit Lernpfad, 5 Aufgabentypen + Info-Karten, XP, Streak, Tagesziel,
-optionale Herzen. Inhalt: Kapitel 1 „Grundlagen“ mit 2 Units (7 Lektionen + 2 Abschlusstests).
+**Phase 2 von 5 fertig.** Lern-Loop mit Lernpfad, XP, Streak, Tagesziel und optionalen Herzen.
+8 Aufgabentypen plus Info-Karten: Multiple Choice, Richtig/Falsch, Zuordnen, Reihenfolge, Lückentext,
+Bauteil antippen, Bauteil benennen (beide auf SVG-Schemazeichnungen) und Diagnose-Szenarien.
+
+Inhalt: Kapitel 1 „Grundlagen“ (3 Units) und Kapitel 2 „Motor“ (3 Units): 18 Lektionen und
+6 Abschlusstests mit insgesamt 291 Aufgaben bzw. Karten, alle noch „ungeprüft“.
 
 | Phase | Inhalt | Status |
 |---|---|---|
 | 1 | Grundgerüst, Lektions-Engine, Lernpfad, XP/Streak, Kapitel 1 | ✅ |
-| 2 | Bild-Aufgaben (SVG), Diagnose-Szenarien, Elektrik-Grundlagen, Kapitel 2 Motor | ⏳ |
+| 2 | Bild-Aufgaben (SVG), Diagnose-Szenarien, Elektrik-Grundlagen, Kapitel 2 Motor | ✅ |
 | 3 | Wiederholungsmodus (Leitner), Statistik, Export/Import | ⏳ |
 | 4 | PWA/Offline, iPhone-Installation, Feinschliff, Töne | ⏳ |
 | 5 | Weitere Kapitel, einzeln zur Prüfung | ⏳ |
@@ -63,6 +67,7 @@ Alle Lerninhalte liegen als JSON im Ordner [`content/`](content/). Das Format mi
 
 ```
 content/            Lerninhalte (JSON) – ohne Programmieren bearbeitbar
+content/bilder/     Schemazeichnungen (SVG) mit antippbaren Bauteilen
 content-schema/     Format-Beschreibung für VS Code (Vorschläge + Fehlermarkierung)
 scripts/            check-content.ts (Prüfskript)
 src/
@@ -71,7 +76,7 @@ src/
   tasks/            ein Ordner pro Aufgabentyp (logic.ts + View.tsx) und registry.ts
   storage/          Fortschritt in localStorage
   screens/          Lernpfad, Lektion, Einstellungen
-  components/       wiederverwendbare Bausteine
+  components/       wiederverwendbare Bausteine (u. a. Schema.tsx für die Zeichnungen)
   styles/           Gestaltung (eine CSS-Datei, hell/dunkel automatisch)
 ```
 

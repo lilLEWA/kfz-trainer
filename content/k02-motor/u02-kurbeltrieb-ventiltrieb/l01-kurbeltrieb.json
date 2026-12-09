@@ -1,0 +1,114 @@
+{
+  "titel": "Der Kurbeltrieb",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Kolben und Kolbenringe",
+      "text": "Zum **Kurbeltrieb** gehören Kolben, Kolbenbolzen, Pleuel und Kurbelwelle.\n\nAm Kolben sitzen **Kolbenringe**:\n• **Verdichtungsringe** dichten den Brennraum nach unten ab, damit kein Druck verloren geht.\n• Der **Ölabstreifring** streift überschüssiges Öl von der Zylinderwand, damit es nicht in den Brennraum gelangt.\n\nDer **Kolbenbolzen** verbindet den Kolben drehbar mit dem Pleuel."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a1",
+      "frage": "Welches Teil hat welche Aufgabe?",
+      "paare": [
+        { "links": "Verdichtungsring", "rechts": "dichtet den Brennraum ab" },
+        { "links": "Ölabstreifring", "rechts": "streift Öl von der Zylinderwand" },
+        { "links": "Kolbenbolzen", "rechts": "verbindet Kolben und Pleuel" },
+        { "links": "Kurbelwelle", "rechts": "gibt die Drehung weiter" }
+      ],
+      "erklaerung": "Kolbenringe sind Verschleißteile. Lässt ihre Wirkung nach, verliert der Motor Leistung und verbraucht mehr Öl."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a2",
+      "frage": "Was passiert typischerweise, wenn der Ölabstreifring verschlissen ist?",
+      "optionen": [
+        "Der Ölverbrauch steigt.",
+        "Der Motor verliert Kühlmittel.",
+        "Die Batterie wird nicht mehr geladen.",
+        "Der Kraftstoffverbrauch sinkt."
+      ],
+      "richtig": "Der Ölverbrauch steigt.",
+      "erklaerung": "Öl gelangt in den Brennraum und verbrennt mit. Das verbrannte Öl kann man als bläulichen Rauch aus dem Auspuff sehen. Verschlissene Ventilschaftdichtungen oder ein defekter Turbolader können ähnliche Symptome machen."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a3",
+      "bild": "motor-schnitt",
+      "frage": "Tippe auf das Bauteil, das den Verbrennungsdruck direkt aufnimmt.",
+      "richtig": "kolben",
+      "erklaerung": "Der Verbrennungsdruck drückt auf den **Kolbenboden**. Von dort geht die Kraft über Kolbenbolzen und Pleuel zur Kurbelwelle."
+    },
+    {
+      "typ": "info",
+      "titel": "Kurbelwelle und Schwungrad",
+      "text": "Die **Kurbelwelle** dreht sich in den Hauptlagern. **Gegengewichte** an der Welle sorgen für einen ruhigen Lauf.\n\nAm Ende der Kurbelwelle sitzt das **Schwungrad**. Es speichert Bewegungsenergie und hilft so über die Takte ohne Kraftstoß hinweg. Außen trägt es einen **Zahnkranz**, in den der Anlasser beim Starten eingreift. Bei Schaltgetrieben ist auch die Kupplung am Schwungrad befestigt."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a4",
+      "aussage": "Das Schwungrad hilft, die Takte ohne Kraftstoß zu überbrücken, damit der Motor gleichmäßiger läuft.",
+      "richtig": true,
+      "erklaerung": "Wie ein schweres Rad, das einmal angeschoben weiterdreht: Das Schwungrad gibt in den Takten ohne Kraftstoß Energie ab und nimmt im Arbeitstakt welche auf."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Woran greift der Anlasser beim Starten an?",
+      "optionen": ["Am Zahnkranz des Schwungrads", "Direkt am Kolben", "An der Nockenwelle", "An der Ölwanne"],
+      "richtig": "Am Zahnkranz des Schwungrads",
+      "erklaerung": "Das kleine Ritzel des Anlassers greift in den großen Zahnkranz am Schwungrad. So dreht der Anlasser die Kurbelwelle, bis der Motor von selbst läuft."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a6",
+      "bild": "motor-schnitt",
+      "markiert": "kurbelwelle",
+      "optionen": ["Kurbelwelle", "Nockenwelle", "Schwungrad", "Pleuel (Pleuelstange)"],
+      "richtig": "Kurbelwelle",
+      "erklaerung": "Gut zu erkennen: Lagerzapfen, Kurbelwange mit Gegengewicht und Hubzapfen, an dem das Pleuel angreift.",
+      "erklaerungen_falsch": {
+        "Schwungrad": "Das Schwungrad sitzt am **Ende** der Kurbelwelle und ist in diesem Schnitt nicht zu sehen."
+      }
+    },
+    {
+      "typ": "info",
+      "titel": "Die Zylinderkopfdichtung",
+      "text": "Zwischen Motorblock und Zylinderkopf liegt die **Zylinderkopfdichtung**. Sie dichtet gleich mehreres gegeneinander ab: die Brennräume, die Kühlmittelkanäle und die Ölkanäle.\n\nIst sie defekt, können sich Kühlmittel, Öl und Verbrennungsgase vermischen. Typische Folgen sind Kühlmittelverlust ohne sichtbare Undichtigkeit, Überhitzung und weißer Rauch."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a7",
+      "frage": "Wo sitzt die Zylinderkopfdichtung?",
+      "optionen": ["Zwischen Motorblock und Zylinderkopf", "Zwischen Motor und Getriebe", "Unter der Ölwanne", "Am Auspuffkrümmer"],
+      "richtig": "Zwischen Motorblock und Zylinderkopf",
+      "erklaerung": "Daher der Name. Sie muss enormen Drücken und Temperaturen standhalten."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a8",
+      "szenario": "Der Kühlmittelstand sinkt ständig, obwohl unter dem Auto nichts tropft.",
+      "befunde": ["Aus dem Auspuff kommt auch bei warmem Motor dauerhaft dichter weißer Rauch, der süßlich riecht."],
+      "frage": "Welcher Verdacht liegt nahe?",
+      "optionen": [
+        "Defekte Zylinderkopfdichtung",
+        "Kondenswasser – völlig normal.",
+        "Es ist zu viel Motoröl eingefüllt.",
+        "Der Luftfilter ist verstopft."
+      ],
+      "richtig": "Defekte Zylinderkopfdichtung",
+      "erklaerung": "Durch eine defekte Zylinderkopfdichtung kann Kühlmittel in den Brennraum gelangen. Das Kühlmittel verschwindet „innen“ und verbrennt. Daher kommen der weiße, süßliche Rauch und der Verlust ohne Tropfen. Das gehört schnell in die Werkstatt, denn Überhitzung droht und der Schaden kann sich ausweiten.",
+      "erklaerungen_falsch": {
+        "Kondenswasser – völlig normal.": "Kondenswasser verschwindet nach kurzer Fahrt, besonders bei warmem Motor. Dauerhafter, süßlich riechender Rauch und sinkender Kühlmittelstand passen nicht dazu."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a9",
+      "aussage": "Weißer Dampf aus dem Auspuff kurz nach einem Kaltstart im Winter ist meist harmlos.",
+      "richtig": true,
+      "erklaerung": "Bei der Verbrennung entsteht Wasserdampf, der im kalten Auspuff kondensiert. Das verschwindet, sobald die Abgasanlage warm ist. Bedenklich wird es erst, wenn es dauerhaft bleibt."
+    }
+  ]
+}

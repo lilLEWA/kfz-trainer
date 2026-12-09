@@ -49,14 +49,14 @@
       "frage": "Wozu dient die Knautschzone?",
       "optionen": [
         "Sie verformt sich bei einem Aufprall gezielt und baut dabei Energie ab.",
-        "Sie dämpft Fahrbahnstöße während der Fahrt.",
-        "Sie macht das Auto leichter.",
-        "Sie schützt die Karosserie vor Rost."
+        "Sie dämpft während der Fahrt die Stöße von Unebenheiten.",
+        "Sie macht die Karosserie leichter und spart so Kraftstoff.",
+        "Sie schützt die Bleche vor Rost und Steinschlag."
       ],
       "richtig": "Sie verformt sich bei einem Aufprall gezielt und baut dabei Energie ab.",
       "erklaerung": "Je mehr Bewegungsenergie die Knautschzone durch Verformung „verbraucht“, desto weniger kommt bei den Insassen an. Deshalb sieht ein modernes Auto nach einem Unfall oft schlimm aus – das ist Absicht.",
       "erklaerungen_falsch": {
-        "Sie dämpft Fahrbahnstöße während der Fahrt.": "Das übernehmen Federn und Stoßdämpfer im Fahrwerk. Die Knautschzone wirkt nur bei einem Aufprall."
+        "Sie dämpft während der Fahrt die Stöße von Unebenheiten.": "Das übernehmen Federn und Stoßdämpfer im Fahrwerk. Die Knautschzone wirkt nur bei einem Aufprall."
       }
     },
     {

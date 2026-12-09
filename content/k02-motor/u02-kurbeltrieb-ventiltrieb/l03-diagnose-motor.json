@@ -1,0 +1,135 @@
+{
+  "titel": "Motor-Symptome einordnen",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Was die Rauchfarbe verrät",
+      "text": "**Bläulicher Rauch:** Motoröl verbrennt, z. B. wegen verschlissener Kolbenringe, Ventilschaftdichtungen oder eines defekten Turboladers.\n**Dichter weißer Rauch, süßlich, auch bei warmem Motor:** Kühlmittel verbrennt, z. B. durch eine defekte Zylinderkopfdichtung.\n**Weißer Dampf kurz nach dem Kaltstart:** Kondenswasser, normal.\n**Schwarzer Rauch:** Ruß, also zu viel Kraftstoff im Verhältnis zur Luft.\n\nDas sind Hinweise, keine sichere Diagnose."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a1",
+      "frage": "Was deutet die Rauchfarbe typischerweise an?",
+      "paare": [
+        { "links": "bläulicher Rauch", "rechts": "Öl verbrennt" },
+        { "links": "weiß, süßlich, dauerhaft", "rechts": "Kühlmittel verbrennt" },
+        { "links": "schwarzer Rauch", "rechts": "zu viel Kraftstoff, Ruß" },
+        { "links": "weiß, nur beim Kaltstart", "rechts": "Kondenswasser" }
+      ],
+      "erklaerung": "Die Rauchfarbe ist ein guter erster Hinweis, ersetzt aber keine Prüfung in der Werkstatt."
+    },
+    {
+      "typ": "info",
+      "titel": "Systematisch vorgehen",
+      "text": "1. **Symptom genau beschreiben:** Was passiert, wann (kalt/warm, beim Gasgeben …) und seit wann?\n2. **Einfaches zuerst prüfen:** Tankanzeige, Batterie, Flüssigkeitsstände, Warnleuchten.\n3. **Gezielt prüfen:** messen oder den Fehlerspeicher auslesen (lassen).\n4. **Ursache beheben und kontrollieren**, ob das Problem wirklich weg ist.\n\nNicht auf Verdacht Teile tauschen – das wird teuer und findet oft nicht die Ursache."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a2",
+      "frage": "Bring eine systematische Fehlersuche in die richtige Reihenfolge.",
+      "schritte": [
+        "Symptom genau beschreiben",
+        "Einfache Ursachen zuerst prüfen",
+        "Gezielt messen oder Fehlerspeicher auslesen",
+        "Ursache beheben und Ergebnis kontrollieren"
+      ],
+      "erklaerung": "Vom Einfachen zum Aufwendigen, vom Wahrscheinlichen zum Unwahrscheinlichen. So arbeiten auch Profis."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a3",
+      "szenario": "Beim Startversuch dreht der Anlasser den Motor normal schnell, aber der Motor springt nicht an.",
+      "frage": "Was prüfst du als Erstes?",
+      "optionen": [
+        "Ob Kraftstoff im Tank ist (Tankanzeige)",
+        "Die Batterie – sie ist sicher leer",
+        "Den Zahnriemen ausbauen",
+        "Die Bremsbeläge"
+      ],
+      "richtig": "Ob Kraftstoff im Tank ist (Tankanzeige)",
+      "erklaerung": "Der Anlasser dreht normal, also hat die Batterie genug Kraft. Es fehlt eher an Kraftstoff oder Zündung. Ein leerer Tank ist die einfachste Ursache und schnell geprüft. Erst danach kommen aufwendigere Prüfungen.",
+      "erklaerungen_falsch": {
+        "Die Batterie – sie ist sicher leer": "Bei einer leeren Batterie würde der Anlasser langsam oder gar nicht drehen. Hier dreht er normal."
+      }
+    },
+    {
+      "typ": "diagnose",
+      "id": "a4",
+      "szenario": "Beim Startversuch hört man nur ein Klicken, der Motor dreht sich nicht.",
+      "befunde": ["Die Kontrollleuchten werden beim Startversuch sehr dunkel."],
+      "frage": "Was ist der wahrscheinlichste Grund?",
+      "optionen": [
+        "Schwache Batterie oder schlechte Polkontakte",
+        "Kein Kraftstoff mehr im Tank vorhanden",
+        "Abgenutzte Zündkerzen oder Zündspulen",
+        "Zu wenig Motoröl in der Ölwanne"
+      ],
+      "richtig": "Schwache Batterie oder schlechte Polkontakte",
+      "erklaerung": "Der Anlasser braucht sehr viel Strom. Bricht die Spannung zusammen, sodass die Leuchten dunkel werden, ist meist die Batterie zu schwach. Es können aber auch lockere oder korrodierte Pole sein."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a5",
+      "szenario": "Dein Auto verbraucht deutlich mehr Motoröl als früher. Beim kräftigen Gasgeben nach längerem Leerlauf siehst du bläulichen Rauch.",
+      "frage": "Was ist die wahrscheinlichste Erklärung?",
+      "optionen": [
+        "Motoröl verbrennt.",
+        "Kühlmittel verbrennt.",
+        "Der Tank ist undicht.",
+        "Die Bremsen sind überhitzt."
+      ],
+      "richtig": "Motoröl verbrennt.",
+      "erklaerung": "Blauer Rauch und steigender Ölverbrauch passen zu verbrennendem Öl. Mögliche Ursachen sind Ventilschaftdichtungen, Kolbenringe oder ein Turbolader. Wichtig bis zur Reparatur: den Ölstand regelmäßig kontrollieren und nachfüllen."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a6",
+      "szenario": "Unter deinem geparkten Auto ist ein frischer, dunkler, öliger Fleck – ungefähr unter dem Motor.",
+      "frage": "Was tust du zuerst?",
+      "optionen": [
+        "Den Ölstand mit dem Messstab prüfen und beobachten, ob es weiter tropft",
+        "Sofort einen Liter Öl nachfüllen, ohne zu messen",
+        "Ignorieren, Autos tropfen eben",
+        "Den Fleck wegwischen und weiterfahren, ohne nachzusehen"
+      ],
+      "richtig": "Den Ölstand mit dem Messstab prüfen und beobachten, ob es weiter tropft",
+      "erklaerung": "Erst messen, dann handeln. Ist der Ölstand in Ordnung und es tropft nur wenig, reicht ein baldiger Werkstattbesuch. Bei deutlichem Ölverlust oder sehr niedrigem Stand nicht weiterfahren. Zu viel Öl ist übrigens auch schädlich, deshalb nie „auf Verdacht“ nachfüllen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a7",
+      "aussage": "Schwarzer Rauch deutet darauf hin, dass im Verhältnis zur Luft zu viel Kraftstoff verbrannt wird.",
+      "richtig": true,
+      "erklaerung": "Bei zu viel Kraftstoff oder zu wenig Luft verbrennt nicht alles sauber, und es entsteht Ruß. Mögliche Ursachen sind z. B. ein verstopfter Luftfilter oder Probleme an Einspritzung oder Turbolader."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a8",
+      "szenario": "Während der Fahrt steigt die Temperaturanzeige in den roten Bereich, eine Warnleuchte geht an.",
+      "frage": "Was ist richtig?",
+      "optionen": [
+        "Sicher anhalten, Motor abstellen, abkühlen lassen, dann den Kühlmittelstand prüfen",
+        "Sofort den Deckel des Ausgleichsbehälters öffnen und kaltes Wasser nachfüllen",
+        "Mit höherer Drehzahl weiterfahren, damit mehr Kühlung entsteht",
+        "Weiterfahren bis nach Hause"
+      ],
+      "richtig": "Sicher anhalten, Motor abstellen, abkühlen lassen, dann den Kühlmittelstand prüfen",
+      "erklaerung": "Ein überhitzter Motor kann schnell schwer beschädigt werden, z. B. an der Zylinderkopfdichtung. Den Kühlmittelstand prüft man erst nach dem Abkühlen.",
+      "sicherheitshinweis": "Den Kühlmittel-Deckel nie bei heißem Motor öffnen – Verbrühungsgefahr durch herausspritzendes Kühlmittel."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a9",
+      "frage": "Was solltest du bei der Fehlersuche vermeiden?",
+      "optionen": [
+        "Auf Verdacht Teile tauschen, ohne vorher zu prüfen",
+        "Das Symptom genau und vollständig aufschreiben",
+        "Einfache, naheliegende Ursachen zuerst prüfen",
+        "Den Fehlerspeicher in der Werkstatt auslesen lassen"
+      ],
+      "richtig": "Auf Verdacht Teile tauschen, ohne vorher zu prüfen",
+      "erklaerung": "Teile auf Verdacht zu tauschen kostet Geld und Zeit, und oft bleibt die eigentliche Ursache bestehen. Erst prüfen, dann tauschen."
+    }
+  ]
+}

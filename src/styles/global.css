@@ -26,6 +26,12 @@
   --muted: #78716c;
   --locked: #d6d3d1;
 
+  /* Farben in Schemazeichnungen */
+  --schema-fill: #e7e5e4;
+  --schema-dark: #a8a29e;
+  --schema-oil: #fbbf24;
+  --schema-air: #dbeafe;
+
   --radius: 16px;
   --max-width: 560px;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -54,6 +60,11 @@
     --text: #fafaf9;
     --muted: #a8a29e;
     --locked: #44403c;
+
+    --schema-fill: #44403c;
+    --schema-dark: #78716c;
+    --schema-oil: #b45309;
+    --schema-air: #1e3a5f;
   }
 }
 
@@ -672,6 +683,137 @@ button:disabled {
   margin: 0 0 14px;
   /* Einfache Zeilenumbrüche (\n) aus dem Content sichtbar machen */
   white-space: pre-line;
+}
+
+/* Schemazeichnungen (SVG) --------------------------------------------- */
+.schema {
+  max-width: 420px;
+  margin: 0 auto 16px;
+  color: var(--text);
+}
+.schema svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 52dvh;
+  /* Grundstil aller Linien; Flächen bekommen ihre Farbe über die Regeln unten */
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+/* Flächen von Bauteilen */
+.schema [data-teil] :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-oel):not(.s-kanal):not(.s-luft):not(.s-dunkel):not(.s-pfeil) {
+  fill: var(--schema-fill);
+}
+.schema .s-pfeil {
+  fill: currentColor;
+  stroke: none;
+}
+.schema .s-dunkel {
+  fill: var(--schema-dark);
+}
+.schema .s-oel {
+  fill: var(--schema-oil);
+}
+.schema .s-luft {
+  fill: var(--schema-air);
+}
+.schema .s-kanal {
+  fill: var(--bg);
+}
+.schema .s-symbol {
+  fill: none;
+  stroke-width: 1.5;
+}
+.schema .hit {
+  fill: transparent;
+  stroke: none;
+}
+.schema.is-interaktiv [data-teil] {
+  cursor: pointer;
+}
+/* Mit Antwortliste darunter (Bild benennen): Zeichnung kleiner, damit alle Antworten passen */
+.task:has(.choice-list) .schema svg {
+  max-height: 32dvh;
+}
+.schema [data-teil]:focus {
+  outline: none;
+}
+.schema [data-teil]:focus-visible :is(rect, circle, ellipse, path, polygon):not(.hit) {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+/* Zustände: gewählt / markiert / richtig / falsch.
+   Linien (.s-linie, z. B. ein Riemen) bekommen nur die Linienfarbe, keine Füllung. */
+.schema [data-teil].is-gewaehlt :is(rect, circle, ellipse, path, polygon, line):not(.hit),
+.schema [data-teil].is-markiert :is(rect, circle, ellipse, path, polygon, line):not(.hit) {
+  stroke: var(--accent);
+}
+.schema [data-teil].is-gewaehlt :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-kanal) {
+  fill: var(--accent-soft);
+}
+/* Markiert: kräftige Kontur, helle Füllung – Details bleiben erkennbar */
+.schema [data-teil].is-markiert :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-kanal) {
+  fill: var(--accent-soft);
+}
+.schema [data-teil].is-markiert :is(rect, circle, ellipse, path, polygon, line):not(.hit) {
+  stroke-width: 3;
+}
+.schema [data-teil].is-richtig :is(rect, circle, ellipse, path, polygon, line):not(.hit) {
+  stroke: var(--ok);
+}
+.schema [data-teil].is-richtig :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-kanal) {
+  fill: var(--ok-bg);
+}
+.schema [data-teil].is-falsch :is(rect, circle, ellipse, path, polygon, line):not(.hit) {
+  stroke: var(--bad);
+}
+.schema [data-teil].is-falsch :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-kanal) {
+  fill: var(--bad-bg);
+}
+/* Beschriftungen: nur bei Info-Karten und nach dem Prüfen sichtbar */
+.schema .beschriftung {
+  display: none;
+}
+.schema.mit-beschriftung .beschriftung {
+  display: inline;
+}
+.schema text {
+  fill: currentColor;
+  stroke: none;
+  font-family: inherit;
+  font-size: 14px;
+}
+.schema .beschriftung line,
+.schema .beschriftung polyline {
+  stroke: var(--muted);
+  stroke-width: 1;
+}
+
+/* Diagnose-Szenario */
+.scenario {
+  margin: 0 0 18px;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  border-left: 6px solid var(--accent);
+  background: var(--surface);
+}
+.scenario-text {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.scenario-subtitle {
+  margin: 10px 0 2px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+.scenario-list {
+  margin: 0;
+  padding-left: 20px;
 }
 
 /* Sicherheitshinweis – bewusst auffällig */

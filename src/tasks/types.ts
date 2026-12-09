@@ -23,6 +23,12 @@ export interface TaskViewProps<T extends Task = Task, A = unknown> {
   result: boolean | null;
 }
 
+/** Zusatzwissen beim Prüfen des Contents. */
+export interface ValidationContext {
+  /** Bauteile der Zeichnung aus Feld "bild" (ID → Name), falls die Aufgabe eine gültige Zeichnung nennt. */
+  teile?: Record<string, string>;
+}
+
 /** Was nach dem Prüfen im Feedback-Bereich zusätzlich angezeigt wird. */
 export interface TaskFeedback {
   /** Die richtige Lösung (wird bei falscher Antwort gezeigt). */
@@ -39,7 +45,7 @@ export interface TaskTypeDef<T extends Task = Task, A = unknown> {
   /** false = Info-Karte: wird nicht bewertet, nur gelesen. */
   bewertet: boolean;
   /** Prüft die Rohdaten aus der JSON-Datei. Gibt Fehlermeldungen zurück (leer = alles ok). */
-  validate: (raw: Record<string, unknown>) => string[];
+  validate: (raw: Record<string, unknown>, ctx: ValidationContext) => string[];
   /** Darf "Prüfen" gedrückt werden? */
   isComplete: (task: T, answer: A | null) => boolean;
   /** Ist die Antwort richtig? */

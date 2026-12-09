@@ -10,6 +10,7 @@ import { buildCourse } from '../src/content/build';
 const root = process.cwd();
 const contentDir = join(root, 'content');
 const files: Record<string, unknown> = {};
+const bilder: Record<string, string> = {};
 let jsonFehler = 0;
 
 /** Geht rekursiv durch alle Ordner und liest jede .json-Datei. */
@@ -17,7 +18,9 @@ function walk(dir: string) {
   for (const name of readdirSync(dir)) {
     const full = join(dir, name);
     if (statSync(full).isDirectory()) walk(full);
-    else if (name.endsWith('.json')) {
+    else if (name.endsWith('.svg') && dir === join(contentDir, 'bilder')) {
+      bilder[name.replace(/\.svg$/, '')] = readFileSync(full, 'utf8');
+    } else if (name.endsWith('.json')) {
       // Gleiche Schreibweise wie in der App: "/content/…" mit Schrägstrichen
       const key = '/' + relative(root, full).split(sep).join('/');
       try {
@@ -32,7 +35,7 @@ function walk(dir: string) {
 }
 
 walk(contentDir);
-const { course, probleme } = buildCourse(files);
+const { course, probleme } = buildCourse(files, bilder);
 
 // Nach Datei gruppiert ausgeben
 const nachDatei = new Map<string, typeof probleme>();

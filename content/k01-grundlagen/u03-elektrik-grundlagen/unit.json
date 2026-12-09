@@ -1,0 +1,11 @@
+{
+  "titel": "Elektrik-Grundlagen",
+  "beschreibung": "Spannung, Strom und Widerstand, der Stromkreis im Auto mit Masse und Sicherung, und erste Messungen mit dem Multimeter. Die Basis für Zündung, Einspritzung und Fahrzeugelektrik.",
+  "quellen": "Physikalisches Grundlagenwissen (Elektrotechnik, ohmsches Gesetz) und Kfz-Elektrik-Grundlagen, wie sie in Ausbildungs-Fachbüchern (z. B. „Fachkunde Kraftfahrzeugtechnik“) behandelt werden. Erstellt aus dem Trainingswissen der KI (Claude), nicht wörtlich mit einer bestimmten Quelle abgeglichen. Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "Richtwerte für die Batteriespannung (Ruhe ca. 12,6–12,8 V voll geladen; bei laufendem Motor meist ca. 13,5–14,5 V). Moderne Autos mit Batteriemanagement können abweichen – Betriebsanleitung bzw. Herstellerangaben.",
+    "Bedienung deines Multimeters (Buchsen, Messbereiche) laut Anleitung des Messgeräts.",
+    "Diagnose-Aufgabe zu einseitig ausgefallenem Abblendlicht: Bei LED-Scheinwerfern lässt sich das Leuchtmittel oft nicht einzeln tauschen."
+  ],
+  "lektionen": ["l01-spannung-strom-widerstand", "l02-stromkreis-masse", "l03-messen"]
+}

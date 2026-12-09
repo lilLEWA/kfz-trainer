@@ -1,0 +1,126 @@
+{
+  "titel": "Sichtprüfung im Motorraum",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Vorher: sicher vorbereiten",
+      "text": "• Auf ebener Fläche parken, Motor abstellen, Feststellbremse anziehen\n• Motor **abkühlen lassen** – Teile sind lange heiß\n• Motorhaube entriegeln, öffnen und **sicher abstützen**: Haubenstange richtig einrasten bzw. prüfen, ob die Gasdruckfedern die Haube sicher halten\n• Schmuck ablegen, lange Haare zusammenbinden",
+      "sicherheitshinweis": "Der elektrische Kühlerlüfter kann auch bei abgestelltem Motor anlaufen. Hände weg vom Lüfterbereich."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a1",
+      "frage": "Bring die Vorbereitung für den Blick in den Motorraum in die richtige Reihenfolge.",
+      "schritte": [
+        "Eben parken, Motor abstellen, Feststellbremse anziehen",
+        "Motor abkühlen lassen",
+        "Motorhaube entriegeln und öffnen",
+        "Haube sicher abstützen"
+      ],
+      "erklaerung": "Die Haube sollte erst aufgehen, wenn der Motor aus und gesichert ist. Und erst wenn sie sicher abgestützt ist, beugst du dich darunter."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "Jede Motorhaube bleibt von selbst offen, man muss sie nie abstützen.",
+      "richtig": false,
+      "erklaerung": "Viele Hauben brauchen eine **Haubenstange**, die man in eine Aufnahme einhakt. Andere haben Gasdruckfedern, aber auch die können mit der Zeit nachlassen. Immer prüfen, ob die Haube sicher oben bleibt."
+    },
+    {
+      "typ": "info",
+      "titel": "Worauf du achtest",
+      "text": "• **Undichtigkeiten:** feuchte, verschmutzte Stellen, Tropfen\n• **Schläuche:** Risse, poröse oder aufgequollene Stellen\n• **Keilrippenriemen:** Risse, ausgefranste Kanten\n• **Kabel:** Bissspuren (z. B. von Mardern)\n• **Batteriepole:** weißliche oder grünliche Ablagerungen (Korrosion)\n• **Flüssigkeitsstände** zwischen MIN und MAX\n\nAuffälligkeiten lässt du in der Werkstatt ansehen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a3",
+      "frage": "Woran erkennst du, dass ein Kühlmittelschlauch getauscht werden sollte?",
+      "optionen": [
+        "An Rissen, porösen oder aufgequollenen Stellen",
+        "Daran, dass er schwarz und nicht farbig ist",
+        "Daran, dass er sich nach der Fahrt warm anfühlt",
+        "Gar nicht – Schläuche halten ein Autoleben lang"
+      ],
+      "richtig": "An Rissen, porösen oder aufgequollenen Stellen",
+      "erklaerung": "Gummi altert durch Hitze und Zeit. Ein platzender Kühlmittelschlauch kann in kurzer Zeit zum Überhitzen des Motors führen."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a4",
+      "frage": "Welcher Befund passt zu welchem Teil?",
+      "paare": [
+        { "links": "Keilrippenriemen", "rechts": "Risse oder ausgefranste Kanten" },
+        { "links": "Kühlmittelschlauch", "rechts": "porös oder aufgequollen" },
+        { "links": "Batteriepol", "rechts": "weißliche Ablagerungen" },
+        { "links": "Kabel", "rechts": "Bissspuren" }
+      ],
+      "erklaerung": "Das sind die typischen Befunde einer Sichtprüfung. Für keinen davon brauchst du Werkzeug."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a5",
+      "szenario": "Nach dem Start quietscht es einige Sekunden laut aus dem Motorraum, besonders bei Nässe.",
+      "frage": "Was ist die wahrscheinlichste Ursache?",
+      "optionen": [
+        "Der Keilrippenriemen rutscht.",
+        "Die Bremsen sind verschlissen.",
+        "Der Zahnriemen ist gerissen.",
+        "Der Tank ist fast leer."
+      ],
+      "richtig": "Der Keilrippenriemen rutscht.",
+      "erklaerung": "Ein verschlissener oder zu wenig gespannter Keilrippenriemen rutscht. Er treibt Nebenaggregate wie die Lichtmaschine an. Rutscht er, quietscht es, und bei Nässe noch mehr. Lass ihn prüfen. Reißt er, lädt z. B. die Lichtmaschine nicht mehr.",
+      "erklaerungen_falsch": {
+        "Der Zahnriemen ist gerissen.": "Mit gerissenem Zahnriemen würde der Motor gar nicht mehr laufen."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a6",
+      "aussage": "Weißlich-grüne Ablagerungen an den Batteriepolen sind Korrosion und können den Stromfluss verschlechtern.",
+      "richtig": true,
+      "erklaerung": "Korrosion erhöht den Übergangswiderstand, und der Anlasser bekommt dann womöglich nicht genug Strom. Reinigen kann man die Pole z. B. mit einer Messingbürste.",
+      "sicherheitshinweis": "Die Ablagerungen können Säurereste enthalten: Handschuhe und Schutzbrille tragen."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a7",
+      "szenario": "Nach der Fahrt riecht es süßlich aus dem Motorraum. Unter dem Auto ist eine kleine, farbige, wässrige Pfütze.",
+      "frage": "Was ist die wahrscheinlichste Ursache?",
+      "optionen": ["Kühlmittel tritt aus", "Motoröl tritt aus", "Das ist Kondenswasser der Klimaanlage", "Bremsflüssigkeit tritt aus"],
+      "richtig": "Kühlmittel tritt aus",
+      "erklaerung": "Kühlmittel ist meist farbig (z. B. grün, blau, pink) und riecht süßlich. Kondenswasser der Klimaanlage ist dagegen klar und geruchlos. Kühlmittelstand prüfen (kalt!) und Undichtigkeit beheben lassen.",
+      "sicherheitshinweis": "Kühlmittel ist giftig und schmeckt süß – für Kinder und Haustiere gefährlich. Pfützen aufwischen.",
+      "erklaerungen_falsch": {
+        "Das ist Kondenswasser der Klimaanlage": "Kondenswasser ist klar, geruchlos und tropft meist im vorderen Bereich unter dem Fahrzeug – nach Klimaanlagen-Betrieb völlig normal."
+      }
+    },
+    {
+      "typ": "auswahl",
+      "id": "a8",
+      "frage": "Du entdeckst im Motorraum angebissene Kabel (Marder). Was tust du?",
+      "optionen": [
+        "In einer Werkstatt prüfen und reparieren lassen",
+        "Mit Klebeband umwickeln und vergessen",
+        "Die Kabel herausziehen, damit der Marder nicht wiederkommt",
+        "Nichts – der Marder beißt nur Kabel, die nicht wichtig sind"
+      ],
+      "richtig": "In einer Werkstatt prüfen und reparieren lassen",
+      "erklaerung": "Marder beißen auch Zündkabel, Kühlmittelschläuche und Sensorleitungen an. Beschädigte Leitungen können zu Fehlfunktionen, Kurzschlüssen oder Kühlmittelverlust führen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a9",
+      "frage": "Wann führst du eine Sichtprüfung im Motorraum am besten durch?",
+      "optionen": [
+        "Bei abgestelltem, abgekühltem Motor",
+        "Bei laufendem Motor, damit man mehr sieht",
+        "Direkt nach einer Autobahnfahrt",
+        "Während der Fahrt"
+      ],
+      "richtig": "Bei abgestelltem, abgekühltem Motor",
+      "erklaerung": "Kalt und aus: keine Verbrennungsgefahr, keine drehenden Teile, und Flüssigkeitsstände lassen sich korrekt ablesen.",
+      "sicherheitshinweis": "Bei laufendem Motor drehen Riemen und Lüfter – Verletzungsgefahr."
+    }
+  ]
+}

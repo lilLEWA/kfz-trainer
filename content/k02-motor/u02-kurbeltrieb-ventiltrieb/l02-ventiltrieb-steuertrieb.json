@@ -1,0 +1,122 @@
+{
+  "titel": "Ventiltrieb und Zahnriemen",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Der Ventiltrieb",
+      "text": "Die **Nocken** der Nockenwelle drücken die Ventile auf, entweder direkt oder über kleine Hebel. **Ventilfedern** drücken sie wieder zu.\n\nViele moderne Motoren haben **zwei obenliegende Nockenwellen** (eine für die Einlass-, eine für die Auslassventile) und **vier Ventile pro Zylinder**: zwei Einlass- und zwei Auslassventile."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "Was schließt ein Ventil wieder, nachdem der Nocken es geöffnet hat?",
+      "optionen": ["Die Ventilfeder", "Der Kolben", "Die Zündkerze", "Der Öldruck allein"],
+      "richtig": "Die Ventilfeder",
+      "erklaerung": "Sobald sich der Nocken weitergedreht hat, zieht die gespannte Feder das Ventil wieder in seinen Sitz. So ist der Brennraum dicht."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "Viele moderne Motoren haben vier Ventile pro Zylinder.",
+      "richtig": true,
+      "erklaerung": "Zwei Einlass- und zwei Auslassventile lassen mehr Gas schneller strömen als nur zwei Ventile. Das bringt Leistung und Effizienz."
+    },
+    {
+      "typ": "info",
+      "titel": "Der Steuertrieb",
+      "bild": "steuertrieb",
+      "text": "Die Kurbelwelle treibt die Nockenwellen an, über einen **Zahnriemen** oder eine **Steuerkette**. Kurbelwelle und Nockenwellen müssen dabei immer exakt zueinander passen („synchron“ laufen).\n\nDas Nockenwellenrad ist doppelt so groß wie das Kurbelwellenrad. Dadurch dreht die Nockenwelle **halb so schnell**: Jedes Ventil öffnet nur einmal pro Arbeitsspiel, also bei zwei Kurbelwellenumdrehungen.\n\nDie **Spannrolle** hält den Riemen gespannt."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a3",
+      "bild": "steuertrieb",
+      "frage": "Tippe auf den Zahnriemen.",
+      "richtig": "zahnriemen",
+      "erklaerung": "Der Zahnriemen hat innen Zähne, die in die Zahnräder greifen. So kann er nicht durchrutschen, und Kurbel- und Nockenwelle bleiben synchron."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a4",
+      "bild": "steuertrieb",
+      "frage": "Tippe auf das Rad, das auf der Kurbelwelle sitzt.",
+      "richtig": "kurbelwellenrad",
+      "erklaerung": "Das Kurbelwellenrad ist das kleine Rad unten. Es ist halb so groß wie die Nockenwellenräder.",
+      "erklaerungen_falsch": {
+        "spannrolle": "Das ist die Spannrolle. Sie treibt nichts an, sondern hält den Riemen gespannt."
+      }
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Warum ist das Nockenwellenrad doppelt so groß wie das Kurbelwellenrad?",
+      "optionen": [
+        "Damit die Nockenwelle halb so schnell dreht.",
+        "Damit der Riemen länger hält.",
+        "Damit der Motor mehr Leistung hat.",
+        "Damit die Nockenwelle doppelt so schnell dreht."
+      ],
+      "richtig": "Damit die Nockenwelle halb so schnell dreht.",
+      "erklaerung": "Ein Arbeitsspiel dauert zwei Kurbelwellenumdrehungen. In dieser Zeit muss jedes Ventil genau einmal öffnen, also dreht sich die Nockenwelle genau einmal. Das ergibt das Verhältnis 2 : 1."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a6",
+      "bild": "steuertrieb",
+      "markiert": "spannrolle",
+      "optionen": ["Spannrolle", "Kurbelwellenrad", "Nockenwellenrad", "Lichtmaschine"],
+      "richtig": "Spannrolle",
+      "erklaerung": "Die Spannrolle drückt von außen auf den Riemen und hält ihn auf der richtigen Spannung. Sie wird beim Zahnriemenwechsel meist mitgetauscht."
+    },
+    {
+      "typ": "info",
+      "titel": "Zahnriemen und Steuerkette warten",
+      "text": "Ein **Zahnriemen** muss nach dem Intervall des Herstellers gewechselt werden (Kilometer und/oder Jahre, steht im Serviceheft). Meist werden Spannrolle und oft auch die Wasserpumpe mitgetauscht. Das ist in der Regel Werkstattarbeit.\n\nReißt der Riemen, laufen Kurbel- und Nockenwelle nicht mehr synchron. Bei **vielen Motoren** stoßen dann Kolben und Ventile zusammen.\n\n**Steuerketten** halten oft sehr lange, können sich aber längen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a7",
+      "aussage": "Einen Zahnriemen wechselt man erst, wenn er hörbar Geräusche macht.",
+      "richtig": false,
+      "erklaerung": "Ein Zahnriemen kündigt sein Reißen oft **nicht** an. Deshalb wechselt man ihn vorbeugend nach dem Herstellerintervall. Das ist viel günstiger als ein Motorschaden."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a8",
+      "frage": "Was kann passieren, wenn bei vielen Motoren der Zahnriemen während der Fahrt reißt?",
+      "optionen": [
+        "Kolben und Ventile stoßen zusammen – schwerer Motorschaden.",
+        "Nichts, der Motor läuft einfach weiter.",
+        "Nur die Klimaanlage fällt aus.",
+        "Das Auto schaltet in den Notlauf und fährt normal weiter."
+      ],
+      "richtig": "Kolben und Ventile stoßen zusammen – schwerer Motorschaden.",
+      "erklaerung": "Die Nockenwelle bleibt stehen und manche Ventile bleiben offen, während die Kurbelwelle noch weiterdreht. Dann schlagen die Kolben gegen die offenen Ventile. Ventile verbiegen sich, im schlimmsten Fall ist der Motor ein Totalschaden."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a9",
+      "szenario": "Ein Motor mit Steuerkette rasselt nach dem Kaltstart einige Sekunden laut, dann wird es leiser.",
+      "frage": "Was ist ein sinnvoller nächster Schritt?",
+      "optionen": [
+        "In einer Werkstatt prüfen lassen",
+        "Ignorieren – Steuerketten halten ewig",
+        "Dickeres Motoröl einfüllen, damit es leiser wird",
+        "Die Kette selbst nachspannen"
+      ],
+      "richtig": "In einer Werkstatt prüfen lassen",
+      "erklaerung": "Rasseln beim Kaltstart ist ein typisches Anzeichen für eine gelängte Kette oder einen schwachen Kettenspanner. Es gibt aber auch andere mögliche Ursachen. Eine Werkstatt kann das gezielt prüfen. Springt eine gelängte Kette über, droht wie beim Zahnriemen ein schwerer Schaden.",
+      "erklaerungen_falsch": {
+        "Dickeres Motoröl einfüllen, damit es leiser wird": "Ein nicht freigegebenes Öl kann das Geräusch überdecken und neue Probleme schaffen. Die Ursache bleibt. Es gilt immer die Ölspezifikation des Herstellers."
+      }
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a10",
+      "text": "Die Nockenwelle wird von der {{Kurbelwelle}} angetrieben und dreht {{halb}} so schnell.",
+      "ablenker": ["doppelt", "Lichtmaschine"],
+      "erklaerung": "Verhältnis 2 : 1: Zwei Kurbelwellenumdrehungen ergeben eine Nockenwellenumdrehung, also ein Arbeitsspiel."
+    }
+  ]
+}

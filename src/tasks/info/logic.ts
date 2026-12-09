@@ -7,11 +7,13 @@ export interface InfoTask extends Task {
   typ: 'info';
   titel?: string;
   text: string;
+  /** Optional: Zeichnung aus content/bilder/, wird mit Beschriftung gezeigt */
+  bild?: string;
 }
 
 export function validateInfo(raw: Record<string, unknown>): string[] {
   const errors: string[] = [];
-  rejectUnknownFields(raw, ['titel', 'text'], errors);
+  rejectUnknownFields(raw, ['titel', 'text', 'bild'], errors);
   optionalText(raw, 'titel', errors);
   const text = requireText(raw, 'text', errors);
   if (text && text.length > 600) {

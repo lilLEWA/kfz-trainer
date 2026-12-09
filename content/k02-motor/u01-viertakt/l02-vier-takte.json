@@ -1,0 +1,118 @@
+{
+  "titel": "Die vier Takte",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Ein Arbeitsspiel in vier Takten",
+      "text": "**1. Ansaugen:** Das Einlassventil ist offen, der Kolben geht nach unten und saugt Luft bzw. Gemisch an.\n**2. Verdichten:** Beide Ventile sind zu, der Kolben geht nach oben und presst die Füllung zusammen.\n**3. Arbeiten:** Die Füllung wird gezündet, der Verbrennungsdruck drückt den Kolben nach unten.\n**4. Ausstoßen:** Das Auslassventil ist offen, der Kolben geht nach oben und schiebt das Abgas hinaus."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a1",
+      "frage": "Bring die vier Takte in die richtige Reihenfolge.",
+      "schritte": ["Ansaugen", "Verdichten", "Arbeiten", "Ausstoßen"],
+      "erklaerung": "Merkhilfe: **Saugen – Pressen – Arbeiten – Ausstoßen**. Danach beginnt alles von vorn."
+    },
+    {
+      "typ": "info",
+      "titel": "Takte erkennen",
+      "text": "Auf den Zeichnungen erkennst du jeden Takt an drei Dingen:\n\n• **Welches Ventil ist offen?** (Offen = nach unten in den Zylinder gedrückt)\n• **In welche Richtung bewegt sich der Kolben?** (Pfeil)\n• **Gibt es einen Zündfunken?**\n\nDie Zylinder in den Zeichnungen stehen absichtlich durcheinander – du musst sie an diesen Merkmalen erkennen."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a2",
+      "bild": "viertakt",
+      "frage": "Tippe auf den Zylinder im Takt „Ansaugen“.",
+      "richtig": "ansaugen",
+      "erklaerung": "Beim Ansaugen ist das **Einlassventil** offen und der Kolben bewegt sich **nach unten**. So entsteht ein Unterdruck, der Luft bzw. Gemisch hineinzieht.",
+      "erklaerungen_falsch": {
+        "ausstossen": "Hier ist das **Auslassventil** offen und der Kolben geht nach oben – das ist Ausstoßen.",
+        "arbeiten": "Hier sind beide Ventile zu und es gibt einen Zündfunken – das ist der Arbeitstakt."
+      }
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a3",
+      "bild": "viertakt-b",
+      "frage": "Tippe auf den Zylinder im Arbeitstakt.",
+      "richtig": "arbeiten",
+      "erklaerung": "Arbeitstakt: Beide Ventile sind zu, der **Zündfunke** hat das Gemisch entzündet, und der Druck schiebt den Kolben **nach unten**.",
+      "erklaerungen_falsch": {
+        "verdichten": "Hier sind zwar auch beide Ventile zu, aber der Kolben geht nach oben – das ist Verdichten."
+      }
+    },
+    {
+      "typ": "auswahl",
+      "id": "a4",
+      "frage": "In welchem Takt sind beide Ventile geschlossen und der Kolben bewegt sich nach oben?",
+      "optionen": ["Verdichten", "Arbeiten", "Ansaugen", "Ausstoßen"],
+      "richtig": "Verdichten",
+      "erklaerung": "Beim Verdichten muss der Brennraum dicht sein, sonst entweicht die Füllung. Deshalb sind beide Ventile zu, während der Kolben nach oben drückt.",
+      "erklaerungen_falsch": {
+        "Arbeiten": "Im Arbeitstakt sind die Ventile auch zu, aber der Kolben wird nach **unten** gedrückt."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a5",
+      "aussage": "Nur im Arbeitstakt gibt der Kolben Kraft an die Kurbelwelle ab.",
+      "richtig": true,
+      "erklaerung": "Die anderen drei Takte kosten Energie. Diese kommt aus dem Schwung der Kurbelwelle und des Schwungrads und bei Mehrzylindermotoren von den anderen Zylindern."
+    },
+    {
+      "typ": "info",
+      "titel": "OT, UT und Hubraum",
+      "text": "**OT (oberer Totpunkt):** der höchste Punkt des Kolbens. **UT (unterer Totpunkt):** der tiefste.\n\nDie Strecke dazwischen ist der **Hub**. Das Volumen, das der Kolben dabei verdrängt, mal die Zahl der Zylinder ergibt den **Hubraum**, z. B. „1,6 Liter“.\n\nFür ein Arbeitsspiel, also alle vier Takte, dreht sich die Kurbelwelle **zweimal**."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a6",
+      "frage": "Wie viele Umdrehungen macht die Kurbelwelle während eines vollständigen Arbeitsspiels?",
+      "optionen": ["2", "1", "4", "½"],
+      "richtig": "2",
+      "erklaerung": "Jeder Takt ist ein Kolbenweg (rauf oder runter), also eine halbe Umdrehung. Vier Takte ergeben **zwei** Umdrehungen. Deshalb heißt es auch Viertakt.",
+      "erklaerungen_falsch": {
+        "4": "Vier Takte sind vier Kolbenwege. Pro Umdrehung bewegt sich der Kolben aber einmal hoch und einmal runter, macht also zwei Takte."
+      }
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a7",
+      "text": "Der höchste Punkt des Kolbens heißt {{oberer Totpunkt}}, der tiefste {{unterer Totpunkt}}.",
+      "ablenker": ["Brennpunkt", "Wendepunkt"],
+      "erklaerung": "„Tot“, weil der Kolben dort kurz stillsteht, bevor er die Richtung wechselt. Abgekürzt OT und UT – diese Begriffe tauchen z. B. bei der Zündzeitpunkt-Einstellung auf."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a8",
+      "bild": "viertakt-b",
+      "markiert": "ansaugen",
+      "frage": "Welcher Takt ist markiert?",
+      "optionen": ["Ansaugen", "Verdichten", "Arbeiten", "Ausstoßen"],
+      "richtig": "Ansaugen",
+      "erklaerung": "Einlassventil (links) offen, Kolben bewegt sich nach unten, Luft strömt hinein: **Ansaugen**."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a9",
+      "frage": "Warum laufen die Takte bei einem Vierzylinder in jedem Zylinder versetzt?",
+      "optionen": [
+        "Damit der Motor gleichmäßiger läuft.",
+        "Damit weniger Kraftstoff verbraucht wird.",
+        "Damit der Motor leiser startet.",
+        "Damit die Nockenwelle schneller dreht."
+      ],
+      "richtig": "Damit der Motor gleichmäßiger läuft.",
+      "erklaerung": "Bei vier Zylindern ist zu jedem Zeitpunkt ungefähr ein Zylinder im Arbeitstakt. Das ergibt einen viel runderen Lauf als bei einem Einzylinder, der nur bei jeder zweiten Umdrehung einen Kraftstoß liefert."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a10",
+      "bild": "viertakt",
+      "frage": "Tippe auf den Takt, in dem die Abgase hinausgeschoben werden.",
+      "richtig": "ausstossen",
+      "erklaerung": "Ausstoßen: **Auslassventil** (rechts) offen, der Kolben geht nach oben und schiebt die verbrannten Gase hinaus."
+    }
+  ]
+}

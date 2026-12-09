@@ -1,0 +1,111 @@
+{
+  "titel": "Messen mit dem Multimeter",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Das Multimeter",
+      "text": "Ein Multimeter misst Spannung (V), Strom (A) und Widerstand (Ω). Für Einsteiger am wichtigsten ist die **Spannungsmessung**.\n\nIm Auto gibt es **Gleichspannung**. Am Drehschalter ist sie mit V und einer geraden Linie markiert (DC), nicht mit der Wellenlinie (AC, Wechselspannung).\n\nDas schwarze Messkabel steckt in der Buchse **COM**, das rote in der Buchse **V**."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "Welche Einstellung brauchst du, um die Spannung der Autobatterie zu messen?",
+      "optionen": ["Gleichspannung (V mit gerader Linie, DC)", "Wechselspannung (V mit Wellenlinie, AC)", "Widerstand (Ω)", "Strom (A)"],
+      "richtig": "Gleichspannung (V mit gerader Linie, DC)",
+      "erklaerung": "Eine Batterie liefert Gleichspannung. Wechselspannung (AC) ist z. B. die Spannung aus der Haussteckdose.",
+      "erklaerungen_falsch": {
+        "Strom (A)": "Auf Stromstärke eingestellt hat das Messgerät fast keinen Widerstand. An den Batteriepolen würdest du einen Kurzschluss durch das Messgerät erzeugen."
+      }
+    },
+    {
+      "typ": "info",
+      "titel": "So wird gemessen",
+      "text": "**Spannung** misst man **parallel**: Die rote Spitze kommt an Plus, die schwarze an Minus bzw. Masse. Der Stromkreis bleibt dabei, wie er ist.\n\n**Strom** misst man **in Reihe**: Man trennt den Kreis auf und setzt das Messgerät dazwischen. Für Einsteiger ist das selten nötig.\n\n**Widerstand** und Durchgang misst man nur am **spannungsfreien** Bauteil."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "Spannung misst man, indem man das Messgerät parallel zum Bauteil oder zur Batterie anschließt.",
+      "richtig": true,
+      "erklaerung": "Man hält die Messspitzen an die beiden Punkte, zwischen denen die Spannung gemessen werden soll. Der Stromkreis muss dafür nicht aufgetrennt werden."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a3",
+      "frage": "Was gehört zusammen?",
+      "paare": [
+        { "links": "Spannung", "rechts": "parallel messen" },
+        { "links": "Strom", "rechts": "in Reihe messen" },
+        { "links": "Widerstand", "rechts": "nur ohne Spannung messen" },
+        { "links": "COM-Buchse", "rechts": "schwarzes Messkabel" }
+      ],
+      "erklaerung": "Die wichtigste Regel für den Anfang: Prüfe vor jeder Messung, ob Drehschalter und Buchsen zur Messung passen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a4",
+      "aussage": "Den Widerstand eines Bauteils kann man messen, während Strom durch den Stromkreis fließt.",
+      "richtig": false,
+      "erklaerung": "Bei der Widerstandsmessung schickt das Messgerät selbst einen kleinen Prüfstrom durch das Bauteil. Liegt zusätzlich Spannung an, ist das Ergebnis falsch, und das Messgerät kann Schaden nehmen."
+    },
+    {
+      "typ": "info",
+      "titel": "Batteriespannung richtig deuten",
+      "text": "Richtwerte für eine 12-V-Bleibatterie, gemessen bei abgestelltem Motor nach einigen Stunden Standzeit:\n\n• etwa **12,6–12,8 V**: voll geladen\n• unter etwa **12,4 V**: deutlich entladen, sollte geladen werden\n\nBei **laufendem Motor** lädt die Lichtmaschine. Dann liegen meist etwa **13,5–14,5 V** an.\n\nModerne Autos mit Batteriemanagement können davon abweichen.",
+      "hinweis_autor": "Richtwerte aus allgemeinem Fachwissen; AGM-/EFB-Batterien und intelligente Laderegelung können leicht abweichen. Bitte gegenprüfen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Nach einer Nacht Standzeit misst du an der Batterie 12,7 V. Wie ist sie geladen?",
+      "optionen": ["Gut bzw. voll geladen", "Fast leer", "Defekt – sofort tauschen", "Überladen"],
+      "richtig": "Gut bzw. voll geladen",
+      "erklaerung": "12,6–12,8 V in Ruhe bedeutet: voll geladen. Wichtig ist das Messen nach einer Standzeit. Direkt nach der Fahrt ist die Spannung oft noch höher und täuscht."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a6",
+      "text": "Läuft der Motor, liegt an der Batterie meist deutlich mehr als {{13}} Volt an, weil die {{Lichtmaschine}} lädt.",
+      "ablenker": ["9", "Anlasser"],
+      "erklaerung": "Damit die Batterie geladen wird, muss die Ladespannung höher sein als die Batteriespannung. Typisch sind etwa 13,5–14,5 V."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a7",
+      "szenario": "Der Motor läuft im Leerlauf. Du misst an der Batterie nur 12,2 V.",
+      "befunde": ["Die Batterie-Kontrollleuchte im Cockpit leuchtet."],
+      "frage": "Was ist die wahrscheinlichste Erklärung?",
+      "optionen": [
+        "Die Batterie wird nicht geladen.",
+        "Alles normal – so soll es sein.",
+        "Die Batterie ist überladen.",
+        "Der Anlasser läuft noch mit."
+      ],
+      "richtig": "Die Batterie wird nicht geladen.",
+      "erklaerung": "Bei laufendem Motor sollte die Spannung deutlich über der Ruhespannung liegen. 12,2 V und die leuchtende Batterie-Kontrollleuchte deuten darauf hin, dass nicht geladen wird. Mögliche Ursachen sind die Lichtmaschine, ihr Regler, der Antriebsriemen oder Kabelverbindungen. Das Auto fährt dann nur noch, bis die Batterie leer ist.",
+      "hinweis_autor": "Manche Autos senken die Ladespannung per Batteriemanagement zeitweise ab. Deshalb ist die leuchtende Batterie-Kontrollleuchte als Befund dabei."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a8",
+      "szenario": "Morgens beim Startversuch klickt es nur, der Motor dreht sich nicht. Gestern war alles normal.",
+      "befunde": ["Die Innenbeleuchtung leuchtet nur schwach.", "Du misst an der Batterie 11,8 V."],
+      "frage": "Was ist die wahrscheinlichste Ursache?",
+      "optionen": ["Die Batterie ist entladen.", "Der Tank ist leer.", "Die Zündkerzen sind verschlissen.", "Der Luftfilter ist verstopft."],
+      "richtig": "Die Batterie ist entladen.",
+      "erklaerung": "11,8 V in Ruhe ist deutlich zu wenig, um den Anlasser kräftig zu drehen. Mögliche Gründe sind ein vergessenes Licht, Kälte, eine alte Batterie oder ein Verbraucher, der im Stand Strom zieht. Abhilfe: laden oder Starthilfe. Passiert es wieder, die Batterie prüfen lassen.",
+      "erklaerungen_falsch": {
+        "Der Tank ist leer.": "Mit leerem Tank würde der Anlasser den Motor trotzdem normal drehen, er würde nur nicht anspringen."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a9",
+      "aussage": "Man kann die Batteriespannung messen, indem man das Multimeter auf „Strom (A)“ stellt und an die Pole hält.",
+      "richtig": false,
+      "erklaerung": "In der Stellung „Strom“ hat das Messgerät fast keinen Widerstand. An den Polen entsteht ein Kurzschluss durch das Messgerät. Die Sicherung im Messgerät brennt durch, im schlimmsten Fall wird es zerstört. Für die Batteriespannung: **Gleichspannung (V, DC)**.",
+      "sicherheitshinweis": "Vor jeder Messung Drehschalter und Buchsen kontrollieren."
+    }
+  ]
+}

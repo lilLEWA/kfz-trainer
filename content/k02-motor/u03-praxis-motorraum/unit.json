@@ -1,0 +1,11 @@
+{
+  "titel": "Praxis: Der Motorraum",
+  "beschreibung": "Die wichtigsten Teile im Motorraum erkennen und eine einfache Sichtprüfung sicher durchführen.",
+  "quellen": "Allgemeines Praxiswissen aus Betriebsanleitungen und Werkstatt-Ratgebern. Erstellt aus dem Trainingswissen der KI (Claude). Die Zeichnung „motorraum“ ist ein erfundenes Beispiel – die Anordnung ist bei jedem Auto anders. Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "Wo die Teile in deinem eigenen Motorraum sitzen und wie die Symbole auf den Deckeln aussehen – Betriebsanleitung.",
+    "Aussage zu farbig markierten Griffen/Deckeln (gelb/orange) – das ist bei vielen, aber nicht allen Herstellern üblich.",
+    "Ob die Motorhaube deines Autos eine Haubenstange oder Gasdruckfedern hat."
+  ],
+  "lektionen": ["l01-orientierung", "l02-sichtpruefung"]
+}

@@ -1,0 +1,5 @@
+{
+  "titel": "Motor",
+  "beschreibung": "Wie ein Verbrennungsmotor arbeitet: Bauteile, Viertaktprinzip, Kurbel- und Ventiltrieb, typische Symptome – und dein erster Blick in den Motorraum.",
+  "units": ["u01-viertakt", "u02-kurbeltrieb-ventiltrieb", "u03-praxis-motorraum"]
+}

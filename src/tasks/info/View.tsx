@@ -1,5 +1,6 @@
 // Darstellung einer Info-Karte: Titel + Text in Absätzen. **fett** wird fett dargestellt.
 import type { ReactNode } from 'react';
+import { Schema } from '../../components/Schema';
 import type { TaskViewProps } from '../types';
 import type { InfoTask } from './logic';
 
@@ -15,6 +16,7 @@ export function InfoView({ task }: TaskViewProps<InfoTask, null>) {
     <div className="task info-card">
       <p className="task-label">Neues Wissen</p>
       {task.titel && <h2 className="task-question">{task.titel}</h2>}
+      {task._svg && <Schema svg={task._svg} beschriftet label={`Beschriftete Zeichnung: ${task.titel ?? ''}`} />}
       {task.text.split(/\n\s*\n/).map((absatz, i) => (
         <p key={i} className="info-text">
           {renderBold(absatz)}

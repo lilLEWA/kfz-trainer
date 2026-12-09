@@ -68,6 +68,12 @@ describe('Content zusammenbauen', () => {
     expect(probleme.filter((p) => p.stufe === 'hinweis').map((p) => p.meldung).join()).toMatch(/empfohlen.*nirgends/s);
   });
 
+  it('warnt, wenn die richtige Antwort deutlich die längste ist', () => {
+    const verraeterisch = { ...mc('t1'), optionen: ['Kurz', 'Eine sehr viel längere und ausführliche Antwort'], richtig: 'Eine sehr viel längere und ausführliche Antwort' };
+    const { probleme } = buildCourse(files({ '/content/k1/u1/test.json': { status: 'ungeprüft', aufgaben: [verraeterisch] } }));
+    expect(probleme.some((p) => p.stufe === 'hinweis' && p.meldung.includes('verrät'))).toBe(true);
+  });
+
   it('nimmt bei ungültigem Status "ungeprüft" an', () => {
     const { course, probleme } = buildCourse(
       files({ '/content/k1/u1/test.json': { status: 'fertig', aufgaben: [mc('t1')] } }),

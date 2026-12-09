@@ -1,0 +1,108 @@
+{
+  "titel": "Otto und Diesel im Vergleich",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Gleiches Prinzip, andere Zündung",
+      "text": "Otto- und Dieselmotor arbeiten beide im Viertakt und haben die gleichen Grundbauteile.\n\n**Ottomotor:** Meist wird ein Gemisch aus Luft und Benzin verdichtet. Bei der **Direkteinspritzung** wird im Ansaugtakt nur Luft angesaugt und das Benzin später eingespritzt. Gezündet wird mit der **Zündkerze**.\n\n**Diesel:** verdichtet **nur Luft**, und zwar so stark, dass sie sehr heiß wird. Der eingespritzte Diesel entzündet sich darin selbst."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a1",
+      "frage": "Was gehört zusammen?",
+      "paare": [
+        { "links": "Zündkerze", "rechts": "zündet beim Ottomotor" },
+        { "links": "Glühkerze", "rechts": "hilft dem kalten Diesel" },
+        { "links": "Selbstzündung", "rechts": "Diesel zündet in heißer Luft" },
+        { "links": "Fremdzündung", "rechts": "ein Funke löst die Zündung aus" }
+      ],
+      "erklaerung": "Der zentrale Unterschied ist die Zündung: Funke beim Otto, Hitze der verdichteten Luft beim Diesel."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a2",
+      "frage": "Was verdichtet ein Dieselmotor im Verdichtungstakt?",
+      "optionen": ["Nur Luft", "Ein Gemisch aus Luft und Diesel", "Abgas", "Luft und Motoröl"],
+      "richtig": "Nur Luft",
+      "erklaerung": "Der Diesel wird erst am Ende des Verdichtungstakts in die heiße Luft eingespritzt. Würde er früher mitverdichtet, könnte er sich unkontrolliert zu früh entzünden."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a3",
+      "aussage": "Ein Dieselmotor verdichtet stärker als ein Ottomotor.",
+      "richtig": true,
+      "erklaerung": "Nur durch die sehr starke Verdichtung wird die Luft heiß genug für die Selbstzündung. Dieselmotoren sind deshalb robuster gebaut."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a4",
+      "frage": "Warum verdichtet ein Ottomotor das Gemisch nicht so stark wie ein Diesel?",
+      "optionen": [
+        "Es würde sich sonst unkontrolliert selbst entzünden.",
+        "Benzin lässt sich grundsätzlich nicht verdichten.",
+        "Die Zündkerze würde dabei sofort schmelzen.",
+        "Der Motor würde zu wenig Abgas erzeugen."
+      ],
+      "richtig": "Es würde sich sonst unkontrolliert selbst entzünden.",
+      "erklaerung": "Beim Ottomotor soll die Zündkerze den Zeitpunkt der Zündung bestimmen. Zu starke Verdichtung führt zu unkontrollierten Selbstzündungen, dem sogenannten **Klopfen**, das den Motor schädigen kann."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a5",
+      "aussage": "Glühkerzen zünden beim Diesel bei jeder Verbrennung den Kraftstoff.",
+      "richtig": false,
+      "erklaerung": "Glühkerzen heizen nur beim **Kaltstart** und in der Warmlaufphase den Brennraum vor. Im normalen Betrieb reicht die Hitze der verdichteten Luft."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a6",
+      "text": "Beim Diesel wird der Kraftstoff in die stark {{verdichtete}} und dadurch heiße {{Luft}} eingespritzt.",
+      "ablenker": ["gekühlte", "Abgas"],
+      "erklaerung": "Luft erhitzt sich beim Zusammenpressen. Beim Diesel wird sie so heiß, dass der eingespritzte Kraftstoff sofort zündet."
+    },
+    {
+      "typ": "info",
+      "titel": "Falsch getankt?",
+      "text": "Benzin im Diesel oder Diesel im Benziner kann teure Schäden verursachen, z. B. an der Einspritzanlage.\n\nWer es noch an der Tankstelle bemerkt: **Motor nicht starten und die Zündung gar nicht erst einschalten.** Bei vielen Autos läuft die Kraftstoffpumpe schon beim Einschalten der Zündung an. Dann die Pannenhilfe rufen: Der Tank muss fachgerecht abgepumpt werden.",
+      "sicherheitshinweis": "Kraftstoff nie selbst absaugen oder ablassen – Brand- und Gesundheitsgefahr."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a7",
+      "szenario": "An der Kasse fällt dir auf, dass du Benzin in deinen Diesel getankt hast. Der Motor ist noch aus.",
+      "frage": "Was tust du?",
+      "optionen": [
+        "Zündung aus lassen, nicht starten und die Pannenhilfe rufen",
+        "Mit Diesel volltanken, dann verdünnt es sich",
+        "Kurz starten, um zu prüfen, ob er läuft",
+        "Ein Additiv aus dem Tankstellen-Shop dazugeben"
+      ],
+      "richtig": "Zündung aus lassen, nicht starten und die Pannenhilfe rufen",
+      "erklaerung": "Solange kein falscher Kraftstoff durch Pumpe und Einspritzanlage gelaufen ist, ist der Schaden meist auf das Abpumpen begrenzt. Jeder Startversuch kann ihn deutlich vergrößern.",
+      "erklaerungen_falsch": {
+        "Mit Diesel volltanken, dann verdünnt es sich": "Schon ein kleiner Anteil Benzin kann einer modernen Diesel-Einspritzanlage schaden. Verdünnen ist keine sichere Lösung."
+      }
+    },
+    {
+      "typ": "diagnose",
+      "id": "a8",
+      "szenario": "Ein älterer Diesel springt bei Frost sehr schlecht an, im Sommer problemlos.",
+      "befunde": ["Der Anlasser dreht den Motor kräftig und normal schnell.", "Die Vorglüh-Kontrollleuchte geht wie gewohnt an und aus."],
+      "frage": "Welches Bauteil ist ein naheliegender Verdacht?",
+      "optionen": ["Die Glühkerzen", "Die Zündkerzen", "Der Auspuff", "Die Bremsen"],
+      "richtig": "Die Glühkerzen",
+      "erklaerung": "Bei Kälte reicht die Verdichtungswärme allein oft nicht. Dann helfen die Glühkerzen. Sind eine oder mehrere defekt, springt der Diesel kalt schlecht an. Weil der Anlasser normal dreht, ist eine schwache Batterie weniger wahrscheinlich. Die Glühkerzen prüft man mit einer Messung oder über den Fehlerspeicher.",
+      "erklaerungen_falsch": {
+        "Die Zündkerzen": "Ein Dieselmotor hat keine Zündkerzen."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a9",
+      "aussage": "Bei einem Benzin-Direkteinspritzer wird der Kraftstoff direkt in den Brennraum eingespritzt.",
+      "richtig": true,
+      "erklaerung": "Darum heißt es „Direkt“-Einspritzung. Bei der älteren Saugrohreinspritzung wird das Benzin dagegen vor dem Einlassventil in die angesaugte Luft gespritzt."
+    }
+  ]
+}

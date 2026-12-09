@@ -50,9 +50,9 @@
       "frage": "Was haben alle Hybridfahrzeuge gemeinsam?",
       "optionen": [
         "Sie haben einen Verbrennungsmotor und einen Elektromotor.",
-        "Man kann sie an der Steckdose laden.",
-        "Sie fahren nur elektrisch.",
-        "Sie haben keine 12-Volt-Batterie."
+        "Man kann sie alle an der Steckdose oder Ladesäule laden.",
+        "Sie fahren immer rein elektrisch, ohne Verbrenner.",
+        "Sie brauchen keine 12-Volt-Batterie für das Bordnetz."
       ],
       "richtig": "Sie haben einen Verbrennungsmotor und einen Elektromotor.",
       "erklaerung": "„Hybrid“ heißt gemischt: Verbrenner und Elektromotor arbeiten zusammen. An der Steckdose laden kann man nur **Plug-in**-Hybride."

@@ -21,6 +21,9 @@ export interface Task {
   key: string;
   /** Optionaler Sicherheitshinweis, wird deutlich hervorgehoben angezeigt. */
   sicherheitshinweis?: string;
+  /** Vom Lader angehängt, wenn die Aufgabe ein Bild nennt: SVG-Text und Bauteilnamen. */
+  _svg?: string;
+  _teile?: Record<string, string>;
   [feld: string]: unknown;
 }
 

@@ -1,0 +1,111 @@
+{
+  "titel": "Die Bauteile eines Zylinders",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "So ist ein Zylinder aufgebaut",
+      "bild": "motor-schnitt",
+      "text": "Im **Zylinder** bewegt sich der **Kolben** auf und ab. Oben schließt der **Zylinderkopf** den Zylinder ab. Der Raum zwischen Kolben und Zylinderkopf ist der **Brennraum**.\n\nDas **Pleuel** verbindet den Kolben mit der **Kurbelwelle**. Zusammen wandeln sie das Auf und Ab in eine Drehung. Darunter sitzt die **Ölwanne** mit dem Motoröl."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a1",
+      "bild": "motor-schnitt",
+      "frage": "Tippe auf den Kolben.",
+      "richtig": "kolben",
+      "erklaerung": "Der Kolben ist der „Stempel“, der im Zylinder auf und ab läuft. Auf ihn drückt der Verbrennungsdruck."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a2",
+      "bild": "motor-schnitt",
+      "frage": "Tippe auf die Kurbelwelle.",
+      "richtig": "kurbelwelle",
+      "erklaerung": "Die Kurbelwelle sitzt unten im Motor. Über sie gibt der Motor seine Kraft als Drehbewegung an das Getriebe weiter.",
+      "erklaerungen_falsch": {
+        "pleuel": "Das ist das Pleuel. Es verbindet den Kolben mit der Kurbelwelle, die darunter sitzt.",
+        "nockenwelle": "Das ist eine Nockenwelle. Sie sitzt oben im Zylinderkopf und öffnet die Ventile."
+      }
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a3",
+      "bild": "motor-schnitt",
+      "markiert": "pleuel",
+      "optionen": ["Pleuel (Pleuelstange)", "Nockenwelle", "Kurbelwelle", "Zylinderkopf"],
+      "richtig": "Pleuel (Pleuelstange)",
+      "erklaerung": "Das Pleuel ist oben über den Kolbenbolzen mit dem Kolben und unten mit der Kurbelwelle verbunden. Es überträgt die Kraft vom Kolben auf die Kurbelwelle."
+    },
+    {
+      "typ": "info",
+      "titel": "Ventile, Nockenwelle, Zündkerze",
+      "bild": "motor-schnitt",
+      "text": "Das **Einlassventil** lässt Luft bzw. Kraftstoff-Luft-Gemisch in den Brennraum, das **Auslassventil** lässt die Abgase hinaus.\n\nGeöffnet werden die Ventile von der **Nockenwelle**, geschlossen von Ventilfedern.\n\nBeim Ottomotor sitzt in der Mitte die **Zündkerze**. Sie zündet das Gemisch."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a4",
+      "bild": "motor-schnitt",
+      "frage": "Durch welches Ventil strömt das Abgas hinaus? Tippe darauf.",
+      "richtig": "auslassventil",
+      "erklaerung": "Durch das **Auslassventil** verlassen die Abgase den Brennraum und gelangen in die Abgasanlage.",
+      "erklaerungen_falsch": {
+        "einlassventil": "Das ist das Einlassventil – durch das strömt Luft bzw. Gemisch hinein."
+      }
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a5",
+      "bild": "motor-schnitt",
+      "frage": "Tippe auf das Bauteil, das die Ventile öffnet.",
+      "richtig": "nockenwelle",
+      "erklaerung": "Die Nockenwelle hat eiförmige Nocken. Dreht sie sich, drückt der „spitze“ Teil des Nockens das Ventil auf."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a6",
+      "frage": "Welches Bauteil hat welche Aufgabe?",
+      "paare": [
+        { "links": "Kolben", "rechts": "bewegt sich im Zylinder auf und ab" },
+        { "links": "Pleuel", "rechts": "verbindet Kolben und Kurbelwelle" },
+        { "links": "Kurbelwelle", "rechts": "macht aus Hub eine Drehung" },
+        { "links": "Nockenwelle", "rechts": "öffnet die Ventile" }
+      ],
+      "erklaerung": "Kolben, Pleuel und Kurbelwelle bilden zusammen den **Kurbeltrieb**. Nockenwelle und Ventile bilden den **Ventiltrieb**. Beide lernst du in der nächsten Unit genauer kennen."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a7",
+      "bild": "motor-schnitt",
+      "markiert": "brennraum",
+      "frage": "Wie heißt der markierte Raum?",
+      "optionen": ["Brennraum", "Ölwanne", "Kurbelgehäuse", "Auslasskanal"],
+      "richtig": "Brennraum",
+      "erklaerung": "Im Brennraum zwischen Kolben und Zylinderkopf wird das Gemisch verdichtet und verbrannt."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a8",
+      "aussage": "Die Ölwanne sitzt oben auf dem Motor.",
+      "richtig": false,
+      "erklaerung": "Die Ölwanne bildet den **unteren** Abschluss des Motors. Dort sammelt sich das Motoröl, bevor die Ölpumpe es wieder zu den Schmierstellen pumpt."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a9",
+      "bild": "motor-schnitt",
+      "frage": "Tippe auf die Zündkerze.",
+      "richtig": "zuendkerze",
+      "erklaerung": "Die Zündkerze ragt von oben in den Brennraum. An ihrer Spitze springt der Zündfunke über."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a10",
+      "frage": "Was wandelt die Auf-und-ab-Bewegung des Kolbens in eine Drehbewegung um?",
+      "optionen": ["Pleuel und Kurbelwelle", "Nockenwelle und Ventile", "Zündkerze und Brennraum", "Ölwanne und Ölpumpe"],
+      "richtig": "Pleuel und Kurbelwelle",
+      "erklaerung": "Das Prinzip kennst du vom Fahrrad: Deine Beine treten auf und ab, die Kurbel macht daraus eine Drehung. Genau so arbeiten Pleuel und Kurbelwelle."
+    }
+  ]
+}

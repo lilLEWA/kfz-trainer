@@ -27,9 +27,9 @@
       "frage": "Warum darf man den Kühlmittel-Deckel bei heißem Motor nicht öffnen?",
       "optionen": [
         "Das System steht unter Druck, heißes Kühlmittel kann herausspritzen.",
-        "Sonst gelangt Luft in den Motor.",
-        "Das Kühlmittel würde sonst gefrieren.",
-        "Der Deckel geht nur mit Spezialwerkzeug auf."
+        "Sonst gelangt Luft in den Motor und er läuft danach unrund.",
+        "Das Kühlmittel würde durch die kalte Außenluft sofort gefrieren.",
+        "Der Deckel lässt sich warm nur mit Spezialwerkzeug öffnen."
       ],
       "richtig": "Das System steht unter Druck, heißes Kühlmittel kann herausspritzen.",
       "erklaerung": "Sinkt der Druck schlagartig, kann das über 100 °C heiße Kühlmittel sofort aufkochen und herausschießen. Das kann schwere Verbrühungen verursachen.",
@@ -59,15 +59,15 @@
       "id": "a4",
       "frage": "Warum klemmt man beim Abklemmen zuerst den Minuspol ab?",
       "optionen": [
-        "Weil er mit der Karosserie verbunden ist. So verursacht ein Werkzeug am Pluspol keinen Kurzschluss, wenn es die Karosserie berührt.",
-        "Weil am Minuspol die höhere Spannung anliegt.",
-        "Weil die Batterie sonst ausläuft.",
-        "Das ist egal, beide Reihenfolgen sind gleich sicher."
+        "Weil er an der Karosserie hängt – so droht kein Kurzschluss über das Werkzeug.",
+        "Weil am Minuspol die höhere Spannung anliegt und das gefährlich ist.",
+        "Weil die Batterie sonst Säure verliert und ausläuft.",
+        "Das ist egal – beide Reihenfolgen sind gleich sicher."
       ],
-      "richtig": "Weil er mit der Karosserie verbunden ist. So verursacht ein Werkzeug am Pluspol keinen Kurzschluss, wenn es die Karosserie berührt.",
+      "richtig": "Weil er an der Karosserie hängt – so droht kein Kurzschluss über das Werkzeug.",
       "erklaerung": "Würdest du zuerst Plus lösen und der Schlüssel berührt dabei die Karosserie, schließt du die Batterie kurz. Dann fließen sehr hohe Ströme, es gibt Funken, das Werkzeug kann glühend heiß werden, und im schlimmsten Fall zündet Knallgas.",
       "erklaerungen_falsch": {
-        "Das ist egal, beide Reihenfolgen sind gleich sicher.": "Nein. Mit der falschen Reihenfolge riskierst du einen Kurzschluss über die Karosserie."
+        "Das ist egal – beide Reihenfolgen sind gleich sicher.": "Nein. Mit der falschen Reihenfolge riskierst du einen Kurzschluss über die Karosserie."
       }
     },
     {
@@ -89,12 +89,12 @@
       "id": "a6",
       "frage": "Warum darf man einen Motor nicht in einer geschlossenen Garage laufen lassen?",
       "optionen": [
-        "Das Abgas enthält Kohlenmonoxid, das man weder sieht noch riecht und das tödlich sein kann.",
-        "Weil der Motor sonst überhitzt.",
-        "Weil das Garagentor Schaden nimmt.",
+        "Das Abgas enthält giftiges, geruchloses Kohlenmonoxid.",
+        "Weil der Motor ohne Fahrtwind sofort überhitzt.",
+        "Weil die heißen Abgase das Garagentor beschädigen.",
         "Weil der Motor ohne Fahrtwind nicht genug Luft bekommt."
       ],
-      "richtig": "Das Abgas enthält Kohlenmonoxid, das man weder sieht noch riecht und das tödlich sein kann.",
+      "richtig": "Das Abgas enthält giftiges, geruchloses Kohlenmonoxid.",
       "erklaerung": "Kohlenmonoxid verhindert, dass das Blut Sauerstoff transportiert. Weil man es nicht bemerkt, sind Vergiftungen besonders tückisch.",
       "sicherheitshinweis": "Motor nur im Freien oder mit einer geeigneten Abgasabsaugung laufen lassen."
     },
@@ -115,12 +115,12 @@
       "id": "a8",
       "frage": "Wohin mit dem Altöl nach einem Ölwechsel?",
       "optionen": [
-        "Zu einer Altöl-Annahmestelle, z. B. beim Händler, der Motoröl verkauft",
-        "Mit viel Wasser in den Abfluss",
+        "Zu einer Annahmestelle, z. B. beim Motoröl-Händler",
+        "Mit viel heißem Wasser verdünnt in den Abfluss",
         "In einer verschlossenen Flasche in den Hausmüll",
         "Auf den Kompost, weil es biologisch abbaubar ist"
       ],
-      "richtig": "Zu einer Altöl-Annahmestelle, z. B. beim Händler, der Motoröl verkauft",
+      "richtig": "Zu einer Annahmestelle, z. B. beim Motoröl-Händler",
       "erklaerung": "Schon kleine Mengen Altöl können sehr viel Wasser verunreinigen. Händler, die Motoröl verkaufen, müssen Altöl bis zur verkauften Menge kostenlos annehmen (Altölverordnung)."
     },
     {

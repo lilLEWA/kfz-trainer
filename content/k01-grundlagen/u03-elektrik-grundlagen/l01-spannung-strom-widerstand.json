@@ -1,0 +1,105 @@
+{
+  "titel": "Spannung, Strom, Widerstand",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Strom ist wie Wasser in einem Rohr",
+      "text": "**Spannung** (Formelzeichen U, Einheit **Volt**, V) ist wie der Wasserdruck: Sie treibt den Strom an.\n\n**Stromstärke** (I, **Ampere**, A) ist wie die Wassermenge, die pro Sekunde fließt.\n\n**Widerstand** (R, **Ohm**, Ω) ist wie ein enges Rohr: Er bremst den Fluss."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "Im Wasser-Vergleich entspricht die elektrische Spannung …",
+      "optionen": ["dem Druck, der das Wasser antreibt", "der Wassermenge pro Sekunde", "der Enge des Rohrs", "der Länge des Rohrs"],
+      "richtig": "dem Druck, der das Wasser antreibt",
+      "erklaerung": "Ohne Spannung (Druck) fließt kein Strom. Die Spannung ist der „Antrieb“, der Strom ist das, was dann tatsächlich fließt.",
+      "erklaerungen_falsch": {
+        "der Wassermenge pro Sekunde": "Das ist die **Stromstärke** (Ampere).",
+        "der Enge des Rohrs": "Das ist der **Widerstand** (Ohm)."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "Die Stromstärke wird in Volt gemessen.",
+      "richtig": false,
+      "erklaerung": "Die Stromstärke wird in **Ampere (A)** gemessen. Volt ist die Einheit der Spannung."
+    },
+    {
+      "typ": "info",
+      "titel": "Das ohmsche Gesetz",
+      "text": "Spannung, Strom und Widerstand hängen fest zusammen:\n\n**Spannung = Widerstand × Strom** (U = R · I)\n\nBleibt die Spannung gleich, gilt: **Großer Widerstand → wenig Strom. Kleiner Widerstand → viel Strom.**\n\nBei einem **Kurzschluss** ist der Widerstand fast null. Dann fließt ein riesiger Strom."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a3",
+      "frage": "Die Spannung bleibt gleich, der Widerstand wird größer. Was passiert mit dem Strom?",
+      "optionen": ["Er wird kleiner.", "Er wird größer.", "Er bleibt gleich.", "Er ändert die Richtung."],
+      "richtig": "Er wird kleiner.",
+      "erklaerung": "Ein größerer Widerstand bremst stärker. Bei gleichem „Druck“ fließt also weniger Strom. Deshalb wird z. B. eine Lampe dunkler, wenn ein korrodierter Stecker zusätzlichen Widerstand verursacht."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a4",
+      "text": "Je größer der {{Widerstand}}, desto kleiner ist bei gleicher Spannung der {{Strom}}.",
+      "ablenker": ["Leistung", "Volt"],
+      "erklaerung": "Das ist das ohmsche Gesetz in Worten. Es erklärt viele typische Fehler, z. B. schlechte Kontakte, die einen Verbraucher schwächeln lassen."
+    },
+    {
+      "typ": "info",
+      "titel": "Leistung und Bordnetz",
+      "text": "**Leistung** (P, **Watt**, W) = Spannung × Strom.\n\nDas Bordnetz eines Pkw hat **12 Volt**, bei Lkw sind es meist 24 Volt.\n\nBeispiel: Eine 60-W-Lampe im 12-V-Netz braucht 60 ÷ 12 = **5 Ampere**.\n\nElektro- und Hybridautos haben zusätzlich ein **Hochvolt-System** mit mehreren hundert Volt.",
+      "sicherheitshinweis": "Hochvolt-Spannung ist lebensgefährlich. Arbeiten daran sind nur Fachkräften mit Hochvolt-Qualifikation erlaubt."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a5",
+      "frage": "Welche Einheit gehört zu welcher Größe?",
+      "paare": [
+        { "links": "Spannung", "rechts": "Volt (V)" },
+        { "links": "Stromstärke", "rechts": "Ampere (A)" },
+        { "links": "Widerstand", "rechts": "Ohm (Ω)" },
+        { "links": "Leistung", "rechts": "Watt (W)" }
+      ],
+      "erklaerung": "Diese vier Einheiten begegnen dir überall: auf Sicherungen (Ampere), Lampen (Watt), der Batterie (Volt) und beim Messen (Ohm)."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a6",
+      "frage": "Welche Nennspannung hat das Bordnetz eines normalen Pkw?",
+      "optionen": ["12 Volt", "6 Volt", "24 Volt", "230 Volt"],
+      "richtig": "12 Volt",
+      "erklaerung": "Pkw haben ein 12-Volt-Bordnetz. 24 Volt findet man meist bei Lkw und Bussen, 230 Volt ist die Spannung der Haussteckdose.",
+      "erklaerungen_falsch": {
+        "6 Volt": "6 Volt gab es nur bei sehr alten Fahrzeugen (z. B. alter VW Käfer)."
+      }
+    },
+    {
+      "typ": "auswahl",
+      "id": "a7",
+      "frage": "Eine Lampe mit 60 W hängt am 12-V-Bordnetz. Wie viel Strom fließt ungefähr?",
+      "optionen": ["5 A", "0,2 A", "72 A", "720 A"],
+      "richtig": "5 A",
+      "erklaerung": "Strom = Leistung ÷ Spannung = 60 W ÷ 12 V = **5 A**. Solche Rechnungen helfen z. B. zu verstehen, warum eine Sicherung eine bestimmte Ampere-Zahl hat.",
+      "erklaerungen_falsch": {
+        "720 A": "Das wäre Leistung × Spannung – richtig ist Leistung ÷ Spannung."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a8",
+      "aussage": "Bei einem Kurzschluss ist der Widerstand sehr klein, deshalb fließt ein sehr großer Strom.",
+      "richtig": true,
+      "erklaerung": "Genau – nach dem ohmschen Gesetz wird der Strom riesig, wenn der Widerstand gegen null geht. Leitungen können dabei glühend heiß werden. Davor schützt die Sicherung."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a9",
+      "aussage": "Das Hochvolt-System eines Elektroautos hat ungefähr die gleiche Spannung wie das 12-Volt-Bordnetz.",
+      "richtig": false,
+      "erklaerung": "Hochvolt-Systeme arbeiten mit **mehreren hundert Volt**. Das ist ein Vielfaches des Bordnetzes und lebensgefährlich. Zusätzlich gibt es auch im E-Auto ein normales 12-Volt-Bordnetz.",
+      "sicherheitshinweis": "Orangefarbene Hochvolt-Leitungen und -Bauteile niemals berühren oder öffnen."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340">
+  <!-- Steuertrieb mit Zahnriemen (Ansicht von vorn, stark vereinfacht).
+       Die Nockenwellenräder sind doppelt so groß wie das Kurbelwellenrad:
+       Die Nockenwellen drehen dadurch nur halb so schnell wie die Kurbelwelle. -->
+
+  <!-- Nockenwellenräder -->
+  <g data-teil="nockenwellenrad" data-name="Nockenwellenrad">
+    <circle cx="90" cy="70" r="34" />
+    <circle class="s-linie" cx="90" cy="70" r="28" stroke-dasharray="3 4" />
+    <circle class="s-dunkel" cx="90" cy="70" r="6" />
+    <circle cx="210" cy="70" r="34" />
+    <circle class="s-linie" cx="210" cy="70" r="28" stroke-dasharray="3 4" />
+    <circle class="s-dunkel" cx="210" cy="70" r="6" />
+  </g>
+
+  <!-- Kurbelwellenrad -->
+  <g data-teil="kurbelwellenrad" data-name="Kurbelwellenrad">
+    <rect class="hit" x="122" y="262" width="56" height="56" />
+    <circle cx="150" cy="290" r="17" />
+    <circle class="s-dunkel" cx="150" cy="290" r="5" />
+  </g>
+
+  <!-- Spannrolle: drückt von außen auf den Riemen und hält ihn gespannt -->
+  <g data-teil="spannrolle" data-name="Spannrolle">
+    <rect class="hit" x="62" y="166" width="48" height="48" />
+    <circle cx="86" cy="190" r="12" />
+    <circle class="s-dunkel" cx="86" cy="190" r="4" />
+  </g>
+
+  <!-- Zahnriemen -->
+  <g data-teil="zahnriemen" data-name="Zahnriemen">
+    <path class="hit" style="stroke: transparent; stroke-width: 22; fill: none" d="M90,36 L210,36 A34,34 0 0,1 244,70 L167,290 A17,17 0 0,1 133,290 L98,190 L56,70 A34,34 0 0,1 90,36 Z" fill="none" />
+    <path class="s-linie" stroke-width="7" d="M90,36 L210,36 A34,34 0 0,1 244,70 L167,290 A17,17 0 0,1 133,290 L98,190 L56,70 A34,34 0 0,1 90,36 Z" />
+  </g>
+
+  <!-- Drehrichtung (nur Hinweis) -->
+  <path d="M168,262 A28,28 0 0,1 178,282" stroke-width="1.5" />
+  <polygon points="176,286 182,280 174,278" fill="currentColor" stroke="none" />
+
+  <g class="beschriftung">
+    <line x1="244" y1="70" x2="268" y2="70" /><text x="272" y="66">Nockenwellenräder</text>
+    <text x="272" y="82">(halb so schnell)</text>
+    <line x1="208" y1="180" x2="268" y2="180" /><text x="272" y="184">Zahnriemen</text>
+    <line x1="74" y1="190" x2="30" y2="230" /><text x="10" y="246">Spannrolle</text>
+    <line x1="167" y1="300" x2="268" y2="300" /><text x="272" y="296">Kurbelwellenrad</text>
+    <text x="272" y="312">(auf der Kurbelwelle)</text>
+  </g>
+</svg>

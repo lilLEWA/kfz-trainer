@@ -1,5 +1,5 @@
 {
   "titel": "Grundlagen",
-  "beschreibung": "Wie ein Auto aufgebaut ist, welche Antriebe es gibt, was die Warnleuchten sagen – und wie du sicher am Auto arbeitest.",
-  "units": ["u01-ueberblick", "u02-sicherheit-werkzeug"]
+  "beschreibung": "Wie ein Auto aufgebaut ist, welche Antriebe es gibt, was die Warnleuchten sagen, wie du sicher am Auto arbeitest – und die elektrischen Grundbegriffe.",
+  "units": ["u01-ueberblick", "u02-sicherheit-werkzeug", "u03-elektrik-grundlagen"]
 }

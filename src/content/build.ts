@@ -6,6 +6,7 @@
 // Eingabe: ein Objekt { "/content/kurs.json": {...}, "/content/k01-…/kapitel.json": {...}, … }
 // ---------------------------------------------------------------------------
 import { getTaskType } from '../tasks/registry';
+import { parseSchema, type SchemaInfo } from './schema';
 import type { Chapter, ContentError, Course, Lesson, Task, Unit } from './types';
 
 type Raw = Record<string, unknown>;
@@ -15,16 +16,41 @@ export interface BuildResult {
   probleme: ContentError[];
 }
 
+/**
+ * Ist die richtige Antwort auffällig länger als alle falschen? Dann kann man sie
+ * ohne Wissen erraten ("die längste ist richtig") – ein bekannter Fehler bei Tests.
+ * Gilt als auffällig: über 30 % UND über 12 Zeichen länger als die längste falsche.
+ */
+export function richtigVerraetSich(task: Record<string, unknown>): boolean {
+  const { optionen, richtig } = task;
+  if (!Array.isArray(optionen) || typeof richtig !== 'string' || optionen.length < 2) return false;
+  const laengsteFalsche = Math.max(...optionen.filter((o) => o !== richtig).map((o) => String(o).length));
+  return richtig.length > laengsteFalsche * 1.3 && richtig.length - laengsteFalsche > 12;
+}
+
 /** Empfohlene Anzahl bewerteter Aufgaben pro Lektion (3–5 Minuten). */
 export const EMPFOHLEN_MIN = 8;
 export const EMPFOHLEN_MAX = 12;
 
-export function buildCourse(files: Record<string, unknown>): BuildResult {
+/**
+ * @param files  JSON-Dateien: Pfad → Inhalt
+ * @param bilder Schemazeichnungen aus /content/bilder: Name (ohne .svg) → SVG-Text
+ */
+export function buildCourse(files: Record<string, unknown>, bilder: Record<string, string> = {}): BuildResult {
   const probleme: ContentError[] = [];
   const benutzt = new Set<string>();
+  const benutzteBilder = new Set<string>();
 
   const fehler = (datei: string, meldung: string) => probleme.push({ stufe: 'fehler', datei, meldung });
   const hinweis = (datei: string, meldung: string) => probleme.push({ stufe: 'hinweis', datei, meldung });
+
+  // Alle Zeichnungen einmal auslesen und prüfen
+  const schemas = new Map<string, SchemaInfo>();
+  for (const [name, svg] of Object.entries(bilder)) {
+    const info = parseSchema(svg);
+    schemas.set(name, info);
+    for (const p of info.probleme) fehler(`/content/bilder/${name}.svg`, p);
+  }
 
   /** Liest eine Datei und merkt sie sich als "benutzt". */
   function read(pfad: string): Raw | undefined {
@@ -100,7 +126,18 @@ export function buildCourse(files: Record<string, unknown>): BuildResult {
         fehler(pfad, `${wo}: unbekannter "typ" ${JSON.stringify(task.typ)}. Siehe CONTENT_GUIDE.md.`);
         return;
       }
-      const meldungen = typDef.validate(task);
+      // Verweist die Aufgabe auf eine Zeichnung? Dann diese mitprüfen und anhängen.
+      let schema: SchemaInfo | undefined;
+      const vorab: string[] = [];
+      if (task.bild !== undefined) {
+        if (typeof task.bild === 'string' && bilder[task.bild] !== undefined) {
+          schema = schemas.get(task.bild);
+          benutzteBilder.add(task.bild);
+        } else {
+          vorab.push(`Bild ${JSON.stringify(task.bild)} gibt es nicht. Vorhanden: ${Object.keys(bilder).join(', ') || '(keine)'}.`);
+        }
+      }
+      const meldungen = [...vorab, ...typDef.validate(task, { teile: schema?.teile })];
       // Bewertete Aufgaben brauchen eine eindeutige ID (für Statistik und Wiederholung).
       let taskId = typeof task.id === 'string' ? task.id : '';
       if (typDef.bewertet && !taskId) meldungen.push('Feld "id" fehlt (z. B. "a1").');
@@ -112,7 +149,21 @@ export function buildCourse(files: Record<string, unknown>): BuildResult {
         for (const m of meldungen) fehler(pfad, `${wo} (id ${taskId}, ${typDef.name}): ${m}`);
         return; // fehlerhafte Aufgabe weglassen, Rest der Lektion funktioniert trotzdem
       }
-      aufgaben.push({ ...(task as Omit<Task, 'key' | 'id'>), typ: typDef.typ, id: taskId, key: `${key}#${taskId}` });
+      if (richtigVerraetSich(task)) {
+        hinweis(
+          pfad,
+          `${wo} (id ${taskId}): Die richtige Antwort ist deutlich länger als alle anderen – das verrät sie. ` +
+            'Antworten ähnlich lang formulieren, Details in die Erklärung.',
+        );
+      }
+      aufgaben.push({
+        ...(task as Omit<Task, 'key' | 'id'>),
+        typ: typDef.typ,
+        id: taskId,
+        key: `${key}#${taskId}`,
+        // Für die Anzeige: SVG-Text und Bauteilnamen direkt an die Aufgabe hängen
+        ...(schema && typeof task.bild === 'string' ? { _svg: bilder[task.bild], _teile: schema.teile } : {}),
+      });
     });
 
     const bewertet = aufgaben.filter((a) => getTaskType(a.typ)?.bewertet).length;
@@ -167,6 +218,9 @@ export function buildCourse(files: Record<string, unknown>): BuildResult {
   // Dateien, die nirgends aufgeführt sind, werden in der App nie angezeigt.
   for (const pfad of Object.keys(files)) {
     if (!benutzt.has(pfad)) hinweis(pfad, 'Datei wird nirgends aufgeführt und daher nicht angezeigt.');
+  }
+  for (const name of Object.keys(bilder)) {
+    if (!benutzteBilder.has(name)) hinweis(`/content/bilder/${name}.svg`, 'Zeichnung wird in keiner Aufgabe verwendet.');
   }
 
   return { course: { titel: text(kurs, 'titel', kursPfad, false) || 'KFZ Trainer', kapitel }, probleme };

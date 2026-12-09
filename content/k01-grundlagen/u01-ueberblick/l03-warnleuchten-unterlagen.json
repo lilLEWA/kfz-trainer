@@ -24,16 +24,16 @@
       "id": "a2",
       "frage": "Während der Fahrt geht eine rote Kontrollleuchte an. Was ist richtig?",
       "optionen": [
-        "Sobald es sicher möglich ist anhalten und in der Betriebsanleitung nachsehen",
+        "Sobald sicher möglich anhalten und Betriebsanleitung lesen",
         "Sofort auf der Fahrbahn bremsen und stehen bleiben",
-        "Weiterfahren bis zur nächsten Inspektion",
-        "Ignorieren, solange das Auto normal fährt"
+        "Weiterfahren und bei der nächsten Inspektion ansprechen",
+        "Ignorieren, solange sich das Auto normal fahren lässt"
       ],
-      "richtig": "Sobald es sicher möglich ist anhalten und in der Betriebsanleitung nachsehen",
+      "richtig": "Sobald sicher möglich anhalten und Betriebsanleitung lesen",
       "erklaerung": "Rot bedeutet: Weiterfahren kann Schäden oder Gefahr verursachen. Trotzdem gilt immer: zuerst einen **sicheren** Halteplatz suchen.",
       "erklaerungen_falsch": {
         "Sofort auf der Fahrbahn bremsen und stehen bleiben": "Abruptes Anhalten mitten auf der Fahrbahn kann gefährlicher sein als die Störung selbst. Erst einen sicheren Platz ansteuern.",
-        "Ignorieren, solange das Auto normal fährt": "Viele ernste Schäden (z. B. fehlender Öldruck) merkt man erst, wenn es zu spät ist."
+        "Ignorieren, solange sich das Auto normal fahren lässt": "Viele ernste Schäden (z. B. fehlender Öldruck) merkt man erst, wenn es zu spät ist."
       }
     },
     {

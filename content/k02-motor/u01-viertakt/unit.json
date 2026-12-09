@@ -1,0 +1,11 @@
+{
+  "titel": "Das Viertaktprinzip",
+  "beschreibung": "Die Bauteile eines Zylinders, die vier Takte und die Unterschiede zwischen Otto- und Dieselmotor.",
+  "quellen": "Grundlagenwissen zum Viertakt-Hubkolbenmotor, wie es in Ausbildungs-Fachbüchern (z. B. „Fachkunde Kraftfahrzeugtechnik“) und allgemeinen Technik-Lehrbüchern behandelt wird. Erstellt aus dem Trainingswissen der KI (Claude). Die Schemazeichnungen sind bewusst stark vereinfacht. Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "Schemazeichnungen „motor-schnitt“ und „viertakt“: Sind Ventilstellungen und Kolbenrichtungen je Takt korrekt dargestellt?",
+    "Aussage zum Falschtanken: Bei manchen Autos läuft die Kraftstoffpumpe schon beim Einschalten der Zündung an – Empfehlung „Zündung aus lassen“.",
+    "Vereinfachung: Beim Benzin-Direkteinspritzer wird im Ansaugtakt nur Luft angesaugt (wird in der Lektion erwähnt)."
+  ],
+  "lektionen": ["l01-bauteile", "l02-vier-takte", "l03-otto-diesel"]
+}

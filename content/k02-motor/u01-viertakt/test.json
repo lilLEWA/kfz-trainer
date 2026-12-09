@@ -1,0 +1,116 @@
+{
+  "titel": "Abschlusstest: Das Viertaktprinzip",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "reihenfolge",
+      "id": "t1",
+      "frage": "Bring die Takte des Viertaktmotors in die richtige Reihenfolge.",
+      "schritte": ["Ansaugen", "Verdichten", "Arbeiten", "Ausstoßen"],
+      "erklaerung": "Ansaugen → Verdichten → Arbeiten → Ausstoßen, dann beginnt es von vorn."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t2",
+      "bild": "viertakt-b",
+      "frage": "Tippe auf den Zylinder im Takt „Verdichten“.",
+      "richtig": "verdichten",
+      "erklaerung": "Verdichten: Beide Ventile sind zu, kein Zündfunke, und der Kolben bewegt sich **nach oben**."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t3",
+      "bild": "motor-schnitt",
+      "frage": "Tippe auf das Pleuel.",
+      "richtig": "pleuel",
+      "erklaerung": "Das Pleuel verbindet den Kolben (oben) mit der Kurbelwelle (unten)."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "t4",
+      "bild": "motor-schnitt",
+      "markiert": "einlassventil",
+      "optionen": ["Einlassventil", "Auslassventil", "Zündkerze", "Nockenwelle"],
+      "richtig": "Einlassventil",
+      "erklaerung": "Das markierte Ventil sitzt am Einlasskanal – hier strömt Luft bzw. Gemisch in den Brennraum."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t5",
+      "frage": "In welchem Takt wird der Kolben durch den Verbrennungsdruck nach unten gedrückt?",
+      "optionen": ["Arbeiten", "Ansaugen", "Verdichten", "Ausstoßen"],
+      "richtig": "Arbeiten",
+      "erklaerung": "Nur im Arbeitstakt leistet der Kolben Arbeit. Beim Ansaugen bewegt er sich zwar auch nach unten, wird aber vom Schwung der Kurbelwelle gezogen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t6",
+      "aussage": "Für ein vollständiges Arbeitsspiel dreht sich die Kurbelwelle einmal.",
+      "richtig": false,
+      "erklaerung": "Es sind **zwei** Umdrehungen: vier Takte mit je einer halben Umdrehung."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "t7",
+      "frage": "Welches Bauteil hat welche Aufgabe?",
+      "paare": [
+        { "links": "Nockenwelle", "rechts": "öffnet die Ventile" },
+        { "links": "Zündkerze", "rechts": "zündet das Gemisch (Otto)" },
+        { "links": "Kurbelwelle", "rechts": "gibt die Drehung ab" },
+        { "links": "Ölwanne", "rechts": "sammelt das Motoröl" }
+      ],
+      "erklaerung": "Oben im Zylinderkopf: Nockenwelle, Ventile, Zündkerze. Unten: Kurbelwelle und Ölwanne."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t8",
+      "frage": "Was ist der wichtigste Unterschied zwischen Otto- und Dieselmotor?",
+      "optionen": [
+        "Die Art der Zündung",
+        "Der Diesel hat keine Kolben",
+        "Der Ottomotor arbeitet im Zweitakt",
+        "Der Diesel hat keine Ventile"
+      ],
+      "richtig": "Die Art der Zündung",
+      "erklaerung": "Funke der Zündkerze beim Ottomotor, Selbstzündung in heißer Luft beim Diesel. Beide sind Viertakt-Hubkolbenmotoren mit Kolben, Ventilen und Kurbelwelle. Der Unterschied liegt in der Zündung, und deshalb auch in der Verdichtung."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t9",
+      "bild": "viertakt",
+      "frage": "Tippe auf den Arbeitstakt.",
+      "richtig": "arbeiten",
+      "erklaerung": "Zündfunke, beide Ventile zu, Kolben wird nach unten gedrückt: **Arbeiten**."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "t10",
+      "text": "Ein Dieselmotor verdichtet im Verdichtungstakt nur {{Luft}}. Bei Kälte helfen {{Glühkerzen}} beim Starten.",
+      "ablenker": ["Gemisch", "Zündkerzen"],
+      "erklaerung": "Der Kraftstoff wird erst eingespritzt, wenn die Luft heiß verdichtet ist. Glühkerzen heizen nur beim Kaltstart vor."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t11",
+      "szenario": "Du hast versehentlich Diesel in dein Benzin-Auto getankt und es noch an der Zapfsäule bemerkt.",
+      "frage": "Was ist richtig?",
+      "optionen": [
+        "Nicht starten, Zündung aus lassen, Pannenhilfe rufen",
+        "Einfach losfahren – Diesel verbrennt auch",
+        "Den Motor kurz laufen lassen, damit sich alles mischt",
+        "Den Tank selbst mit einem Schlauch absaugen"
+      ],
+      "richtig": "Nicht starten, Zündung aus lassen, Pannenhilfe rufen",
+      "erklaerung": "Jeder Startversuch spült falschen Kraftstoff weiter ins System. Abpumpen ist Sache der Pannenhilfe oder Werkstatt.",
+      "sicherheitshinweis": "Kraftstoff nie selbst absaugen – Brand- und Gesundheitsgefahr."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t12",
+      "aussage": "Der Hubraum gibt an, wie viel Volumen alle Kolben zwischen unterem und oberem Totpunkt verdrängen.",
+      "richtig": true,
+      "erklaerung": "Hubraum = verdrängtes Volumen eines Zylinders × Anzahl der Zylinder, z. B. 1,6 Liter."
+    }
+  ]
+}

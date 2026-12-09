@@ -1,0 +1,136 @@
+{
+  "titel": "Stromkreis, Masse und Sicherung",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Der Stromkreis im Auto",
+      "bild": "stromkreis",
+      "text": "Strom fließt nur in einem **geschlossenen Kreis**: von der Batterie über Sicherung und Schalter zum Verbraucher und wieder zurück.\n\nIm Auto spart man sich das Rückleitungs-Kabel: Der Minuspol der Batterie ist mit der Karosserie verbunden. Die Verbraucher sind es ebenfalls. Diese Rückleitung über das Blech heißt **Masse**."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a1",
+      "bild": "stromkreis",
+      "frage": "Tippe auf die Sicherung.",
+      "richtig": "sicherung",
+      "erklaerung": "Das Schaltzeichen der Sicherung ist ein Rechteck mit einer durchgehenden Linie. Die Linie steht für den dünnen Draht, der bei zu hohem Strom durchschmilzt."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a2",
+      "bild": "stromkreis",
+      "frage": "Über welchen Weg fließt der Strom vom Verbraucher zurück zur Batterie? Tippe darauf.",
+      "richtig": "masse",
+      "erklaerung": "Der Rückweg führt über die **Masse**, also die Karosserie. Das Massezeichen (drei kürzer werdende Striche) zeigt: Hier ist das Bauteil mit dem Blech verbunden."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a3",
+      "frage": "Warum reicht im Auto für die meisten Verbraucher ein einziges Kabel?",
+      "optionen": [
+        "Weil die Karosserie als Rückleitung dient (Masse).",
+        "Weil Gleichstrom keine Rückleitung braucht.",
+        "Weil die Batterie den Strom drahtlos überträgt.",
+        "Weil der Verbraucher seinen eigenen Strom erzeugt."
+      ],
+      "richtig": "Weil die Karosserie als Rückleitung dient (Masse).",
+      "erklaerung": "Das spart viel Kabel und Gewicht. Die Kehrseite: Eine schlechte Masseverbindung, z. B. durch Rost oder ein loses Masseband, ist eine häufige Ursache für elektrische Fehler.",
+      "erklaerungen_falsch": {
+        "Weil Gleichstrom keine Rückleitung braucht.": "Jeder Strom braucht einen geschlossenen Kreis. Im Auto ist die Rückleitung nur „versteckt“: Sie läuft über die Karosserie."
+      }
+    },
+    {
+      "typ": "info",
+      "titel": "Die Sicherung schützt die Leitung",
+      "text": "Fließt zu viel Strom, z. B. bei einem Kurzschluss, schmilzt der Draht in der Sicherung und unterbricht den Kreis. So wird das Kabel nicht so heiß, dass es zu brennen beginnt.\n\nEine durchgebrannte Sicherung ersetzt man **nur durch eine mit gleicher Ampere-Zahl** (steht drauf, oft auch an der Farbe erkennbar). Brennt sie sofort wieder durch, liegt ein Fehler vor.",
+      "sicherheitshinweis": "Sicherungen nie überbrücken oder durch stärkere ersetzen – Kabelbrand-Gefahr!"
+    },
+    {
+      "typ": "auswahl",
+      "id": "a4",
+      "frage": "Wozu dient eine Sicherung hauptsächlich?",
+      "optionen": [
+        "Sie schützt die Leitung vor Überhitzung bei zu hohem Strom.",
+        "Sie speichert Strom für Notfälle.",
+        "Sie erhöht die Spannung für starke Verbraucher.",
+        "Sie schützt das Auto vor Diebstahl."
+      ],
+      "richtig": "Sie schützt die Leitung vor Überhitzung bei zu hohem Strom.",
+      "erklaerung": "Die Sicherung ist die „Sollbruchstelle“ des Stromkreises. Lieber geht sie kaputt als das Kabel."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a5",
+      "aussage": "Brennt eine 10-A-Sicherung immer wieder durch, darf man sie durch eine 20-A-Sicherung ersetzen.",
+      "richtig": false,
+      "erklaerung": "Die Sicherung brennt durch, weil zu viel Strom fließt, meist wegen eines Fehlers wie eines Kurzschlusses. Mit einer stärkeren Sicherung bleibt der Fehler bestehen, aber das Kabel ist nicht mehr geschützt und kann überhitzen.",
+      "sicherheitshinweis": "Immer die vorgeschriebene Ampere-Zahl verwenden. Brennt sie wieder durch: Fehler suchen lassen."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a6",
+      "bild": "stromkreis",
+      "markiert": "schalter",
+      "optionen": ["Schalter", "Sicherung", "Batterie", "Verbraucher"],
+      "richtig": "Schalter",
+      "erklaerung": "Das Schaltzeichen zeigt einen „aufgeklappten“ Kontakt: Der Schalter ist gerade offen, der Stromkreis also unterbrochen – die Lampe leuchtet nicht."
+    },
+    {
+      "typ": "info",
+      "titel": "Typische Fehler im Stromkreis",
+      "text": "**Unterbrechung:** Der Kreis ist offen, z. B. durch einen Kabelbruch, einen korrodierten Stecker oder eine lose Masseverbindung. Folge: Der Verbraucher funktioniert nicht.\n\n**Kurzschluss:** Eine Plusleitung berührt die Masse, ohne dass ein Verbraucher dazwischen ist. Folge: sehr hoher Strom, die Sicherung brennt durch.\n\nDie meisten Verbraucher sind **parallel** geschaltet. Jeder bekommt die volle Spannung, und fällt einer aus, laufen die anderen weiter."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a7",
+      "frage": "Was gehört zusammen?",
+      "paare": [
+        { "links": "Unterbrechung", "rechts": "Stromkreis ist offen" },
+        { "links": "Kurzschluss", "rechts": "Plus berührt direkt Masse" },
+        { "links": "Masse", "rechts": "Rückleitung über die Karosserie" },
+        { "links": "Sicherung", "rechts": "trennt bei zu hohem Strom" }
+      ],
+      "erklaerung": "Mit diesen vier Begriffen lassen sich die meisten einfachen Elektrikfehler beschreiben."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a8",
+      "szenario": "Das linke Abblendlicht geht nicht, das rechte funktioniert.",
+      "frage": "Was prüfst du zuerst?",
+      "optionen": ["Die Lampe links", "Die Batterie", "Die Lichtmaschine", "Den Lichtschalter"],
+      "richtig": "Die Lampe links",
+      "erklaerung": "Da die rechte Seite funktioniert, sind Batterie und Lichtschalter sehr wahrscheinlich in Ordnung. Die häufigste Ursache ist ein defektes Leuchtmittel. Danach kommen die Sicherung (oft hat jede Seite eine eigene), der Stecker und die Masseverbindung.",
+      "erklaerungen_falsch": {
+        "Die Batterie": "Wäre die Batterie das Problem, würde auch das rechte Licht nicht oder nur schwach leuchten.",
+        "Den Lichtschalter": "Der Schalter versorgt meist beide Seiten. Da rechts funktioniert, ist er eher nicht die Ursache."
+      },
+      "hinweis_autor": "Bei LED-Scheinwerfern ist das Leuchtmittel oft fest verbaut. Dann gilt die Aussage nur eingeschränkt."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a9",
+      "szenario": "Nach dem Einstecken eines billigen USB-Ladeadapters funktioniert die 12-V-Steckdose nicht mehr.",
+      "befunde": ["Andere Geräte laden an dieser Steckdose jetzt auch nicht mehr."],
+      "frage": "Was ist die wahrscheinlichste Ursache?",
+      "optionen": [
+        "Die Sicherung der Steckdose ist durchgebrannt.",
+        "Die Batterie ist leer.",
+        "Die Lichtmaschine ist defekt.",
+        "Die Steckdose braucht eine höhere Spannung."
+      ],
+      "richtig": "Die Sicherung der Steckdose ist durchgebrannt.",
+      "erklaerung": "Ein defekter Adapter kann einen Kurzschluss verursachen, und dann brennt die Sicherung durch. Welche es ist, steht in der Betriebsanleitung bzw. auf dem Sicherungskasten-Deckel. Ersetzen nur mit gleicher Ampere-Zahl, und den defekten Adapter nicht wieder einstecken.",
+      "erklaerungen_falsch": {
+        "Die Batterie ist leer.": "Dann würde nicht nur die Steckdose ausfallen – und das Auto würde schlecht oder gar nicht starten."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a10",
+      "aussage": "Im Auto sind die meisten Verbraucher parallel geschaltet, damit jeder die volle Bordspannung bekommt.",
+      "richtig": true,
+      "erklaerung": "In einer Reihenschaltung müssten sich die Verbraucher die Spannung teilen, und fällt einer aus, wäre der ganze Kreis unterbrochen. Parallel geschaltet arbeitet jeder unabhängig."
+    }
+  ]
+}

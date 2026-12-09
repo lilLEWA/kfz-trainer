@@ -1,0 +1,11 @@
+{
+  "titel": "Kurbeltrieb, Ventiltrieb & Symptome",
+  "beschreibung": "Kolbenringe, Kurbelwelle und Schwungrad, Zylinderkopfdichtung, Zahnriemen und Steuerkette – und wie man typische Motor-Symptome einordnet.",
+  "quellen": "Grundlagenwissen zu Kurbeltrieb, Ventil- und Steuertrieb sowie zu typischen Motorsymptomen, wie es in Ausbildungs-Fachbüchern (z. B. „Fachkunde Kraftfahrzeugtechnik“) und in Werkstatt-Ratgebern behandelt wird. Erstellt aus dem Trainingswissen der KI (Claude). Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "Deutung der Rauchfarben (blau, weiß, schwarz) – das sind typische Hinweise, keine sicheren Diagnosen.",
+    "Aussage, dass bei „vielen“ Motoren ein gerissener Zahnriemen zu Kolben-Ventil-Kontakt führt (sogenannte Nicht-Freiläufer). Ob das für dein Auto gilt: Herstellerangaben.",
+    "Diagnose „Rasseln beim Kaltstart“: neben der Steuerkette gibt es weitere mögliche Ursachen (z. B. Hydrostößel, Nockenwellenversteller)."
+  ],
+  "lektionen": ["l01-kurbeltrieb", "l02-ventiltrieb-steuertrieb", "l03-diagnose-motor"]
+}

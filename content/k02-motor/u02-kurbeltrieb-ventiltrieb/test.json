@@ -1,0 +1,136 @@
+{
+  "titel": "Abschlusstest: Kurbeltrieb, Ventiltrieb & Symptome",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "zuordnen",
+      "id": "t1",
+      "frage": "Welches Teil hat welche Aufgabe?",
+      "paare": [
+        { "links": "Ölabstreifring", "rechts": "hält Öl aus dem Brennraum" },
+        { "links": "Schwungrad", "rechts": "speichert Bewegungsenergie" },
+        { "links": "Ventilfeder", "rechts": "schließt das Ventil" },
+        { "links": "Spannrolle", "rechts": "hält den Zahnriemen gespannt" }
+      ],
+      "erklaerung": "Kurbeltrieb (Ringe, Schwungrad) und Ventil-/Steuertrieb (Feder, Spannrolle) arbeiten eng zusammen."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t2",
+      "bild": "steuertrieb",
+      "frage": "Tippe auf ein Nockenwellenrad.",
+      "richtig": "nockenwellenrad",
+      "erklaerung": "Die Nockenwellenräder sitzen oben und sind doppelt so groß wie das Kurbelwellenrad."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t3",
+      "frage": "Wie schnell dreht die Nockenwelle im Vergleich zur Kurbelwelle?",
+      "optionen": ["Halb so schnell", "Gleich schnell", "Doppelt so schnell", "Viermal so schnell"],
+      "richtig": "Halb so schnell",
+      "erklaerung": "Jedes Ventil öffnet einmal pro Arbeitsspiel, und ein Arbeitsspiel sind zwei Kurbelwellenumdrehungen. Daraus ergibt sich das Verhältnis 2 : 1."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t4",
+      "aussage": "Den Zahnriemen wechselt man nach dem Intervall des Herstellers, auch wenn er noch gut aussieht.",
+      "richtig": true,
+      "erklaerung": "Zahnriemen reißen oft ohne Vorwarnung. Der vorbeugende Wechsel ist viel günstiger als ein möglicher Motorschaden."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t5",
+      "frage": "Was dichtet die Zylinderkopfdichtung ab?",
+      "optionen": [
+        "Brennräume, Kühlmittel- und Ölkanäle zwischen Block und Kopf",
+        "Den Tankdeckel gegen auslaufenden Kraftstoff",
+        "Die Fugen der Karosserie gegen eindringendes Wasser",
+        "Die Bremsleitungen an den Verbindungsstellen"
+      ],
+      "richtig": "Brennräume, Kühlmittel- und Ölkanäle zwischen Block und Kopf",
+      "erklaerung": "Weil sie so viel gleichzeitig abdichtet, kann ein Defekt ganz unterschiedliche Symptome haben: Kühlmittelverlust, Überhitzung, weißer Rauch."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t6",
+      "szenario": "Nach einem kalten Wintermorgen kommt beim Losfahren weißer Dampf aus dem Auspuff. Nach zehn Minuten Fahrt ist nichts mehr zu sehen.",
+      "befunde": ["Der Kühlmittelstand ist unverändert."],
+      "frage": "Wie ist das einzuordnen?",
+      "optionen": [
+        "Normal – Kondenswasser",
+        "Zylinderkopfdichtung defekt",
+        "Öl verbrennt",
+        "Kraftstoff ist ausgelaufen"
+      ],
+      "richtig": "Normal – Kondenswasser",
+      "erklaerung": "Wasserdampf aus der Verbrennung kondensiert im kalten Auspuff. Ist alles warm, verschwindet der Dampf. Der Kühlmittelstand bleibt gleich."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "t7",
+      "bild": "steuertrieb",
+      "markiert": "zahnriemen",
+      "optionen": ["Zahnriemen", "Keilrippenriemen", "Steuerkette", "Kühlmittelschlauch"],
+      "richtig": "Zahnriemen",
+      "erklaerung": "Der Zahnriemen verbindet Kurbelwellenrad und Nockenwellenräder. Der Keilrippenriemen ist ein anderer Riemen, er treibt Nebenaggregate wie die Lichtmaschine an."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t8",
+      "szenario": "Der Anlasser dreht den Motor normal schnell, aber der Motor springt nicht an.",
+      "befunde": ["Die Tankanzeige steht auf halb voll."],
+      "frage": "Was ist am wenigsten wahrscheinlich die Ursache?",
+      "optionen": [
+        "Eine leere Batterie",
+        "Ein Problem in der Kraftstoffversorgung",
+        "Ein Problem in der Zündung",
+        "Ein Fehler in der Motorsteuerung"
+      ],
+      "richtig": "Eine leere Batterie",
+      "erklaerung": "Dreht der Anlasser normal schnell, hat die Batterie genug Kraft. Die Ursache liegt eher bei Kraftstoff, Zündung oder Motorsteuerung. Das ist ein Fall für die Werkstatt mit Fehlerspeicher-Auslesen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t9",
+      "frage": "Woran greift der Anlasser an, um den Motor zu drehen?",
+      "optionen": ["Am Zahnkranz des Schwungrads", "An der Nockenwelle", "Am Zahnriemen", "Am Kolben"],
+      "richtig": "Am Zahnkranz des Schwungrads",
+      "erklaerung": "Das Anlasser-Ritzel greift in den Zahnkranz am Schwungrad und dreht so die Kurbelwelle."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "t10",
+      "frage": "Bring die systematische Fehlersuche in die richtige Reihenfolge.",
+      "schritte": [
+        "Symptom genau beschreiben",
+        "Einfache Ursachen zuerst prüfen",
+        "Gezielt messen oder Fehlerspeicher auslesen",
+        "Ursache beheben und Ergebnis kontrollieren"
+      ],
+      "erklaerung": "Vom Einfachen zum Aufwendigen. Nicht auf Verdacht Teile tauschen."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t11",
+      "szenario": "Die Temperaturanzeige steht im roten Bereich. Du hast sicher angehalten und den Motor abgestellt.",
+      "frage": "Was ist der nächste richtige Schritt?",
+      "optionen": [
+        "Abkühlen lassen, dann den Kühlmittelstand am Ausgleichsbehälter prüfen",
+        "Sofort den Kühlmittel-Deckel öffnen",
+        "Den Motor wieder starten und im Leerlauf abkühlen lassen",
+        "Kaltes Wasser über den heißen Motor gießen"
+      ],
+      "richtig": "Abkühlen lassen, dann den Kühlmittelstand am Ausgleichsbehälter prüfen",
+      "erklaerung": "Erst abkühlen lassen, dann prüfen. Ist Kühlmittel verschwunden, muss die Ursache gefunden werden, bevor man weiterfährt.",
+      "sicherheitshinweis": "Heißes Kühlsystem steht unter Druck – Deckel nie heiß öffnen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t12",
+      "aussage": "Bläulicher Rauch aus dem Auspuff ist ein typischer Hinweis auf verbrennendes Motoröl.",
+      "richtig": true,
+      "erklaerung": "Mögliche Ursachen sind Ventilschaftdichtungen, Kolbenringe oder der Turbolader. Bis zur Reparatur den Ölstand regelmäßig prüfen."
+    }
+  ]
+}

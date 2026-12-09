@@ -1,0 +1,104 @@
+{
+  "titel": "Orientierung im Motorraum",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Jeder Motorraum ist anders",
+      "bild": "motorraum",
+      "text": "Diese Zeichnung ist nur ein **Beispiel**. Bei deinem Auto sitzen die Teile woanders, aber du erkennst sie an **Form und Symbolen** auf den Deckeln. Wo genau sie sind, zeigt die Betriebsanleitung.\n\nViele Hersteller markieren Stellen, die du selbst prüfen darfst, farbig, oft gelb oder orange, z. B. den Griff des Ölmessstabs.",
+      "hinweis_autor": "Farbmarkierung ist verbreitet, aber nicht einheitlich geregelt."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a1",
+      "bild": "motorraum",
+      "frage": "Tippe auf den Ölmessstab.",
+      "richtig": "oelmessstab",
+      "erklaerung": "Der Ölmessstab hat meist einen ringförmigen, oft gelben oder orangen Griff. Mit ihm liest du den Ölstand ab. Wie das genau geht, lernst du im Kapitel Schmierung."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a2",
+      "bild": "motorraum",
+      "frage": "Wo füllst du Motoröl nach? Tippe darauf.",
+      "richtig": "oeleinfuell",
+      "erklaerung": "Nachgefüllt wird über den **Öleinfülldeckel** oben auf dem Motor. Er trägt meist das Ölkannen-Symbol.",
+      "erklaerungen_falsch": {
+        "oelmessstab": "Am Messstab liest du den Ölstand nur ab. Nachgefüllt wird über den Öleinfülldeckel mit dem Ölkannen-Symbol."
+      }
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a3",
+      "bild": "motorraum",
+      "frage": "Tippe auf den Kühlmittel-Ausgleichsbehälter.",
+      "richtig": "kuehlmittel",
+      "erklaerung": "Der Ausgleichsbehälter ist meist aus durchscheinendem Kunststoff und hat MIN- und MAX-Markierungen. So siehst du den Stand von außen."
+    },
+    {
+      "typ": "info",
+      "titel": "Behälter unterscheiden",
+      "text": "**Kühlmittel-Ausgleichsbehälter:** durchscheinend, mit MIN/MAX. Den Deckel nur bei kaltem Motor öffnen.\n\n**Bremsflüssigkeitsbehälter:** eher klein, meist nahe der Spritzwand auf der Fahrerseite, oft mit dem Bremssymbol (Kreis mit Ausrufezeichen und Klammern).\n\n**Scheibenwaschwasser:** Deckel mit Scheiben- bzw. Sprühsymbol. Hier kommt Wasser mit Scheibenreiniger hinein, im Winter mit Frostschutz.",
+      "sicherheitshinweis": "Flüssigkeiten nie verwechseln. Falsche Flüssigkeit im Bremssystem kann zum Bremsversagen führen."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a4",
+      "bild": "motorraum",
+      "frage": "Tippe auf den Behälter für Bremsflüssigkeit.",
+      "richtig": "bremsfluessigkeit",
+      "erklaerung": "Der Bremsflüssigkeitsbehälter sitzt meist auf dem Hauptbremszylinder an der Spritzwand, oft auf der Fahrerseite. Der Deckel trägt häufig das Bremssymbol.",
+      "erklaerungen_falsch": {
+        "kuehlmittel": "Das ist der Kühlmittel-Ausgleichsbehälter. Er hat zwar auch MIN/MAX, ist aber meist größer und sitzt beim Kühlsystem."
+      }
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a5",
+      "bild": "motorraum",
+      "markiert": "waschwasser",
+      "optionen": ["Einfülldeckel Scheibenwaschwasser", "Öleinfülldeckel", "Kühlmittel-Ausgleichsbehälter", "Behälter für Bremsflüssigkeit"],
+      "richtig": "Einfülldeckel Scheibenwaschwasser",
+      "erklaerung": "Das Symbol zeigt eine Scheibe mit Sprühstrahlen. Das ist der einzige Behälter, den du ohne Bedenken mit Wasser (plus Reiniger bzw. Frostschutz) auffüllen darfst."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a6",
+      "aussage": "Ist gerade nichts anderes da, darf man Scheibenwaschwasser auch in den Kühlmittel-Ausgleichsbehälter füllen.",
+      "richtig": false,
+      "erklaerung": "Kühlmittel ist eine Mischung aus Wasser und Frostschutz mit Korrosionsschutz nach Herstellerspezifikation. Scheibenreiniger gehört nicht hinein. Im Notfall erlauben manche Hersteller kurzzeitig klares Wasser. Was gilt, steht in der Betriebsanleitung."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a7",
+      "frage": "Warum ist es gefährlich, Motoröl in den Bremsflüssigkeitsbehälter zu füllen?",
+      "optionen": [
+        "Öl zerstört die Dichtungen – bis zum Bremsversagen.",
+        "Das ist nicht gefährlich, Öl schmiert die Bremse.",
+        "Die Bremsen werden dann nur etwas lauter.",
+        "Nur der Behälter verfärbt sich dauerhaft."
+      ],
+      "richtig": "Öl zerstört die Dichtungen – bis zum Bremsversagen.",
+      "erklaerung": "Die Gummidichtungen im Bremssystem vertragen kein Mineralöl. Sie quellen auf und versagen. Danach muss das ganze Bremssystem aufwendig gereinigt und repariert werden.",
+      "sicherheitshinweis": "Falsche Flüssigkeit im Bremssystem bemerkt? Nicht fahren, Fahrzeug abschleppen lassen."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a8",
+      "bild": "motorraum",
+      "frage": "Tippe auf die Starterbatterie.",
+      "richtig": "batterie",
+      "erklaerung": "Die Batterie erkennst du an den beiden Polen (+ und −). Bei manchen Autos sitzt sie nicht im Motorraum, sondern im Kofferraum oder unter einem Sitz."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a9",
+      "bild": "motorraum",
+      "markiert": "kuehler",
+      "optionen": ["Kühler", "Luftfilterkasten", "Starterbatterie", "Ölwanne"],
+      "richtig": "Kühler",
+      "erklaerung": "Der Kühler sitzt ganz vorne, wo der Fahrtwind hinkommt. Durch seine feinen Lamellen gibt das Kühlmittel Wärme an die Luft ab."
+    }
+  ]
+}

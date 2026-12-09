@@ -49,6 +49,32 @@ export function requireUnique(list: string[], field: string, errors: string[]): 
   }
 }
 
+/**
+ * Prüft "optionen" + "richtig" + optional "erklaerungen_falsch" – gemeinsam genutzt von
+ * Multiple Choice, Bild benennen und Diagnose.
+ */
+export function validateOptionen(raw: Raw, errors: string[]): void {
+  const optionen = requireTextList(raw, 'optionen', errors, 2, 6);
+  const richtig = requireText(raw, 'richtig', errors);
+  if (optionen) requireUnique(optionen, 'optionen', errors);
+  if (optionen && richtig && !optionen.includes(richtig)) {
+    errors.push(`"richtig" ("${richtig}") steht nicht wortgleich in "optionen".`);
+  }
+  const falsch = raw.erklaerungen_falsch;
+  if (falsch === undefined) return;
+  if (typeof falsch !== 'object' || falsch === null || Array.isArray(falsch)) {
+    errors.push('"erklaerungen_falsch" muss die Form { "Option": "Erklärung" } haben.');
+    return;
+  }
+  for (const [option, text] of Object.entries(falsch)) {
+    if (typeof text !== 'string') errors.push(`"erklaerungen_falsch" → "${option}" muss ein Text sein.`);
+    if (optionen && !optionen.includes(option)) {
+      errors.push(`"erklaerungen_falsch" nennt "${option}", das aber nicht in "optionen" steht.`);
+    }
+    if (option === richtig) errors.push(`"erklaerungen_falsch" enthält die richtige Antwort "${option}".`);
+  }
+}
+
 /** Meldet Felder, die dieser Aufgabentyp nicht kennt (meist Tippfehler wie "erklärung"). */
 export function rejectUnknownFields(raw: Raw, allowed: string[], errors: string[]): void {
   const common = ['typ', 'id', 'sicherheitshinweis', 'hinweis_autor'];

@@ -81,14 +81,14 @@
       "frage": "Was unterscheidet einen Plug-in-Hybrid von einem normalen Hybrid?",
       "optionen": [
         "Seine Batterie kann zusätzlich an der Steckdose geladen werden.",
-        "Er hat keinen Verbrennungsmotor.",
-        "Er hat kein Getriebe.",
-        "Er fährt ausschließlich elektrisch."
+        "Er hat keinen Verbrennungsmotor, nur einen Elektromotor.",
+        "Er kommt ganz ohne Getriebe und ohne Kupplung aus.",
+        "Er fährt immer rein elektrisch, auch auf der Autobahn."
       ],
       "richtig": "Seine Batterie kann zusätzlich an der Steckdose geladen werden.",
       "erklaerung": "„Plug-in“ heißt „einstecken“. Ein normaler Hybrid lädt seine (kleinere) Batterie nur während der Fahrt, z. B. beim Bremsen.",
       "erklaerungen_falsch": {
-        "Er hat keinen Verbrennungsmotor.": "Jeder Hybrid hat einen Verbrennungsmotor – sonst wäre er ein reines Elektroauto."
+        "Er hat keinen Verbrennungsmotor, nur einen Elektromotor.": "Jeder Hybrid hat einen Verbrennungsmotor – sonst wäre er ein reines Elektroauto."
       }
     },
     {

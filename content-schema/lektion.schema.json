@@ -25,7 +25,7 @@
         "required": ["typ"],
         "properties": {
           "typ": {
-            "enum": ["info", "auswahl", "richtig_falsch", "zuordnen", "reihenfolge", "lueckentext"],
+            "enum": ["info", "auswahl", "richtig_falsch", "zuordnen", "reihenfolge", "lueckentext", "bild_antippen", "bild_benennen", "diagnose"],
             "description": "Art der Aufgabe."
           },
           "id": { "type": "string", "description": "Kurze, in dieser Datei eindeutige ID, z. B. \"a1\". Später nicht mehr ändern!" },
@@ -39,7 +39,8 @@
               "required": ["text"],
               "properties": {
                 "titel": { "type": "string" },
-                "text": { "type": "string", "maxLength": 600, "description": "Absätze mit \\n\\n trennen, **fett** möglich." }
+                "text": { "type": "string", "maxLength": 600, "description": "Absätze mit \\n\\n trennen, **fett** möglich." },
+                "bild": { "type": "string", "description": "Optional: Name einer Zeichnung aus content/bilder/ (ohne .svg), wird beschriftet gezeigt." }
               }
             }
           },
@@ -107,6 +108,53 @@
                   "description": "In der RICHTIGEN Reihenfolge eintragen – die App mischt selbst."
                 },
                 "erklaerung": { "type": "string" }
+              }
+            }
+          },
+          {
+            "if": { "properties": { "typ": { "const": "bild_antippen" } } },
+            "then": {
+              "required": ["id", "bild", "frage", "richtig", "erklaerung"],
+              "properties": {
+                "bild": { "type": "string", "description": "Name der Zeichnung in content/bilder/ (ohne .svg)" },
+                "frage": { "type": "string" },
+                "richtig": { "type": "string", "description": "data-teil-ID des gesuchten Bauteils" },
+                "erklaerung": { "type": "string" },
+                "erklaerungen_falsch": {
+                  "type": "object",
+                  "additionalProperties": { "type": "string" },
+                  "description": "{ \"falsche-bauteil-id\": \"Erklärung\" }"
+                }
+              }
+            }
+          },
+          {
+            "if": { "properties": { "typ": { "const": "bild_benennen" } } },
+            "then": {
+              "required": ["id", "bild", "markiert", "optionen", "richtig", "erklaerung"],
+              "properties": {
+                "bild": { "type": "string" },
+                "markiert": { "type": "string", "description": "data-teil-ID des markierten Bauteils" },
+                "frage": { "type": "string", "description": "Optional, Standard: Wie heißt das markierte Bauteil?" },
+                "optionen": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 6, "uniqueItems": true },
+                "richtig": { "type": "string" },
+                "erklaerung": { "type": "string" },
+                "erklaerungen_falsch": { "type": "object", "additionalProperties": { "type": "string" } }
+              }
+            }
+          },
+          {
+            "if": { "properties": { "typ": { "const": "diagnose" } } },
+            "then": {
+              "required": ["id", "szenario", "frage", "optionen", "richtig", "erklaerung"],
+              "properties": {
+                "szenario": { "type": "string", "description": "Das Symptom, z. B. „Das Auto quietscht beim Bremsen.“" },
+                "befunde": { "type": "array", "items": { "type": "string" }, "minItems": 1, "maxItems": 5, "description": "Optional: bisher festgestellt" },
+                "frage": { "type": "string" },
+                "optionen": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 6, "uniqueItems": true },
+                "richtig": { "type": "string" },
+                "erklaerung": { "type": "string" },
+                "erklaerungen_falsch": { "type": "object", "additionalProperties": { "type": "string" } }
               }
             }
           },

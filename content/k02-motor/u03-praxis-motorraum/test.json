@@ -1,0 +1,106 @@
+{
+  "titel": "Abschlusstest: Praxis Motorraum",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "bild_antippen",
+      "id": "t1",
+      "bild": "motorraum",
+      "frage": "Tippe auf den Öleinfülldeckel.",
+      "richtig": "oeleinfuell",
+      "erklaerung": "Der Öleinfülldeckel sitzt oben auf dem Motor und trägt meist das Ölkannen-Symbol."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t2",
+      "bild": "motorraum",
+      "frage": "In welchen Behälter kommt Wasser mit Scheibenreiniger? Tippe darauf.",
+      "richtig": "waschwasser",
+      "erklaerung": "Der Einfülldeckel für das Scheibenwaschwasser trägt das Scheiben-/Sprühsymbol."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "t3",
+      "bild": "motorraum",
+      "markiert": "bremsfluessigkeit",
+      "optionen": ["Behälter für Bremsflüssigkeit", "Kühlmittel-Ausgleichsbehälter", "Einfülldeckel Scheibenwaschwasser", "Öleinfülldeckel"],
+      "richtig": "Behälter für Bremsflüssigkeit",
+      "erklaerung": "Kleiner Behälter nahe der Spritzwand, Deckel mit Bremssymbol."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t4",
+      "aussage": "Bei jedem Auto sitzen die Behälter im Motorraum an den gleichen Stellen.",
+      "richtig": false,
+      "erklaerung": "Die Anordnung ist je nach Modell sehr unterschiedlich. Erkennen kannst du die Teile an Form und Symbolen, und die Betriebsanleitung zeigt, wo sie bei deinem Auto sitzen."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "t5",
+      "frage": "Bring die Vorbereitung in die richtige Reihenfolge.",
+      "schritte": [
+        "Eben parken, Motor abstellen, Feststellbremse anziehen",
+        "Motor abkühlen lassen",
+        "Motorhaube entriegeln und öffnen",
+        "Haube sicher abstützen"
+      ],
+      "erklaerung": "Erst sichern und abkühlen, dann öffnen und abstützen."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "t6",
+      "frage": "Welcher Befund passt?",
+      "paare": [
+        { "links": "Kühlmittel", "rechts": "farbig, riecht süßlich" },
+        { "links": "Kondenswasser (Klima)", "rechts": "klar und geruchlos" },
+        { "links": "Motoröl", "rechts": "dunkel und ölig" }
+      ],
+      "erklaerung": "Farbe, Geruch und Konsistenz einer Pfütze verraten oft schon, woher sie stammt."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t7",
+      "szenario": "Bei feuchtem Wetter quietscht es nach dem Kaltstart einige Sekunden aus dem Motorraum.",
+      "frage": "Welches Teil solltest du prüfen lassen?",
+      "optionen": ["Den Keilrippenriemen", "Die Zündkerzen", "Den Tankdeckel", "Die Scheibenwischer"],
+      "richtig": "Den Keilrippenriemen",
+      "erklaerung": "Ein rutschender Keilrippenriemen quietscht typischerweise beim Start und bei Nässe."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t8",
+      "frage": "Was ist bei der Sichtprüfung ein Grund, die Werkstatt aufzusuchen?",
+      "optionen": [
+        "Ein aufgequollener, rissiger Kühlmittelschlauch",
+        "Etwas Staub auf der Motorabdeckung",
+        "Ein Aufkleber mit Wartungshinweisen",
+        "Ein Flüssigkeitsstand genau zwischen MIN und MAX"
+      ],
+      "richtig": "Ein aufgequollener, rissiger Kühlmittelschlauch",
+      "erklaerung": "Ein solcher Schlauch kann platzen. Dann verliert der Motor schlagartig Kühlmittel und kann überhitzen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t9",
+      "aussage": "Der elektrische Kühlerlüfter kann auch bei abgestelltem Motor plötzlich anlaufen.",
+      "richtig": true,
+      "erklaerung": "Bei vielen Autos läuft er nach, um den Motor weiter zu kühlen. Hände, Haare und Kleidung fernhalten.",
+      "sicherheitshinweis": "Verletzungsgefahr durch den Lüfter – auch bei ausgeschalteter Zündung."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t10",
+      "frage": "Du hast versehentlich Motoröl in den Bremsflüssigkeitsbehälter gefüllt. Was tust du?",
+      "optionen": [
+        "Nicht fahren und das Auto in die Werkstatt schleppen lassen",
+        "Mit Bremsflüssigkeit auffüllen, dann verdünnt es sich",
+        "Vorsichtig zur Werkstatt fahren",
+        "Abwarten, ob die Bremse noch funktioniert"
+      ],
+      "richtig": "Nicht fahren und das Auto in die Werkstatt schleppen lassen",
+      "erklaerung": "Mineralöl lässt die Dichtungen im Bremssystem aufquellen. Die Bremse kann versagen, das System muss gereinigt und die Dichtungen müssen erneuert werden.",
+      "sicherheitshinweis": "Bremsen sind sicherheitskritisch – bei Zweifel nicht fahren."
+    }
+  ]
+}

@@ -35,12 +35,12 @@
       "id": "a3",
       "frage": "Warum sind Sechskant-Nüsse für festsitzende Schrauben meist besser als Zwölfkant-Nüsse?",
       "optionen": [
-        "Sie greifen großflächiger an den Flächen und runden den Kopf seltener ab.",
+        "Sie greifen an den Flächen und runden seltener ab.",
         "Sie passen auf mehr verschiedene Schraubengrößen.",
-        "Sie sind immer aus härterem Stahl.",
+        "Sie sind grundsätzlich aus härterem Stahl gefertigt.",
         "Sie drehen automatisch in die richtige Richtung."
       ],
-      "richtig": "Sie greifen großflächiger an den Flächen und runden den Kopf seltener ab.",
+      "richtig": "Sie greifen an den Flächen und runden seltener ab.",
       "erklaerung": "Eine Zwölfkant-Nuss lässt sich in mehr Positionen ansetzen. Sie drückt aber stärker auf die Ecken des Schraubenkopfs, und bei viel Kraft können diese abrunden."
     },
     {

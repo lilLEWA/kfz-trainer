@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+  <!-- Schnitt durch einen Zylinder eines Viertakt-Ottomotors mit zwei obenliegenden Nockenwellen.
+       Stark vereinfacht: Proportionen und Formen sind schematisch.
+       Der Motor ist um 60 px nach rechts verschoben, damit links Platz für Beschriftungen bleibt. -->
+  <g transform="translate(60,0)">
+
+    <!-- Zylinderkopf mit Einlass- und Auslasskanal -->
+    <g data-teil="zylinderkopf" data-name="Zylinderkopf">
+      <rect x="30" y="28" width="200" height="112" rx="6" />
+      <path class="s-kanal" d="M30,84 L68,84 Q92,88 98,140 L80,140 Q78,112 30,110 Z" />
+      <path class="s-kanal" d="M230,84 L192,84 Q168,88 162,140 L180,140 Q182,112 230,110 Z" />
+    </g>
+
+    <!-- Nockenwellen (je ein Nocken im Schnitt) -->
+    <g data-teil="nockenwelle" data-name="Nockenwelle">
+      <rect class="hit" x="70" y="24" width="40" height="40" />
+      <rect class="hit" x="150" y="24" width="40" height="40" />
+      <path d="M79,42 A11,11 0 1,1 101,42 Q98,56 90,60 Q82,56 79,42 Z" />
+      <path d="M159,42 A11,11 0 1,1 181,42 Q178,56 170,60 Q162,56 159,42 Z" />
+      <circle class="s-linie" cx="90" cy="42" r="3" />
+      <circle class="s-linie" cx="170" cy="42" r="3" />
+    </g>
+
+    <!-- Einlassventil -->
+    <g data-teil="einlassventil" data-name="Einlassventil">
+      <rect class="hit" x="68" y="58" width="44" height="86" />
+      <rect x="87" y="61" width="6" height="72" />
+      <polygon points="76,133 104,133 108,140 72,140" />
+    </g>
+
+    <!-- Auslassventil -->
+    <g data-teil="auslassventil" data-name="Auslassventil">
+      <rect class="hit" x="148" y="58" width="44" height="86" />
+      <rect x="167" y="61" width="6" height="72" />
+      <polygon points="156,133 184,133 188,140 152,140" />
+    </g>
+
+    <!-- Zündkerze -->
+    <g data-teil="zuendkerze" data-name="Zündkerze">
+      <rect class="hit" x="114" y="2" width="32" height="140" />
+      <rect x="124" y="6" width="12" height="52" rx="4" />
+      <rect class="s-dunkel" x="119" y="58" width="22" height="14" />
+      <rect class="s-dunkel" x="125" y="72" width="10" height="62" />
+      <line x1="130" y1="134" x2="130" y2="140" />
+    </g>
+
+    <!-- Zylinderwand (Teil des Motorblocks) -->
+    <g data-teil="zylinder" data-name="Zylinder (Zylinderwand)">
+      <rect x="30" y="140" width="18" height="160" />
+      <rect x="212" y="140" width="18" height="160" />
+    </g>
+
+    <!-- Brennraum: Raum zwischen Zylinderkopf und Kolben -->
+    <g data-teil="brennraum" data-name="Brennraum">
+      <rect class="s-luft" x="48" y="140" width="164" height="35" />
+    </g>
+
+    <!-- Kolben mit Nuten für die Kolbenringe -->
+    <g data-teil="kolben" data-name="Kolben">
+      <rect x="50" y="175" width="160" height="65" rx="3" />
+      <line x1="50" y1="184" x2="64" y2="184" />
+      <line x1="50" y1="192" x2="64" y2="192" />
+      <line x1="50" y1="200" x2="64" y2="200" />
+      <line x1="196" y1="184" x2="210" y2="184" />
+      <line x1="196" y1="192" x2="210" y2="192" />
+      <line x1="196" y1="200" x2="210" y2="200" />
+    </g>
+
+    <!-- Kurbelgehäuse (nicht antippbar) -->
+    <line x1="30" y1="300" x2="30" y2="362" />
+    <line x1="230" y1="300" x2="230" y2="362" />
+
+    <!-- Kurbelwelle: Hauptlager, Kurbelwange mit Gegengewicht, Hubzapfen -->
+    <g data-teil="kurbelwelle" data-name="Kurbelwelle">
+      <rect class="hit" x="96" y="296" width="74" height="76" />
+      <path d="M102,338 A28,28 0 0,0 158,338 Z" />
+      <polygon points="120,332 140,304 162,316 142,344" />
+      <circle cx="130" cy="335" r="13" />
+      <circle cx="150" cy="312" r="9" />
+    </g>
+
+    <!-- Pleuel (Pleuelstange) -->
+    <g data-teil="pleuel" data-name="Pleuel (Pleuelstange)">
+      <rect class="hit" x="112" y="214" width="56" height="112" />
+      <polygon points="123,222 141,312 159,312 137,222" />
+      <circle cx="130" cy="220" r="11" />
+      <circle cx="150" cy="312" r="15" />
+      <circle class="s-linie" cx="150" cy="312" r="6" />
+    </g>
+    <!-- Kolbenbolzen (gehört zum Kolben) -->
+    <circle class="s-linie" cx="130" cy="220" r="5" />
+
+    <!-- Ölwanne mit Motoröl -->
+    <g data-teil="oelwanne" data-name="Ölwanne">
+      <rect class="hit" x="26" y="358" width="208" height="54" />
+      <path class="s-linie" d="M30,362 L30,392 Q30,410 48,410 L212,410 Q230,410 230,392 L230,362" />
+      <path class="s-oel" d="M32,390 L228,390 L228,392 Q228,408 212,408 L48,408 Q32,408 32,392 Z" />
+    </g>
+  </g>
+
+  <!-- Beschriftungen (absolute Koordinaten) -->
+  <g class="beschriftung">
+    <line x1="198" y1="20" x2="300" y2="16" /><text x="304" y="20">Zündkerze</text>
+    <line x1="241" y1="44" x2="300" y2="44" /><text x="304" y="48">Nockenwelle</text>
+    <line x1="290" y1="72" x2="300" y2="72" /><text x="304" y="76">Zylinderkopf</text>
+    <line x1="248" y1="136" x2="300" y2="122" /><text x="304" y="126">Auslassventil</text>
+    <line x1="262" y1="158" x2="300" y2="158" /><text x="304" y="162">Brennraum</text>
+    <line x1="266" y1="210" x2="300" y2="210" /><text x="304" y="214">Kolben</text>
+    <line x1="281" y1="262" x2="300" y2="262" /><text x="304" y="266">Zylinder</text>
+    <line x1="207" y1="285" x2="300" y2="290" /><text x="304" y="294">Pleuel</text>
+    <line x1="218" y1="350" x2="300" y2="340" /><text x="304" y="344">Kurbelwelle</text>
+    <line x1="290" y1="398" x2="300" y2="400" /><text x="304" y="404">Ölwanne</text>
+    <line x1="132" y1="138" x2="88" y2="164" /><text x="84" y="168" text-anchor="end">Einlassventil</text>
+    <text x="84" y="92" text-anchor="end">Einlass</text>
+    <text x="84" y="106" text-anchor="end">(Luft)</text>
+  </g>
+</svg>

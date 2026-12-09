@@ -1,0 +1,127 @@
+{
+  "titel": "Abschlusstest: Elektrik-Grundlagen",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "zuordnen",
+      "id": "t1",
+      "frage": "Welche Einheit gehört zu welcher Größe?",
+      "paare": [
+        { "links": "Spannung", "rechts": "Volt" },
+        { "links": "Stromstärke", "rechts": "Ampere" },
+        { "links": "Widerstand", "rechts": "Ohm" }
+      ],
+      "erklaerung": "Spannung in Volt (V), Strom in Ampere (A), Widerstand in Ohm (Ω)."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t2",
+      "frage": "Ein korrodierter Stecker erhöht den Widerstand im Stromkreis einer Lampe. Was passiert?",
+      "optionen": ["Die Lampe leuchtet schwächer.", "Die Lampe leuchtet heller.", "Die Spannung der Batterie steigt.", "Nichts – Widerstand spielt keine Rolle."],
+      "richtig": "Die Lampe leuchtet schwächer.",
+      "erklaerung": "Mehr Widerstand bedeutet weniger Strom und damit weniger Leistung an der Lampe. Schlechte Kontakte sind eine sehr häufige Ursache für schwächelnde Verbraucher."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t3",
+      "bild": "stromkreis",
+      "frage": "Tippe auf den Verbraucher.",
+      "richtig": "lampe",
+      "erklaerung": "Der Verbraucher, hier eine Lampe (Kreis mit Kreuz), wandelt die elektrische Energie in Licht um."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t4",
+      "aussage": "Im Auto dient die Karosserie als Rückleitung zur Batterie.",
+      "richtig": true,
+      "erklaerung": "Das nennt man **Masse**. Der Minuspol der Batterie ist mit der Karosserie verbunden."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t5",
+      "frage": "Eine Sicherung ist durchgebrannt. Womit ersetzt du sie?",
+      "optionen": [
+        "Mit einer Sicherung gleicher Ampere-Zahl",
+        "Mit einer stärkeren Sicherung, damit es nicht wieder passiert",
+        "Mit einem Stück Draht",
+        "Gar nicht – das Auto fährt ja auch so"
+      ],
+      "richtig": "Mit einer Sicherung gleicher Ampere-Zahl",
+      "erklaerung": "Nur die richtige Ampere-Zahl schützt das Kabel. Brennt sie wieder durch, muss der Fehler gesucht werden.",
+      "sicherheitshinweis": "Überbrückte oder zu starke Sicherungen können einen Kabelbrand verursachen."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "t6",
+      "bild": "stromkreis",
+      "markiert": "sicherung",
+      "optionen": ["Sicherung", "Schalter", "Masse", "Batterie"],
+      "richtig": "Sicherung",
+      "erklaerung": "Rechteck mit durchgehender Linie: das Schaltzeichen der Sicherung."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t7",
+      "frage": "Wie viel Strom braucht ein 120-W-Verbraucher am 12-V-Bordnetz?",
+      "optionen": ["10 A", "1 A", "1440 A", "0,1 A"],
+      "richtig": "10 A",
+      "erklaerung": "Strom = Leistung ÷ Spannung = 120 W ÷ 12 V = 10 A."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t8",
+      "aussage": "Strom misst man, indem man das Messgerät parallel an die Batteriepole hält.",
+      "richtig": false,
+      "erklaerung": "Strom misst man **in Reihe** – dafür wird der Kreis aufgetrennt. Parallel an den Polen würde das auf Strom eingestellte Messgerät einen Kurzschluss verursachen.",
+      "sicherheitshinweis": "Für die Batteriespannung immer Gleichspannung (V, DC) einstellen."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t9",
+      "szenario": "Der Motor läuft. An der Batterie misst du 14,1 V.",
+      "frage": "Wie ist das zu bewerten?",
+      "optionen": [
+        "Normal – die Lichtmaschine lädt.",
+        "Gefährlich hoch – sofort abstellen.",
+        "Zu niedrig – die Lichtmaschine lädt nicht.",
+        "Die Batterie ist defekt."
+      ],
+      "richtig": "Normal – die Lichtmaschine lädt.",
+      "erklaerung": "Bei laufendem Motor sind etwa 13,5–14,5 V typisch. Die Ladespannung muss über der Batteriespannung liegen, damit geladen wird."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "t10",
+      "frage": "Ordne Fehler und Folge zu.",
+      "paare": [
+        { "links": "Kabelbruch", "rechts": "Verbraucher funktioniert nicht" },
+        { "links": "Kurzschluss", "rechts": "Sicherung brennt durch" },
+        { "links": "schlechter Kontakt", "rechts": "Verbraucher schwächelt" }
+      ],
+      "erklaerung": "Unterbrechung → kein Strom. Kurzschluss → zu viel Strom. Erhöhter Widerstand → zu wenig Strom."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t11",
+      "szenario": "Beim Startversuch klickt es nur, der Motor dreht nicht.",
+      "befunde": ["Die Kontrollleuchten werden beim Startversuch fast dunkel."],
+      "frage": "Was ist der naheliegendste erste Verdacht?",
+      "optionen": [
+        "Schwache Batterie oder schlechte Polkontakte",
+        "Kein Kraftstoff mehr im Tank",
+        "Ein verstopfter Luftfilter am Motor",
+        "Festsitzende Bremsen an der Hinterachse"
+      ],
+      "richtig": "Schwache Batterie oder schlechte Polkontakte",
+      "erklaerung": "Der Anlasser braucht einen sehr hohen Strom. Bricht die Spannung dabei zusammen (Leuchten werden dunkel), ist die Batterie meist zu schwach – oder lose/korrodierte Pole lassen nicht genug Strom durch."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t12",
+      "aussage": "Widerstand misst man nur an einem spannungsfreien Bauteil.",
+      "richtig": true,
+      "erklaerung": "Das Messgerät schickt selbst einen kleinen Prüfstrom durch das Bauteil. Fremde Spannung verfälscht das Ergebnis und kann das Gerät beschädigen."
+    }
+  ]
+}
