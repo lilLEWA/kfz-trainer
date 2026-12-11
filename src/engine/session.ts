@@ -4,7 +4,7 @@
 // Ablauf:   answering ──Prüfen──▶ feedback ──Weiter──▶ answering … ──▶ finished
 //                                       └─(keine Herzen mehr)──▶ failed
 //
-// - Falsch beantwortete Aufgaben werden (nur in Lektionen, nicht im Test) hinten
+// - Falsch beantwortete Aufgaben werden (in Lektionen und Wiederholungen, nicht im Test) hinten
 //   wieder angehängt und kommen so lange erneut, bis sie richtig beantwortet sind.
 // - Für die Bewertung zählt immer der ERSTE Versuch einer Aufgabe.
 // - Alle Funktionen geben einen NEUEN Zustand zurück, statt den alten zu ändern.
@@ -14,8 +14,11 @@ import type { Task } from '../content/types';
 
 export type SessionState = 'answering' | 'feedback' | 'finished' | 'failed';
 
+/** lektion = normale Lektion, test = Abschlusstest, wiederholung = Wiederholungsrunde */
+export type SessionKind = 'lektion' | 'test' | 'wiederholung';
+
 export interface Session {
-  kind: 'lektion' | 'test';
+  kind: SessionKind;
   /** Reihenfolge der Bildschirme. Wächst, wenn Aufgaben wiederholt werden. */
   items: Task[];
   /** Position des aktuellen Bildschirms in "items". */
@@ -34,7 +37,7 @@ export interface Session {
 export const MAX_HEARTS = 5;
 
 export interface SessionOptions {
-  kind: 'lektion' | 'test';
+  kind: SessionKind;
   heartsEnabled: boolean;
 }
 
@@ -46,7 +49,8 @@ export function createSession(tasks: Task[], { kind, heartsEnabled }: SessionOpt
     state: tasks.length > 0 ? 'answering' : 'finished',
     firstTry: {},
     mistakes: 0,
-    // Im Abschlusstest gibt es keine Herzen – dort entscheidet die Bestehensgrenze.
+    // Herzen nur in Lektionen: Im Abschlusstest entscheidet die Bestehensgrenze,
+    // und Wiederholen soll nie bestrafen.
     hearts: heartsEnabled && kind === 'lektion' ? MAX_HEARTS : null,
     lastCorrect: null,
   };
@@ -68,8 +72,8 @@ export function submitAnswer(session: Session, correct: boolean): Session {
   if (!correct) {
     mistakes += 1;
     if (hearts !== null) hearts -= 1;
-    // In Lektionen: falsche Aufgabe am Ende nochmal stellen.
-    if (session.kind === 'lektion') items = [...items, task];
+    // In Lektionen und Wiederholungen: falsche Aufgabe am Ende nochmal stellen (nicht im Test).
+    if (session.kind !== 'test') items = [...items, task];
   }
   return { ...session, items, hearts, mistakes, firstTry, state: 'feedback', lastCorrect: correct };
 }

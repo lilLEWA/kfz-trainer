@@ -11,9 +11,10 @@ Kein Login, keine Werbung, kein Server – der Fortschritt bleibt auf deinem Ger
 
 ## Stand
 
-**Phase 2 von 5 fertig.** Lern-Loop mit Lernpfad, XP, Streak, Tagesziel und optionalen Herzen.
+**Phase 3 von 5 fertig.** Lern-Loop mit Lernpfad, XP, Streak, Tagesziel und optionalen Herzen.
 8 Aufgabentypen plus Info-Karten: Multiple Choice, Richtig/Falsch, Zuordnen, Reihenfolge, Lückentext,
 Bauteil antippen, Bauteil benennen (beide auf SVG-Schemazeichnungen) und Diagnose-Szenarien.
+Dazu: Wiederholungsmodus nach dem Leitner-System, Statistikseite und Sicherung des Fortschritts als Datei.
 
 Inhalt: Kapitel 1 „Grundlagen“ (3 Units) und Kapitel 2 „Motor“ (3 Units): 18 Lektionen und
 6 Abschlusstests mit insgesamt 291 Aufgaben bzw. Karten, alle noch „ungeprüft“.
@@ -22,7 +23,7 @@ Inhalt: Kapitel 1 „Grundlagen“ (3 Units) und Kapitel 2 „Motor“ (3 Units)
 |---|---|---|
 | 1 | Grundgerüst, Lektions-Engine, Lernpfad, XP/Streak, Kapitel 1 | ✅ |
 | 2 | Bild-Aufgaben (SVG), Diagnose-Szenarien, Elektrik-Grundlagen, Kapitel 2 Motor | ✅ |
-| 3 | Wiederholungsmodus (Leitner), Statistik, Export/Import | ⏳ |
+| 3 | Wiederholungsmodus (Leitner), Statistik, Export/Import | ✅ |
 | 4 | PWA/Offline, iPhone-Installation, Feinschliff, Töne | ⏳ |
 | 5 | Weitere Kapitel, einzeln zur Prüfung | ⏳ |
 
@@ -72,10 +73,10 @@ content-schema/     Format-Beschreibung für VS Code (Vorschläge + Fehlermarkie
 scripts/            check-content.ts (Prüfskript)
 src/
   content/          lädt und prüft den Content (build.ts wird auch vom Prüfskript genutzt)
-  engine/           reine Logik mit Tests: Lektionsablauf, XP, Streak, Freischalten
+  engine/           reine Logik mit Tests: Lektionsablauf, XP, Streak, Freischalten, Leitner
   tasks/            ein Ordner pro Aufgabentyp (logic.ts + View.tsx) und registry.ts
-  storage/          Fortschritt in localStorage
-  screens/          Lernpfad, Lektion, Einstellungen
+  storage/          Fortschritt in localStorage (mit Umwandlung alter Stände), Sicherung als Datei
+  screens/          Lernpfad, Lektion, Wiederholen, Statistik, Einstellungen
   components/       wiederverwendbare Bausteine (u. a. Schema.tsx für die Zeichnungen)
   styles/           Gestaltung (eine CSS-Datei, hell/dunkel automatisch)
 ```
@@ -91,9 +92,16 @@ Navigation über `#`-Adressen, damit die App später ohne Server-Konfiguration a
 
 ## Spielregeln
 
-- **XP:** 10 pro neuer Lektion (+5 wenn fehlerfrei), 20 für einen bestandenen Abschlusstest, 5 für Wiederholungen.
+- **XP:** 10 pro neuer Lektion (+5 wenn fehlerfrei), 20 für einen bestandenen Abschlusstest,
+  5 für eine wiederholte Lektion, 10 pro Wiederholungsrunde (+5 wenn fehlerfrei).
 - **Tagesziel:** 10 / 20 / 30 / 50 XP, einstellbar.
-- **Streak:** Tage in Folge mit mindestens einer abgeschlossenen Lektion. Einmal pro 7 Tage wird ein verpasster Tag verziehen.
+- **Streak:** Tage in Folge mit mindestens einer abgeschlossenen Lektion oder Wiederholungsrunde.
+  Einmal pro 7 Tage wird ein verpasster Tag verziehen.
 - **Herzen:** standardmäßig aus. Eingeschaltet: 5 pro Lektion, bei 0 startet die Lektion neu.
 - **Falsche Antworten** kommen am Ende der Lektion erneut, bis sie sitzen. Bewertet wird der erste Versuch.
 - **Abschlusstest:** bestanden ab 80 %, beliebig oft wiederholbar, schaltet die nächste Unit frei.
+- **Wiederholen (Leitner-System):** Jede beantwortete Aufgabe liegt in einem von 5 Fächern. Richtig → ein Fach
+  weiter, falsch → zurück in Fach 1. Wieder fällig nach 1, 2, 4, 8 bzw. 16 Tagen. Eine Runde hat bis zu
+  10 Aufgaben, die schwierigsten zuerst. Zusätzlich kann man jederzeit die Schwachstellen üben.
+- **Sicherung:** Einstellungen → Sicherung → „Sichern“ erzeugt eine Datei (iPhone: über das Teilen-Menü
+  „In Dateien sichern“). „Laden“ stellt sie wieder her. Nach 14 Tagen ohne Sicherung erinnert die App daran.

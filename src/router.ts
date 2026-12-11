@@ -6,11 +6,15 @@ import { useEffect, useState } from 'react';
 export type Route =
   | { seite: 'pfad' }
   | { seite: 'lektion'; key: string }
+  | { seite: 'wiederholen' }
+  | { seite: 'statistik' }
   | { seite: 'einstellungen' };
 
 export function parseHash(hash: string): Route {
   const teile = hash.replace(/^#\/?/, '').split('/');
   if (teile[0] === 'lektion' && teile[1]) return { seite: 'lektion', key: decodeURIComponent(teile[1]) };
+  if (teile[0] === 'wiederholen') return { seite: 'wiederholen' };
+  if (teile[0] === 'statistik') return { seite: 'statistik' };
   if (teile[0] === 'einstellungen') return { seite: 'einstellungen' };
   return { seite: 'pfad' };
 }
@@ -19,10 +23,10 @@ export function routeToHash(route: Route): string {
   switch (route.seite) {
     case 'lektion':
       return `#/lektion/${encodeURIComponent(route.key)}`;
-    case 'einstellungen':
-      return '#/einstellungen';
-    default:
+    case 'pfad':
       return '#/';
+    default:
+      return `#/${route.seite}`;
   }
 }
 

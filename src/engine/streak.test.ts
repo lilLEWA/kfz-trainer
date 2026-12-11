@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { addDays, daysBetween } from './dates';
+import { addDays, daysBetween, formatDay } from './dates';
 import { displayedStreak, emptyStreak, recordActivity, type StreakState } from './streak';
 
 /** Hilfsfunktion: an mehreren Tagen hintereinander Aktivität verbuchen. */
@@ -12,6 +12,13 @@ describe('Datumshilfen', () => {
     expect(daysBetween('2026-12-31', '2027-01-01')).toBe(1);
     expect(daysBetween('2026-02-28', '2026-03-01')).toBe(1);
     expect(addDays('2026-03-01', -1)).toBe('2026-02-28');
+  });
+  it('formatiert Tage lesbar – auch vergangene', () => {
+    expect(formatDay('2026-12-11', '2026-12-11')).toBe('heute');
+    expect(formatDay('2026-12-10', '2026-12-11')).toBe('gestern');
+    expect(formatDay('2026-12-12', '2026-12-11')).toBe('morgen');
+    expect(formatDay('2026-12-01', '2026-12-11')).toMatch(/1\.12\./);
+    expect(formatDay('2026-12-14', '2026-12-11')).toMatch(/14\.12\./);
   });
   it('wird von der Zeitumstellung nicht gestört', () => {
     expect(daysBetween('2026-03-28', '2026-03-30')).toBe(2); // Umstellung am 29.03.

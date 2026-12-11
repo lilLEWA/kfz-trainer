@@ -5,7 +5,7 @@
 // ---------------------------------------------------------------------------
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { StatusBadge } from '../components/StatusBadge';
-import { findLesson } from '../content';
+import { findLesson, taskIndex } from '../content';
 import type { Lesson, Task } from '../content/types';
 import { toDayString } from '../engine/dates';
 import { displayedStreak } from '../engine/streak';
@@ -19,7 +19,7 @@ import {
   type Session,
 } from '../engine/session';
 import { navigate } from '../router';
-import { applyLessonResult, type ApplyResult } from '../storage/progress';
+import { applyLessonResult, applyReviewResult, type ApplyResult } from '../storage/progress';
 import { useProgress } from '../storage/ProgressContext';
 import { renderBold } from '../tasks/info/View';
 import { getTaskType } from '../tasks/registry';
@@ -39,8 +39,20 @@ export function LessonScreen({ lessonKey }: { lessonKey: string }) {
   return <LessonRunner lesson={found.lesson} />;
 }
 
-function LessonRunner({ lesson }: { lesson: Lesson }) {
+interface LessonRunnerProps {
+  lesson: Lesson;
+  /** Wohin nach dem Ende bzw. beim Abbrechen? Standard: zurück zum Lernpfad. */
+  onExit?: () => void;
+}
+
+/**
+ * Spielt eine Lektion, einen Abschlusstest oder eine Wiederholungsrunde ab.
+ * Wiederholungsrunden sind "virtuelle" Lektionen mit kind = "wiederholung",
+ * die der Wiederholen-Bildschirm aus fälligen Aufgaben zusammenstellt.
+ */
+export function LessonRunner({ lesson, onExit = () => navigate({ seite: 'pfad' }) }: LessonRunnerProps) {
   const { progress, update } = useProgress();
+  const istWiederholung = lesson.kind === 'wiederholung';
   const heartsEnabled = progress.settings.heartsEnabled;
 
   const neueSession = useCallback(
@@ -86,32 +98,38 @@ function LessonRunner({ lesson }: { lesson: Lesson }) {
     if (session.state !== 'finished' || verbucht.current) return;
     verbucht.current = true;
     const summary = summarize(session);
-    const res = applyLessonResult(
-      progress,
-      {
-        lessonKey: lesson.key,
-        kind: lesson.kind,
-        score: summary.score,
-        perfect: summary.perfect,
-        passThreshold: lesson.bestehensgrenze,
-        firstTry: session.firstTry,
-      },
-      toDayString(),
-    );
+    const res =
+      lesson.kind === 'wiederholung'
+        ? applyReviewResult(progress, { perfect: summary.perfect, firstTry: session.firstTry }, toDayString())
+        : applyLessonResult(
+            progress,
+            {
+              lessonKey: lesson.key,
+              kind: lesson.kind,
+              score: summary.score,
+              perfect: summary.perfect,
+              passThreshold: lesson.bestehensgrenze,
+              firstTry: session.firstTry,
+            },
+            toDayString(),
+          );
     update(() => res.progress);
     setErgebnis(res);
   }, [session, progress, lesson, update]);
 
   function abbrechen() {
     const begonnen = session.index > 0 || session.state === 'feedback';
-    if (!begonnen || window.confirm('Lektion abbrechen? Der Fortschritt dieser Lektion geht verloren.')) {
-      navigate({ seite: 'pfad' });
-    }
+    const frage = istWiederholung
+      ? 'Wiederholung abbrechen? Die bisherigen Antworten dieser Runde werden nicht gespeichert.'
+      : 'Lektion abbrechen? Der Fortschritt dieser Lektion geht verloren.';
+    if (!begonnen || window.confirm(frage)) onExit();
   }
 
   // --- Ende: Ergebnis oder "keine Herzen mehr" ------------------------------
   if (session.state === 'finished') {
-    return ergebnis ? <ResultView lesson={lesson} session={session} ergebnis={ergebnis} onRetry={neuStarten} /> : null;
+    return ergebnis ? (
+      <ResultView lesson={lesson} session={session} ergebnis={ergebnis} onRetry={neuStarten} onExit={onExit} />
+    ) : null;
   }
   if (session.state === 'failed') {
     return (
@@ -124,7 +142,7 @@ function LessonRunner({ lesson }: { lesson: Lesson }) {
           <button className="button button-primary" onClick={neuStarten}>
             Neu starten
           </button>
-          <button className="button" onClick={() => navigate({ seite: 'pfad' })}>
+          <button className="button" onClick={onExit}>
             Zum Lernpfad
           </button>
         </div>
@@ -132,6 +150,18 @@ function LessonRunner({ lesson }: { lesson: Lesson }) {
     );
   }
   if (!task || !typ) return null;
+
+  // Kopfzeile: Lektionsname, im Test "Abschlusstest", beim Wiederholen die Herkunft der Aufgabe
+  let meta = <>{lesson.titel} <StatusBadge status={lesson.status} /></>;
+  if (lesson.kind === 'test') meta = <>Abschlusstest <StatusBadge status={lesson.status} /></>;
+  if (istWiederholung) {
+    const herkunft = taskIndex.get(task.key)?.lesson;
+    meta = (
+      <>
+        Wiederholung{herkunft ? ` · aus „${herkunft.titel}“` : ''} {herkunft && <StatusBadge status={herkunft.status} />}
+      </>
+    );
+  }
 
   // --- Aufgabe -----------------------------------------------------------------
   const View = typ.View;
@@ -153,9 +183,7 @@ function LessonRunner({ lesson }: { lesson: Lesson }) {
           </span>
         )}
       </header>
-      <div className="lesson-meta">
-        {lesson.kind === 'test' ? 'Abschlusstest' : lesson.titel} <StatusBadge status={lesson.status} />
-      </div>
+      <div className="lesson-meta">{meta}</div>
 
       <main className="lesson-body">
         {/* key: bei jedem neuen Bildschirm neu aufbauen (z. B. neu mischen bei Wiederholung) */}
@@ -249,11 +277,13 @@ function ResultView({
   session,
   ergebnis,
   onRetry,
+  onExit,
 }: {
   lesson: Lesson;
   session: Session;
   ergebnis: ApplyResult;
   onRetry: () => void;
+  onExit: () => void;
 }) {
   const s = summarize(session);
   const prozent = Math.round(s.score * 100);
@@ -268,6 +298,10 @@ function ResultView({
   if (lesson.kind === 'test') {
     titel = ergebnis.passed ? 'Test bestanden!' : 'Noch nicht bestanden';
     icon = ergebnis.passed ? '🏆' : '📚';
+  }
+  if (lesson.kind === 'wiederholung') {
+    titel = s.perfect ? 'Alles gewusst!' : 'Wiederholung geschafft!';
+    icon = s.perfect ? '🌟' : '🔁';
   }
 
   return (
@@ -301,6 +335,9 @@ function ResultView({
       <p className="muted">
         Tagesziel: {Math.min(heute, ziel)}/{ziel} XP {heute >= ziel ? '– erreicht! ✓' : ''}
       </p>
+      {lesson.kind === 'wiederholung' && s.correctFirstTry < s.graded && (
+        <p className="small muted">Falsch beantwortete Aufgaben kommen ab morgen wieder dran.</p>
+      )}
 
       <div className="button-stack">
         {testNichtBestanden ? (
@@ -308,12 +345,12 @@ function ResultView({
             <button className="button button-primary" onClick={onRetry}>
               Nochmal versuchen
             </button>
-            <button className="button" onClick={() => navigate({ seite: 'pfad' })}>
+            <button className="button" onClick={onExit}>
               Zum Lernpfad
             </button>
           </>
         ) : (
-          <button className="button button-primary" onClick={() => navigate({ seite: 'pfad' })}>
+          <button className="button button-primary" onClick={onExit}>
             Weiter
           </button>
         )}

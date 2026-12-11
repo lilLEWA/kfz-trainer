@@ -11,10 +11,12 @@ export const XP = {
   wiederholung: 5,
   /** Abschlusstest zum ersten Mal bestanden */
   testBestanden: 20,
+  /** Wiederholungsrunde abgeschlossen (+ fehlerfreiBonus, wenn alles auf Anhieb richtig) */
+  wiederholungsrunde: 10,
 } as const;
 
 export interface XpInput {
-  kind: 'lektion' | 'test';
+  kind: 'lektion' | 'test' | 'wiederholung';
   /** Wurde diese Lektion (bzw. dieser Test) vorher schon einmal abgeschlossen/bestanden? */
   vorherAbgeschlossen: boolean;
   /** Alle Aufgaben beim ersten Versuch richtig? */
@@ -24,6 +26,10 @@ export interface XpInput {
 }
 
 export function calculateXp({ kind, vorherAbgeschlossen, fehlerfrei, bestanden }: XpInput): number {
+  if (kind === 'wiederholung') {
+    // Wiederholen lohnt sich immer gleich – egal wie oft
+    return XP.wiederholungsrunde + (fehlerfrei ? XP.fehlerfreiBonus : 0);
+  }
   if (kind === 'test') {
     return bestanden && !vorherAbgeschlossen ? XP.testBestanden : XP.wiederholung;
   }

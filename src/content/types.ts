@@ -33,7 +33,8 @@ export interface Lesson {
   key: string;
   /** Dateiname ohne .json, z. B. "l01-baugruppen". */
   id: string;
-  kind: 'lektion' | 'test';
+  /** "wiederholung" gibt es nur für die von der App zusammengestellten Wiederholungsrunden. */
+  kind: 'lektion' | 'test' | 'wiederholung';
   titel: string;
   status: LessonStatus;
   /** Anteil richtiger Antworten zum Bestehen (nur bei Tests), z. B. 0.8. */

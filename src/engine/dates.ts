@@ -21,6 +21,21 @@ export function daysBetween(a: string, b: string): number {
   return Math.round((toUtc(b) - toUtc(a)) / 86_400_000);
 }
 
+/** Lesbares Datum, z. B. "heute", "gestern", "morgen" oder "Mo., 14.12." */
+export function formatDay(day: string, today: string): string {
+  const diff = daysBetween(today, day);
+  if (diff === 0) return 'heute';
+  if (diff === 1) return 'morgen';
+  if (diff === -1) return 'gestern';
+  const [y, m, d] = day.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('de-DE', {
+    weekday: 'short',
+    day: 'numeric',
+    month: 'numeric',
+    timeZone: 'UTC',
+  });
+}
+
 /** Datum "tage" Tage nach (oder bei negativer Zahl vor) "day". */
 export function addDays(day: string, tage: number): string {
   const [y, m, d] = day.split('-').map(Number);

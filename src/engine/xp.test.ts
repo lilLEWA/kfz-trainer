@@ -27,6 +27,15 @@ describe('XP', () => {
       XP.wiederholung,
     );
   });
+  it('gibt für jede Wiederholungsrunde XP, mit Bonus wenn fehlerfrei', () => {
+    expect(calculateXp({ kind: 'wiederholung', vorherAbgeschlossen: true, fehlerfrei: false, bestanden: true })).toBe(
+      XP.wiederholungsrunde,
+    );
+    expect(calculateXp({ kind: 'wiederholung', vorherAbgeschlossen: true, fehlerfrei: true, bestanden: true })).toBe(
+      XP.wiederholungsrunde + XP.fehlerfreiBonus,
+    );
+  });
+
   it('gibt für einen erneut bestandenen Test nur Wiederholungs-XP', () => {
     expect(calculateXp({ kind: 'test', vorherAbgeschlossen: true, fehlerfrei: true, bestanden: true })).toBe(
       XP.wiederholung,

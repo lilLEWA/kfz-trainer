@@ -1,7 +1,6 @@
-// Kopfzeile auf dem Lernpfad: Streak, Tagesziel und Zahnrad für die Einstellungen.
+// Kopfzeile auf dem Lernpfad: Streak und Tagesziel.
 import { toDayString } from '../engine/dates';
 import { activeToday, displayedStreak } from '../engine/streak';
-import { navigate } from '../router';
 import { useProgress } from '../storage/ProgressContext';
 
 export function StatsBar() {
@@ -31,10 +30,6 @@ export function StatsBar() {
           {heute}/{ziel} XP
         </span>
       </div>
-
-      <button className="icon-button" onClick={() => navigate({ seite: 'einstellungen' })} aria-label="Einstellungen">
-        ⚙️
-      </button>
     </header>
   );
 }

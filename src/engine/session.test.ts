@@ -63,6 +63,16 @@ describe('Lektionsablauf', () => {
     expect(summarize(s).score).toBe(0.5);
   });
 
+  it('wiederholt in einer Wiederholungsrunde falsche Aufgaben, ohne Herzen', () => {
+    let s = createSession([t('a1'), t('a2')], { kind: 'wiederholung', heartsEnabled: true });
+    expect(s.hearts).toBeNull();
+    s = answer(s, false);
+    s = answer(s, true);
+    expect(currentTask(s)?.id).toBe('a1');
+    s = answer(s, true);
+    expect(s.state).toBe('finished');
+  });
+
   it('beendet die Lektion, wenn die Herzen aufgebraucht sind', () => {
     let s = createSession([t('a1')], { kind: 'lektion', heartsEnabled: true });
     for (let i = 0; i < 4; i++) s = answer(s, false);

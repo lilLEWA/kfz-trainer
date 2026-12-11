@@ -3,6 +3,8 @@
 // Antippen eines Knotens öffnet ein Fenster mit "Starten".
 // ---------------------------------------------------------------------------
 import { useEffect, useMemo, useRef, useState, type Ref } from 'react';
+import { BackupReminder } from '../components/BackupReminder';
+import { BottomNav } from '../components/BottomNav';
 import { BottomSheet } from '../components/BottomSheet';
 import { ContentProblems } from '../components/ContentProblems';
 import { StatsBar } from '../components/StatsBar';
@@ -37,10 +39,11 @@ export function PathScreen() {
   }, []);
 
   return (
-    <div className="screen">
+    <div className="screen with-nav">
       <StatsBar />
       <main className="path">
         <ContentProblems />
+        <BackupReminder />
         {course.kapitel.map((kapitel, kIndex) => (
           <section key={kapitel.key} className="chapter">
             <h2 className="chapter-title">
@@ -77,6 +80,7 @@ export function PathScreen() {
         ))}
         <p className="path-end">Weitere Kapitel folgen.</p>
       </main>
+      <BottomNav aktiv="pfad" />
 
       {auswahl?.art === 'lektion' && (
         <LessonSheet
