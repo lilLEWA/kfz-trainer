@@ -1,0 +1,119 @@
+{
+  "titel": "Ölstand prüfen und nachfüllen",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Vorbereitung",
+      "text": "• Auto auf **ebenem** Untergrund abstellen, sonst misst du falsch.\n• Der Motor sollte meist **warm** sein. Dann abstellen und **einige Minuten warten**, damit das Öl in die Ölwanne zurückläuft.\n• Was genau gilt, steht in der **Betriebsanleitung**. Manche Hersteller wollen auch kalt messen lassen.\n\nManche neueren Autos haben gar keinen Messstab mehr. Dort zeigt der Bordcomputer den Ölstand an."
+    },
+    {
+      "typ": "info",
+      "titel": "Messen in vier Schritten",
+      "bild": "oelmessstab",
+      "text": "1. Messstab herausziehen und mit einem sauberen Tuch **abwischen**.\n2. Wieder **ganz** einstecken.\n3. Erneut herausziehen und **waagerecht** halten.\n4. Ablesen: Der Ölfilm soll **zwischen MIN und MAX** enden.\n\nWichtig: Der Messstab taucht mit der Spitze ins Öl. MIN liegt deshalb näher an der Spitze, MAX weiter oben."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a1",
+      "frage": "Bring die Schritte zum Ölstand-Messen in die richtige Reihenfolge.",
+      "schritte": [
+        "Auto eben abstellen, Motor aus, kurz warten",
+        "Messstab herausziehen und abwischen",
+        "Messstab wieder ganz einstecken",
+        "Erneut herausziehen und ablesen"
+      ],
+      "erklaerung": "Abwischen und neu eintauchen ist wichtig: Beim ersten Herausziehen streift das Rohr Öl ab, und das Ergebnis wäre ungenau."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a2",
+      "bild": "oelmessstab",
+      "frage": "Tippe auf den Messstab, bei dem der Ölstand in Ordnung ist.",
+      "richtig": "in-ordnung",
+      "erklaerung": "Bei C endet der Ölfilm zwischen MIN und MAX. So soll es sein.",
+      "erklaerungen_falsch": {
+        "zu-hoch": "Bei A reicht der Ölfilm über MAX hinaus – zu viel Öl.",
+        "zu-niedrig": "Bei B endet der Ölfilm schon vor MIN – zu wenig Öl."
+      }
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a3",
+      "bild": "oelmessstab",
+      "frage": "Bei welchem Messstab musst du Öl nachfüllen? Tippe darauf.",
+      "richtig": "zu-niedrig",
+      "erklaerung": "Bei B benetzt das Öl nur die Spitze, der Stand liegt unter MIN. Hier fehlt Öl."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a4",
+      "bild": "oelmessstab",
+      "markiert": "zu-hoch",
+      "frage": "Was zeigt der markierte Messstab?",
+      "optionen": ["Zu viel Öl (über MAX)", "Ölstand in Ordnung", "Zu wenig Öl (unter MIN)", "Messstab ist verkehrt herum"],
+      "richtig": "Zu viel Öl (über MAX)",
+      "erklaerung": "Der Ölfilm reicht über die MAX-Markierung hinaus. Das ist zu viel, siehe nächste Info-Karte."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Warum wischt man den Messstab vor dem eigentlichen Messen ab?",
+      "optionen": [
+        "Beim ersten Herausziehen ist er im Rohr verschmiert.",
+        "Damit das Öl auf dem Stab schneller abkühlt.",
+        "Damit sich die Markierungen nicht abnutzen.",
+        "Weil man sonst den Motor nicht starten kann."
+      ],
+      "richtig": "Beim ersten Herausziehen ist er im Rohr verschmiert.",
+      "erklaerung": "Im Führungsrohr haftet Öl. Erst nach dem Abwischen und erneuten Eintauchen zeigt der Stab den echten Stand."
+    },
+    {
+      "typ": "info",
+      "titel": "Nachfüllen – lieber zu langsam als zu viel",
+      "text": "Nachgefüllt wird über den **Öleinfülldeckel** oben auf dem Motor, am besten mit einem Trichter. Nimm das Öl, das deine Betriebsanleitung vorschreibt.\n\nFülle in **kleinen Mengen** nach, warte kurz und miss neu. Zwischen MIN und MAX liegt oft etwa ein Liter, die genaue Menge steht in der Betriebsanleitung.\n\n**Zu viel Öl** schadet auch: Es kann aufschäumen und Dichtungen belasten. Ist MAX nur knapp überschritten, ist die Fahrt zur Werkstatt meist kein Problem. Bei deutlich zu viel Öl lässt man den Überschuss ablassen.",
+      "hinweis_autor": "„Knapp über MAX bis zur Werkstatt meist unproblematisch“ nach ADAC-Ratgeber; Menge MIN–MAX fahrzeugabhängig."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a6",
+      "frage": "Der Ölstand liegt genau auf MIN. Wie gehst du vor?",
+      "optionen": [
+        "In kleinen Mengen nachfüllen, zwischendurch messen",
+        "Eine ganze Flasche einfüllen, ohne zu messen",
+        "Bis zum Rand des Einfüllstutzens auffüllen",
+        "Nichts tun, MIN ist ja noch erlaubt"
+      ],
+      "richtig": "In kleinen Mengen nachfüllen, zwischendurch messen",
+      "erklaerung": "So triffst du den Bereich zwischen MIN und MAX und füllst nicht zu viel ein. Nach dem Einfüllen kurz warten, bis das Öl unten angekommen ist."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a7",
+      "aussage": "Zu viel Motoröl ist unproblematisch – Hauptsache, es ist genug drin.",
+      "richtig": false,
+      "erklaerung": "Bei deutlich zu viel Öl kann es aufschäumen, Dichtungen werden belastet, und Öl kann in die Abgasanlage gelangen. Der Stand gehört zwischen MIN und MAX."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a8",
+      "text": "Zwischen MIN und MAX liegt oft etwa {{ein Liter}} Öl. Die genaue Menge steht in der {{Betriebsanleitung}}.",
+      "ablenker": ["zehn Liter", "Zulassungsbescheinigung"],
+      "erklaerung": "Weil die Menge von Auto zu Auto verschieden ist, nachfüllen immer in kleinen Schritten und zwischendurch messen."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a9",
+      "szenario": "Nach dem Nachfüllen zeigt der Messstab deutlich über MAX.",
+      "frage": "Was ist richtig?",
+      "optionen": [
+        "Den Überschuss ablassen bzw. absaugen lassen",
+        "Egal, das verbrennt mit der Zeit schon",
+        "Noch etwas mehr nachfüllen, dann gleicht es sich aus",
+        "Den Messstab ein Stück weniger tief einstecken"
+      ],
+      "richtig": "Den Überschuss ablassen bzw. absaugen lassen",
+      "erklaerung": "Deutlich zu viel Öl sollte raus, bevor du länger fährst. Eine Werkstatt kann es schnell absaugen. Knapp über MAX ist meist kein Notfall."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "titel": "Thermostat und Kühlmittel",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Das Thermostat regelt die Temperatur",
+      "bild": "kuehlkreislauf",
+      "text": "Das **Thermostat** ist ein Ventil, das auf Temperatur reagiert.\n\n**Kalter Motor:** Das Thermostat ist zu. Das Kühlmittel fließt über die Kurzschlussleitung direkt zurück zur Pumpe, am Kühler vorbei. Das ist der **kleine Kreislauf**, so wird der Motor schnell warm.\n\n**Warmer Motor:** Das Thermostat öffnet (je nach Motor oft bei etwa 80–95 °C). Jetzt fließt das Kühlmittel durch den Kühler. Das ist der **große Kreislauf**.",
+      "hinweis_autor": "Temperaturbereich bewusst als „etwa“ formuliert; moderne Motoren regeln teils elektronisch (Kennfeldthermostat)."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a1",
+      "bild": "kuehlkreislauf",
+      "frage": "Tippe auf das Thermostat.",
+      "richtig": "thermostat",
+      "erklaerung": "Das Thermostat sitzt am Kühlmittelausgang des Motors und entscheidet, ob das Kühlmittel zum Kühler fließt oder nicht."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a2",
+      "bild": "kuehlkreislauf",
+      "frage": "Über welche Leitung fließt das Kühlmittel, solange der Motor kalt ist? Tippe darauf.",
+      "richtig": "kleiner-kreislauf",
+      "erklaerung": "Bei kaltem Motor ist das Thermostat geschlossen. Das Kühlmittel nimmt die Kurzschlussleitung zurück zur Pumpe, und der Kühler bleibt außen vor."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a3",
+      "frage": "Warum soll der Motor möglichst schnell warm werden?",
+      "optionen": [
+        "Kalt verschleißt er mehr und verbraucht mehr Kraftstoff.",
+        "Kalt kann das Getriebe keine Gänge richtig schalten.",
+        "Nur bei warmem Motor funktioniert die Lenkung richtig.",
+        "Ein kalter Motor verliert nach und nach sein Kühlmittel."
+      ],
+      "richtig": "Kalt verschleißt er mehr und verbraucht mehr Kraftstoff.",
+      "erklaerung": "Bei Betriebstemperatur fließt das Öl gut, die Bauteile haben ihr vorgesehenes Spiel, und die Verbrennung ist sauberer. Und die Heizung wird warm."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a4",
+      "aussage": "Bei kaltem Motor öffnet das Thermostat sofort, damit der Motor möglichst kühl bleibt.",
+      "richtig": false,
+      "erklaerung": "Umgekehrt: Kalt bleibt das Thermostat geschlossen, damit der Motor schnell warm wird. Erst bei Betriebstemperatur öffnet es."
+    },
+    {
+      "typ": "info",
+      "titel": "Kühlmittel ist mehr als Wasser",
+      "text": "Kühlmittel ist eine Mischung aus Wasser und **Kühlerschutzmittel** (meist auf Glykol-Basis) mit Zusätzen. Es schützt vor **Einfrieren** und **Korrosion** und hebt den Siedepunkt.\n\nSorte und Mischungsverhältnis gibt der **Hersteller** vor (häufig 50 : 50). Verschiedene Sorten nicht beliebig mischen, manche vertragen sich nicht. Reines Wasser nur im Notfall und später korrigieren lassen.",
+      "sicherheitshinweis": "Kühlmittel ist giftig und schmeckt süßlich – von Kindern und Haustieren fernhalten, Pfützen aufwischen."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a5",
+      "frage": "Was gehört zusammen?",
+      "paare": [
+        { "links": "Frostschutz (Glykol)", "rechts": "verhindert Einfrieren" },
+        { "links": "Korrosionsschutz", "rechts": "schützt die Kanäle" },
+        { "links": "Überdruck", "rechts": "hebt den Siedepunkt" },
+        { "links": "Thermostat", "rechts": "regelt die Temperatur" }
+      ],
+      "erklaerung": "Deshalb braucht auch im Sommer niemand reines Wasser im Kühlsystem: Der Korrosionsschutz wirkt das ganze Jahr."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a6",
+      "aussage": "Im Sommer kann man ruhig reines Leitungswasser als Kühlmittel verwenden.",
+      "richtig": false,
+      "erklaerung": "Ohne Kühlerschutzmittel fehlt der Korrosionsschutz, und der Siedepunkt sinkt. Und im nächsten Winter droht Frost. Reines Wasser nur im Notfall."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a7",
+      "szenario": "Im Winter wird der Motor kaum warm: Die Temperaturanzeige bleibt im unteren Bereich, die Heizung bleibt lauwarm.",
+      "befunde": ["Der Kühlmittelstand ist in Ordnung.", "Der Verbrauch ist gestiegen."],
+      "frage": "Was ist die wahrscheinlichste Ursache?",
+      "optionen": [
+        "Das Thermostat bleibt offen",
+        "Die Wasserpumpe pumpt zu stark",
+        "Zu wenig Motoröl",
+        "Der Lüfter läuft nicht"
+      ],
+      "richtig": "Das Thermostat bleibt offen",
+      "erklaerung": "Bleibt das Thermostat offen, fließt das Kühlmittel auch kalt dauernd durch den Kühler. Der Motor erreicht seine Temperatur nicht, die Heizung bleibt lau, und der Verbrauch steigt. Ein Fall für die Werkstatt.",
+      "erklaerungen_falsch": {
+        "Der Lüfter läuft nicht": "Ein ausgefallener Lüfter lässt den Motor eher zu heiß werden, nicht zu kalt."
+      }
+    },
+    {
+      "typ": "diagnose",
+      "id": "a8",
+      "szenario": "Nach wenigen Minuten Fahrt steigt die Temperatur schnell in den roten Bereich.",
+      "befunde": ["Der Kühlmittelstand war vor der Fahrt (kalt gemessen) in Ordnung.", "Nichts tropft, der Lüfter läuft."],
+      "frage": "Welches Bauteil ist ein typischer Verdacht?",
+      "optionen": ["Das Thermostat öffnet nicht", "Der Ölfilter ist voll", "Die Batterie ist schwach", "Der Luftfilter ist neu"],
+      "richtig": "Das Thermostat öffnet nicht",
+      "erklaerung": "Bleibt das Thermostat geschlossen, kommt das heiße Kühlmittel nie zum Kühler, und der Motor überhitzt schnell. Andere mögliche Ursachen sind eine defekte Wasserpumpe oder ein zugesetzter Kühler.",
+      "sicherheitshinweis": "Bei Überhitzung sicher anhalten, Motor abstellen, abkühlen lassen – Deckel nicht heiß öffnen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a9",
+      "frage": "Welches Kühlmittel füllst du nach?",
+      "optionen": [
+        "Das vom Hersteller freigegebene",
+        "Irgendeines, Hauptsache die Farbe passt",
+        "Scheibenwaschwasser mit Frostschutz",
+        "Destilliertes Wasser ohne Zusätze"
+      ],
+      "richtig": "Das vom Hersteller freigegebene",
+      "erklaerung": "Und zwar in der richtigen Mischung. Sorte und Mischungsverhältnis stehen in der Betriebsanleitung. Die Farbe allein ist kein sicheres Merkmal, gleiche Farben können verschiedene Sorten sein.",
+      "erklaerungen_falsch": {
+        "Scheibenwaschwasser mit Frostschutz": "Scheibenfrostschutz ist etwas völlig anderes (meist Alkohol) und gehört nicht ins Kühlsystem."
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "titel": "Abschlusstest: Praxis Schmierung & Kühlung",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "reihenfolge",
+      "id": "t1",
+      "frage": "Ölstand messen: Bring die Schritte in die richtige Reihenfolge.",
+      "schritte": [
+        "Auto eben abstellen, Motor aus, kurz warten",
+        "Messstab herausziehen und abwischen",
+        "Messstab wieder ganz einstecken",
+        "Erneut herausziehen und ablesen"
+      ],
+      "erklaerung": "Erst die zweite Messung nach dem Abwischen zeigt den echten Ölstand."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t2",
+      "bild": "oelmessstab",
+      "frage": "Bei welchem Messstab ist zu viel Öl im Motor? Tippe darauf.",
+      "richtig": "zu-hoch",
+      "erklaerung": "Bei A reicht der Ölfilm über MAX. Deutlich zu viel Öl sollte abgelassen werden."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "t3",
+      "bild": "oelmessstab",
+      "markiert": "in-ordnung",
+      "frage": "Was zeigt der markierte Messstab?",
+      "optionen": ["Ölstand in Ordnung", "Zu wenig Öl (unter MIN)", "Zu viel Öl (über MAX)", "Öl ist zu alt"],
+      "richtig": "Ölstand in Ordnung",
+      "erklaerung": "Der Ölfilm endet zwischen MIN und MAX."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t4",
+      "aussage": "Öl füllt man in kleinen Mengen nach und misst zwischendurch neu.",
+      "richtig": true,
+      "erklaerung": "So triffst du den Bereich zwischen MIN und MAX, ohne zu viel einzufüllen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t5",
+      "frage": "Wann liest du den Kühlmittelstand ab?",
+      "optionen": [
+        "Bei kaltem Motor am Ausgleichsbehälter",
+        "Bei laufendem Motor am Kühler",
+        "Direkt nach einer langen Fahrt",
+        "Nur in der Werkstatt mit Spezialgerät"
+      ],
+      "richtig": "Bei kaltem Motor am Ausgleichsbehälter",
+      "erklaerung": "Kalt ist das System drucklos, und der Stand lässt sich richtig ablesen.",
+      "sicherheitshinweis": "Den Deckel nie bei heißem Motor öffnen."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t6",
+      "bild": "motorraum",
+      "frage": "Tippe auf den Ausgleichsbehälter für Kühlmittel.",
+      "richtig": "kuehlmittel",
+      "erklaerung": "Durchscheinender Behälter mit MIN- und MAX-Markierung."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t7",
+      "szenario": "Bei der Sichtkontrolle siehst du, dass die Bremsflüssigkeit deutlich unter MIN steht.",
+      "frage": "Was ist richtig?",
+      "optionen": [
+        "Bremssystem prüfen lassen, bevor du weiterfährst",
+        "Mit Wasser bis MAX auffüllen",
+        "Mit Motoröl auffüllen",
+        "Ignorieren, solange die Bremse noch geht"
+      ],
+      "richtig": "Bremssystem prüfen lassen, bevor du weiterfährst",
+      "erklaerung": "Ein deutlicher Abfall deutet auf stark verschlissene Beläge oder ein Leck hin. Bremsen sind sicherheitskritisch.",
+      "sicherheitshinweis": "Im Zweifel nicht fahren."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t8",
+      "frage": "Was brauchst du beim Ölwechsel für die Ablassschraube?",
+      "optionen": [
+        "Einen neuen Dichtring und das richtige Drehmoment",
+        "Nur einen möglichst langen, kräftigen Hebel",
+        "Etwas Klebeband um das Gewinde der Schraube",
+        "Silikon aus dem Baumarkt statt eines Dichtrings"
+      ],
+      "richtig": "Einen neuen Dichtring und das richtige Drehmoment",
+      "erklaerung": "Ein alter Dichtring dichtet nicht zuverlässig, und zu festes Anziehen kann das Gewinde der Ölwanne beschädigen."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "t9",
+      "frage": "Welche Regel gilt?",
+      "paare": [
+        { "links": "Motoröl", "rechts": "zwischen MIN und MAX" },
+        { "links": "Kühlmittel", "rechts": "nur kalt prüfen" },
+        { "links": "Waschwasser", "rechts": "jederzeit auffüllen" }
+      ],
+      "erklaerung": "Bei Bremsflüssigkeit gilt zusätzlich: Ein deutlich sinkender Stand ist ein Fall für die Werkstatt."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t10",
+      "aussage": "Altöl und alte Ölfilter nimmt der Händler, der Motoröl verkauft, kostenlos zurück (bis zur gekauften Menge).",
+      "richtig": true,
+      "erklaerung": "So regelt es die Altölverordnung. Den Kassenbon als Nachweis aufheben."
+    }
+  ]
+}

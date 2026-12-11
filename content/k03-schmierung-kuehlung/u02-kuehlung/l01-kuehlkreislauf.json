@@ -1,0 +1,109 @@
+{
+  "titel": "Der Kühlkreislauf",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Wohin mit der Wärme?",
+      "bild": "kuehlkreislauf",
+      "text": "Bei der Verbrennung entsteht viel Wärme. Ein Teil davon muss weg, sonst überhitzt der Motor.\n\nDas **Kühlmittel** fließt durch Kanäle im Motor und nimmt dort Wärme auf. Im **Kühler** vorne im Auto gibt es sie an die Luft ab. Die **Wasserpumpe** hält das Kühlmittel in Bewegung."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a1",
+      "bild": "kuehlkreislauf",
+      "frage": "Tippe auf die Wasserpumpe.",
+      "richtig": "wasserpumpe",
+      "erklaerung": "Die Wasserpumpe wälzt das Kühlmittel um. Sie wird meist über einen Riemen angetrieben, bei neueren Autos teils elektrisch."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a2",
+      "bild": "kuehlkreislauf",
+      "frage": "Wo gibt das Kühlmittel seine Wärme an die Luft ab? Tippe darauf.",
+      "richtig": "kuehler",
+      "erklaerung": "Im Kühler fließt das Kühlmittel durch viele dünne Röhrchen mit Lamellen. Die Luft, die hindurchströmt, nimmt die Wärme mit.",
+      "erklaerungen_falsch": {
+        "heizung": "Der Heizungs-Wärmetauscher gibt zwar auch Wärme ab, aber in den Innenraum. Die Hauptarbeit macht der Kühler vorne im Auto."
+      }
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a3",
+      "frage": "Warmer Motor: Bring den Weg des Kühlmittels (großer Kreislauf) in die richtige Reihenfolge.",
+      "schritte": ["Wasserpumpe", "Kühlkanäle im Motor", "Thermostat", "Kühler"],
+      "erklaerung": "Vom Kühler fließt das abgekühlte Kühlmittel zurück zur Wasserpumpe, und alles beginnt von vorn."
+    },
+    {
+      "typ": "info",
+      "titel": "Lüfter und Heizung",
+      "bild": "kuehlkreislauf",
+      "text": "Beim Fahren strömt der **Fahrtwind** durch den Kühler. Im Stand oder im Stau hilft der **Lüfter**: Er ist meist elektrisch, wird nach Temperatur geschaltet und kann auch nach dem Abstellen weiterlaufen.\n\nAuch die **Heizung** hängt am Kühlkreislauf. Warmes Kühlmittel fließt durch den Heizungs-Wärmetauscher, und das Gebläse bläst Luft hindurch in den Innenraum."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a4",
+      "frage": "Warum wird die Heizung im Winter erst nach einigen Minuten warm?",
+      "optionen": [
+        "Sie nutzt die Wärme des Kühlmittels, das erst warm wird.",
+        "Die Heizung muss erst ihren eigenen Akku aufladen.",
+        "Das Gebläse braucht eine Weile, bis es richtig anläuft.",
+        "Bei Kälte ist die Heizung zum Schutz kurz gesperrt."
+      ],
+      "richtig": "Sie nutzt die Wärme des Kühlmittels, das erst warm wird.",
+      "erklaerung": "Die Heizung nutzt die Abwärme des Motors. Manche Autos haben zusätzlich elektrische oder Standheizungen, Elektroautos heizen ganz anders.",
+      "hinweis_autor": "Gilt für Verbrenner ohne Zuheizer."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a5",
+      "bild": "kuehlkreislauf",
+      "frage": "Tippe auf das Bauteil, das den Innenraum heizt.",
+      "richtig": "heizung",
+      "erklaerung": "Der Heizungs-Wärmetauscher ist ein kleiner „Kühler“ hinter dem Armaturenbrett. Er wird von warmem Kühlmittel durchströmt."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a6",
+      "aussage": "Im Stau sorgt der Lüfter dafür, dass trotzdem Luft durch den Kühler strömt.",
+      "richtig": true,
+      "erklaerung": "Ohne Fahrtwind würde die Kühlung im Stand kaum funktionieren. Fällt der Lüfter aus, wird der Motor typischerweise im Stau zu heiß, bei zügiger Fahrt aber nicht.",
+      "sicherheitshinweis": "Der elektrische Lüfter kann jederzeit anlaufen, auch bei abgestelltem Motor. Hände weg."
+    },
+    {
+      "typ": "info",
+      "titel": "Ausgleichsbehälter und Überdruck",
+      "text": "Kühlmittel dehnt sich beim Erwärmen aus. Den zusätzlichen Platz bietet der **Ausgleichsbehälter**. An ihm prüft man auch den Füllstand (MIN/MAX).\n\nSein Deckel hält das System unter **Überdruck**. Dadurch kocht das Kühlmittel erst deutlich über 100 °C.",
+      "sicherheitshinweis": "Bei heißem Motor steht das System unter Druck – Deckel nur kalt öffnen."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a7",
+      "bild": "kuehlkreislauf",
+      "markiert": "ausgleichsbehaelter",
+      "optionen": ["Ausgleichsbehälter", "Thermostat", "Wasserpumpe", "Heizungs-Wärmetauscher"],
+      "richtig": "Ausgleichsbehälter",
+      "erklaerung": "Am durchscheinenden Ausgleichsbehälter siehst du den Kühlmittelstand zwischen MIN und MAX."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a8",
+      "text": "Durch den {{Überdruck}} im Kühlsystem kocht das Kühlmittel erst {{über}} 100 °C.",
+      "ablenker": ["Unterdruck", "unter"],
+      "erklaerung": "Wie beim Schnellkochtopf: Unter Druck steigt der Siedepunkt. Das hält das Kühlmittel auch bei hoher Last flüssig."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a9",
+      "frage": "Wozu dient der Ausgleichsbehälter?",
+      "optionen": [
+        "Er nimmt die Ausdehnung des Kühlmittels auf.",
+        "Er kühlt das Kühlmittel mit Fahrtwind.",
+        "Er filtert Schmutz aus dem Kühlmittel.",
+        "Er speichert das Motoröl für den Kaltstart."
+      ],
+      "richtig": "Er nimmt die Ausdehnung des Kühlmittels auf.",
+      "erklaerung": "Warmes Kühlmittel braucht mehr Platz als kaltes. Außerdem dient der Behälter zur Kontrolle und zum Nachfüllen."
+    }
+  ]
+}

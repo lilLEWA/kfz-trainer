@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 400">
+  <!-- Druckumlaufschmierung, stark vereinfacht:
+       Ölwanne → Ansaugsieb → Ölpumpe → Ölfilter → Hauptölkanal → Lager und Ventiltrieb → zurück in die Ölwanne.
+       Gelbe Leitungen = Öl unter Druck, gestrichelt = Öl läuft drucklos zurück. -->
+
+  <!-- Leitungen (nicht antippbar) -->
+  <line class="s-leitung" x1="120" y1="334" x2="120" y2="262" />
+  <line class="s-leitung" x1="142" y1="240" x2="190" y2="240" />
+  <line class="s-leitung" x1="212" y1="200" x2="212" y2="157" />
+  <line class="s-leitung" x1="300" y1="157" x2="300" y2="210" />
+  <line class="s-leitung" x1="370" y1="143" x2="370" y2="90" />
+  <line class="s-leitung" x1="300" y1="282" x2="300" y2="326" stroke-dasharray="6 6" stroke-width="3" />
+
+  <!-- Flussrichtung -->
+  <polygon class="s-pfeil" points="113,300 120,288 127,300" />
+  <polygon class="s-pfeil" points="160,233 172,240 160,247" />
+  <polygon class="s-pfeil" points="205,186 212,174 219,186" />
+  <polygon class="s-pfeil" points="293,180 300,192 307,180" />
+  <polygon class="s-pfeil" points="363,124 370,112 377,124" />
+
+  <!-- Ölwanne mit Öl -->
+  <g data-teil="oelwanne" data-name="Ölwanne">
+    <rect class="hit" x="45" y="295" width="310" height="75" />
+    <path class="s-linie" d="M50,300 L50,350 Q50,365 65,365 L335,365 Q350,365 350,350 L350,300" />
+    <path class="s-oel" d="M52,330 L348,330 L348,350 Q348,363 335,363 L65,363 Q52,363 52,350 Z" />
+  </g>
+
+  <!-- Ansaugsieb -->
+  <g data-teil="ansaugsieb" data-name="Ansaugsieb">
+    <rect class="hit" x="88" y="324" width="64" height="30" />
+    <rect class="s-dunkel" x="95" y="334" width="50" height="14" rx="3" />
+  </g>
+
+  <!-- Ölpumpe -->
+  <g data-teil="oelpumpe" data-name="Ölpumpe">
+    <rect class="hit" x="94" y="214" width="52" height="52" />
+    <circle cx="120" cy="240" r="22" />
+    <circle class="s-dunkel" cx="120" cy="240" r="10" />
+  </g>
+
+  <!-- Ölfilter -->
+  <g data-teil="oelfilter" data-name="Ölfilter">
+    <rect class="hit" x="184" y="194" width="56" height="82" />
+    <rect x="190" y="200" width="44" height="70" rx="8" />
+    <line x1="202" y1="208" x2="202" y2="262" stroke-width="1.5" />
+    <line x1="212" y1="208" x2="212" y2="262" stroke-width="1.5" />
+    <line x1="222" y1="208" x2="222" y2="262" stroke-width="1.5" />
+  </g>
+
+  <!-- Hauptölkanal -->
+  <g data-teil="hauptoelkanal" data-name="Hauptölkanal">
+    <rect class="hit" x="200" y="136" width="180" height="28" />
+    <rect class="s-oel" x="205" y="143" width="170" height="14" rx="4" />
+  </g>
+
+  <!-- Öldruckschalter -->
+  <g data-teil="oeldruckschalter" data-name="Öldruckschalter">
+    <rect class="hit" x="242" y="108" width="32" height="36" />
+    <rect class="s-dunkel" x="250" y="120" width="16" height="23" rx="3" />
+  </g>
+
+  <!-- Kurbelwellenlager -->
+  <g data-teil="kurbelwellenlager" data-name="Kurbelwellenlager">
+    <rect class="hit" x="272" y="204" width="56" height="56" />
+    <circle class="s-dunkel" cx="300" cy="232" r="22" />
+    <circle cx="300" cy="232" r="12" />
+  </g>
+
+  <!-- Zylinderkopf mit Nockenwellen (Ventiltrieb) -->
+  <g data-teil="ventiltrieb" data-name="Nockenwelle / Ventiltrieb">
+    <rect class="hit" x="274" y="34" width="122" height="62" />
+    <rect x="280" y="40" width="110" height="50" rx="6" />
+    <circle class="s-dunkel" cx="310" cy="65" r="11" />
+    <circle class="s-dunkel" cx="360" cy="65" r="11" />
+  </g>
+
+  <!-- Rücklauf: Öl tropft zurück in die Ölwanne -->
+  <g data-teil="ruecklauf" data-name="Rücklauf in die Ölwanne">
+    <rect class="hit" x="380" y="70" width="34" height="250" />
+    <path class="s-leitung" d="M395,80 L395,280 L352,318" stroke-dasharray="6 6" stroke-width="3" />
+    <polygon class="s-pfeil" points="350,308 346,322 360,320" />
+  </g>
+
+  <g class="beschriftung">
+    <text x="200" y="392" text-anchor="middle">Ölwanne</text>
+    <text x="152" y="322">Ansaugsieb</text>
+    <text x="92" y="244" text-anchor="end">Ölpumpe</text>
+    <text x="212" y="290" text-anchor="middle">Ölfilter</text>
+    <text x="198" y="154" text-anchor="end">Hauptölkanal</text>
+    <text x="258" y="104" text-anchor="middle">Öldruckschalter</text>
+    <text x="300" y="276" text-anchor="middle">Kurbelwellenlager</text>
+    <text x="335" y="28" text-anchor="middle">Nockenwelle / Ventiltrieb</text>
+    <text x="388" y="200" text-anchor="end">Rücklauf</text>
+  </g>
+</svg>

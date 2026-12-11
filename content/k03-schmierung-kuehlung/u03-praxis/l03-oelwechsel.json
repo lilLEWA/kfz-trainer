@@ -1,0 +1,119 @@
+{
+  "titel": "So läuft ein Ölwechsel ab",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Was du brauchst",
+      "text": "Mit etwas Erfahrung kann man einen Ölwechsel selbst machen, wenn man das Auto **sicher anheben** und das Altöl richtig entsorgen kann. Sonst ist die Werkstatt die bessere Wahl.\n\nDu brauchst:\n• das richtige Öl in der richtigen **Menge** (Betriebsanleitung)\n• einen passenden **Ölfilter** und einen neuen **Dichtring** für die Ablassschraube\n• Auffangwanne, Trichter, Drehmomentschlüssel, Handschuhe",
+      "sicherheitshinweis": "Arbeiten unter dem Auto nur, wenn es sicher auf Unterstellböcken oder einer Hebebühne steht."
+    },
+    {
+      "typ": "info",
+      "titel": "Der Ablauf",
+      "text": "1. Motor kurz warmfahren, warmes Öl fließt besser.\n2. Auto sichern bzw. sicher anheben, Öleinfülldeckel öffnen.\n3. Auffangwanne unter, **Ablassschraube** lösen, Öl ablaufen lassen.\n4. Ablassschraube mit **neuem Dichtring** und Drehmoment nach Herstellerangabe einsetzen.\n5. **Ölfilter** wechseln.\n6. Neues Öl einfüllen, zuerst etwas weniger als die Füllmenge.\n7. Motor kurz laufen lassen, Dichtheit prüfen, Ölstand messen und ergänzen.",
+      "sicherheitshinweis": "Warmes Öl und der Auspuff können Verbrennungen verursachen – Handschuhe tragen, nicht unter den Ölstrahl greifen."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a1",
+      "frage": "Bring diese Schritte des Ölwechsels in die richtige Reihenfolge.",
+      "schritte": [
+        "Auffangwanne unterstellen",
+        "Ablassschraube lösen, Altöl ablaufen lassen",
+        "Ablassschraube mit neuem Dichtring einsetzen",
+        "Neues Öl einfüllen",
+        "Motor kurz laufen lassen, Dichtheit prüfen",
+        "Ölstand nach kurzer Wartezeit prüfen"
+      ],
+      "erklaerung": "Der Ölfilter wird meist gewechselt, während das alte Öl abläuft. Am Ende steht immer die Kontrolle von Dichtheit und Ölstand."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a2",
+      "frage": "Warum öffnet man vor dem Ablassen den Öleinfülldeckel?",
+      "optionen": [
+        "Damit Luft nachströmt und das Öl besser abläuft.",
+        "Damit der Motor schneller abkühlt.",
+        "Damit kein Öl in den Kühler gelangt.",
+        "Damit man das neue Öl schon einfüllen kann."
+      ],
+      "richtig": "Damit Luft nachströmt und das Öl besser abläuft.",
+      "erklaerung": "Wie bei einer Flasche, die man umdreht: Ohne nachströmende Luft gluckert das Öl nur langsam heraus."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a3",
+      "frage": "Warum gehört an die Ablassschraube ein neuer Dichtring?",
+      "optionen": [
+        "Der alte ist zusammengedrückt und dichtet schlechter.",
+        "Der alte ist nach dem Ausbau magnetisch.",
+        "Ein neuer Dichtring erhöht den Öldruck.",
+        "Ohne neuen Dichtring passt der Ölfilter nicht."
+      ],
+      "richtig": "Der alte ist zusammengedrückt und dichtet schlechter.",
+      "erklaerung": "Der Dichtring verformt sich beim Anziehen, damit er abdichtet. Ein zweites Mal dichtet er nicht mehr zuverlässig, dann tropft es."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a4",
+      "aussage": "Die Ablassschraube zieht man so fest an, wie es nur geht, damit sie nicht tropft.",
+      "richtig": false,
+      "erklaerung": "Die Ölwanne ist oft aus Aluminium oder dünnem Blech. Zu fest angezogen, kann das Gewinde ausreißen, und das wird teuer. Es gilt das Drehmoment nach Herstellerangabe."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a5",
+      "text": "Den Dichtring des neuen Ölfilters benetzt man vor dem Einbau leicht mit frischem {{Öl}}. Angezogen wird der Filter nach {{Herstellerangabe}}.",
+      "ablenker": ["Fett", "Gefühl"],
+      "erklaerung": "Der Ölfilm hilft, dass die Dichtung gleichmäßig anliegt und sich beim nächsten Wechsel wieder lösen lässt. Wie fest der Filter angezogen wird, steht auf dem Filter bzw. in den Herstellerangaben."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a6",
+      "frage": "Wie viel neues Öl füllst du ein?",
+      "optionen": [
+        "Herstellermenge – erst etwas weniger, dann messen",
+        "So viel, bis es oben aus dem Einfüllstutzen läuft",
+        "Genau so viel, wie in eine Flasche passt",
+        "Die Menge, die du abgelassen hast, plus ein Liter"
+      ],
+      "richtig": "Herstellermenge – erst etwas weniger, dann messen",
+      "erklaerung": "Etwas Öl bleibt immer im Motor zurück. Deshalb erst etwas weniger als die angegebene Menge einfüllen, Motor kurz laufen lassen, warten, messen und dann ergänzen."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a7",
+      "szenario": "Am Tag nach dem Ölwechsel hängt ein frischer Öltropfen an der Ablassschraube.",
+      "frage": "Was prüfst du?",
+      "optionen": [
+        "Dichtring und Anzugsmoment der Ablassschraube",
+        "Den Kühlmittelstand am Ausgleichsbehälter",
+        "Die Zündkerzen und die Zündkabel am Motor",
+        "Den Luftfilter im Luftfilterkasten"
+      ],
+      "richtig": "Dichtring und Anzugsmoment der Ablassschraube",
+      "erklaerung": "Typische Ursachen sind ein vergessener oder alter Dichtring oder eine nicht richtig angezogene Schraube. Ölstand kontrollieren und die Stelle beobachten, im Zweifel in die Werkstatt."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a8",
+      "frage": "Wohin mit dem Altöl und dem alten Ölfilter?",
+      "optionen": [
+        "Zur Annahmestelle, z. B. beim Händler, der Öl verkauft",
+        "Den Filter in den Hausmüll, das Öl in den Abfluss",
+        "Beides in den gelben Sack",
+        "Das Öl auf dem Grundstück versickern lassen"
+      ],
+      "richtig": "Zur Annahmestelle, z. B. beim Händler, der Öl verkauft",
+      "erklaerung": "Wer Motoröl verkauft, muss Altöl und gebrauchte Ölfilter bis zur gekauften Menge kostenlos annehmen (Altölverordnung). Kassenbon aufheben."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a9",
+      "aussage": "Nach dem Ölwechsel muss bei vielen Autos die Service-Anzeige zurückgesetzt werden.",
+      "richtig": true,
+      "erklaerung": "Sonst erinnert das Auto weiter an den Ölwechsel bzw. berechnet das nächste Intervall falsch. Wie das geht, steht in der Betriebsanleitung."
+    }
+  ]
+}

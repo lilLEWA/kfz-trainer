@@ -1,0 +1,98 @@
+{
+  "titel": "Abschlusstest: Motoröl und Schmierung",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "zuordnen",
+      "id": "t1",
+      "frage": "Welche Aufgabe des Öls passt?",
+      "paare": [
+        { "links": "Schmieren", "rechts": "mindert Reibung" },
+        { "links": "Kühlen", "rechts": "führt Wärme ab" },
+        { "links": "Reinigen", "rechts": "bindet Schmutz" }
+      ],
+      "erklaerung": "Dazu kommen Abdichten (Kolbenringe) und Korrosionsschutz."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "t2",
+      "frage": "Bring den Weg des Öls in die richtige Reihenfolge.",
+      "schritte": ["Ölwanne", "Ölpumpe", "Ölfilter", "Hauptölkanal", "Lager"],
+      "erklaerung": "Von der Pumpe durch den Filter zu den Schmierstellen, dann drucklos zurück in die Ölwanne."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t3",
+      "bild": "oelkreislauf",
+      "frage": "Tippe auf den Ölfilter.",
+      "richtig": "oelfilter",
+      "erklaerung": "Der Ölfilter sitzt hinter der Pumpe und reinigt das Öl, bevor es zu den Lagern gelangt."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "t4",
+      "bild": "oelkreislauf",
+      "markiert": "oelpumpe",
+      "optionen": ["Ölpumpe", "Ölfilter", "Öldruckschalter", "Kurbelwellenlager"],
+      "richtig": "Ölpumpe",
+      "erklaerung": "Die Ölpumpe saugt das Öl aus der Ölwanne an und erzeugt den Öldruck."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t5",
+      "frage": "Was beschreibt die Zahl vor dem W (z. B. bei 5W-30)?",
+      "optionen": [
+        "Das Fließverhalten bei Kälte",
+        "Die Zähigkeit bei Betriebstemperatur",
+        "Die Füllmenge in Litern",
+        "Das Wechselintervall in tausend Kilometern"
+      ],
+      "richtig": "Das Fließverhalten bei Kälte",
+      "erklaerung": "Je kleiner die Zahl vor dem W, desto besser fließt das Öl beim Kaltstart."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t6",
+      "aussage": "Neben der Viskosität muss das Öl auch die vom Hersteller verlangte Freigabe erfüllen.",
+      "richtig": true,
+      "erklaerung": "Die Freigabe steht in der Betriebsanleitung, die vom Öl erfüllten Freigaben auf der Flasche."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t7",
+      "szenario": "Während der Fahrt leuchtet die rote Öldruckleuchte dauerhaft.",
+      "frage": "Was ist richtig?",
+      "optionen": [
+        "Sicher anhalten und den Motor sofort abstellen",
+        "Langsamer weiterfahren bis zur nächsten Werkstatt",
+        "Öl nachfüllen, ohne anzuhalten",
+        "Die Leuchte ignorieren, sie ist oft falsch"
+      ],
+      "richtig": "Sicher anhalten und den Motor sofort abstellen",
+      "erklaerung": "Ohne Öldruck werden die Lager nicht mehr geschmiert. Schon wenige Minuten können einen Motorschaden verursachen. Danach den Ölstand prüfen und im Zweifel Pannenhilfe rufen."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "t8",
+      "text": "Ist der Ölfilter verstopft, öffnet ein {{Umgehungsventil}}. Der Motor bekommt dann {{ungefiltertes}} Öl.",
+      "ablenker": ["Thermostat", "gekühltes"],
+      "erklaerung": "Ungefiltertes Öl ist schlecht, aber besser als gar keins. Deshalb den Filter bei jedem Ölwechsel mittauschen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t9",
+      "aussage": "Viele Kurzstrecken lassen das Motoröl schneller altern.",
+      "richtig": true,
+      "erklaerung": "Der Motor wird nicht richtig warm, Kondenswasser und Kraftstoff sammeln sich im Öl."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t10",
+      "frage": "Wer legt fest, wann das Öl gewechselt werden muss?",
+      "optionen": ["Der Fahrzeughersteller", "Der Ölhersteller", "Der TÜV", "Die Tankstelle"],
+      "richtig": "Der Fahrzeughersteller",
+      "erklaerung": "Das Intervall steht in den Herstellerunterlagen bzw. wird von der Service-Anzeige angezeigt."
+    }
+  ]
+}

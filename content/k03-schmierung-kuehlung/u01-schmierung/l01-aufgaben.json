@@ -1,0 +1,101 @@
+{
+  "titel": "Wozu braucht der Motor Öl?",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Mehr als nur Schmieren",
+      "text": "Motoröl hat gleich mehrere Aufgaben:\n\n**Schmieren:** Ein dünner Ölfilm trennt die Metallteile, z. B. Lager und Kolben. Das mindert Reibung und Verschleiß.\n**Kühlen:** Öl nimmt Wärme auf, etwa von den Kolben, und führt sie ab.\n**Abdichten:** Öl hilft, den Spalt zwischen Kolbenringen und Zylinderwand abzudichten.\n**Reinigen:** Öl hält Schmutz und Ruß in der Schwebe, bis der Ölfilter sie auffängt bzw. bis zum Ölwechsel.\n**Schützen:** Öl schützt die Metallteile vor Korrosion."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a1",
+      "frage": "Welche Aufgabe des Öls passt zu welcher Beschreibung?",
+      "paare": [
+        { "links": "Schmieren", "rechts": "Ölfilm trennt Metallteile" },
+        { "links": "Kühlen", "rechts": "führt Wärme von Kolben ab" },
+        { "links": "Reinigen", "rechts": "hält Ruß in der Schwebe" },
+        { "links": "Abdichten", "rechts": "hilft den Kolbenringen" }
+      ],
+      "erklaerung": "Deshalb ist Öl nicht einfach „Schmiermittel“: Es ist ein Betriebsstoff mit mehreren Aufgaben, und deshalb altert es auch."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "Motoröl hilft auch, den Motor zu kühlen.",
+      "richtig": true,
+      "erklaerung": "Vor allem Teile, an die das Kühlmittel nicht herankommt, z. B. die Kolben und die Lager, geben einen Teil ihrer Wärme an das Öl ab."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a3",
+      "frage": "Was passiert, wenn der Schmierfilm zwischen zwei Metallteilen abreißt?",
+      "optionen": [
+        "Metall reibt auf Metall – Verschleiß und Hitze steigen stark.",
+        "Der Motor läuft leiser, weil weniger Öl bremst.",
+        "Das Öl wird automatisch nachgepumpt, ohne Folgen.",
+        "Der Kraftstoffverbrauch sinkt deutlich."
+      ],
+      "richtig": "Metall reibt auf Metall – Verschleiß und Hitze steigen stark.",
+      "erklaerung": "Ohne Schmierfilm können sich Lager in kurzer Zeit „festfressen“. Deshalb ist die rote Öldruck-Warnleuchte so ernst zu nehmen."
+    },
+    {
+      "typ": "info",
+      "titel": "Öl altert",
+      "text": "Mit der Zeit verbrauchen sich die **Zusätze (Additive)** im Öl, es sammelt Schmutz, Ruß und Abrieb, und bei vielen Kurzstrecken auch Kraftstoff und Kondenswasser. Dann schützt das Öl schlechter.\n\nDeshalb wird es regelmäßig gewechselt, zusammen mit dem Ölfilter. Wann, legt der **Hersteller** fest: nach Kilometern und/oder Zeit, bei manchen Autos auch flexibel über eine Service-Anzeige."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a4",
+      "frage": "Warum muss Motoröl regelmäßig gewechselt werden?",
+      "optionen": [
+        "Es verschmutzt und seine Zusätze verbrauchen sich.",
+        "Es verdunstet vollständig nach einigen Monaten.",
+        "Es wird mit der Zeit zu dickem Fett.",
+        "Weil es sonst die Farbe des Motors annimmt."
+      ],
+      "richtig": "Es verschmutzt und seine Zusätze verbrauchen sich.",
+      "erklaerung": "Altes Öl kann Schmutz schlechter binden und schützt schlechter vor Verschleiß. Das Wechselintervall steht in den Herstellerunterlagen bzw. zeigt die Service-Anzeige."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a5",
+      "aussage": "Viele Kurzstrecken sind für das Motoröl besonders schonend.",
+      "richtig": false,
+      "erklaerung": "Bei Kurzstrecken wird der Motor nicht richtig warm. Kondenswasser und unverbrannter Kraftstoff gelangen ins Öl und verdampfen nicht wieder. Das Öl altert dann eher schneller."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a6",
+      "text": "Wann das Öl gewechselt wird, legt der {{Hersteller}} fest. Zusammen mit dem Öl wird meist auch der {{Ölfilter}} getauscht.",
+      "ablenker": ["Tankwart", "Luftfilter"],
+      "erklaerung": "Ein alter, vollgesetzter Filter würde das frische Öl schnell wieder verschmutzen. Deshalb gehören Öl- und Filterwechsel zusammen."
+    },
+    {
+      "typ": "info",
+      "titel": "Öl wird auch verbraucht",
+      "text": "Jeder Motor verbraucht etwas Öl, weil ein kleiner Teil im Brennraum mitverbrennt. Wie viel normal ist, steht oft in der Betriebsanleitung.\n\nDeshalb sollte man den Ölstand **regelmäßig selbst prüfen**, nicht erst beim Service. Viele Ratgeber empfehlen etwa alle paar Tankfüllungen und vor langen Fahrten. Wie das geht, lernst du in der Praxis-Unit dieses Kapitels.",
+      "hinweis_autor": "Prüfintervall „alle paar Tankfüllungen“ ist eine verbreitete Ratgeber-Empfehlung, keine Norm."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a7",
+      "aussage": "Ein Motor, der zwischen zwei Ölwechseln etwas Öl verbraucht, ist automatisch defekt.",
+      "richtig": false,
+      "erklaerung": "Ein gewisser Ölverbrauch ist normal. Wichtig ist, den Ölstand zu kontrollieren und nachzufüllen. Steigt der Verbrauch deutlich an, sollte eine Werkstatt nachsehen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a8",
+      "frage": "Welche Aufgabe hat Motoröl NICHT?",
+      "optionen": [
+        "Den Kraftstoff entzünden",
+        "Reibung und Verschleiß mindern",
+        "Wärme abführen",
+        "Schmutz in der Schwebe halten"
+      ],
+      "richtig": "Den Kraftstoff entzünden",
+      "erklaerung": "Gezündet wird beim Ottomotor von der Zündkerze, beim Diesel durch die heiße, verdichtete Luft. Öl im Brennraum ist sogar unerwünscht."
+    }
+  ]
+}

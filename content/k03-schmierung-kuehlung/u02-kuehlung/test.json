@@ -1,0 +1,98 @@
+{
+  "titel": "Abschlusstest: Das Kühlsystem",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "bild_antippen",
+      "id": "t1",
+      "bild": "kuehlkreislauf",
+      "frage": "Tippe auf den Kühler.",
+      "richtig": "kuehler",
+      "erklaerung": "Der Kühler sitzt vorne im Fahrtwind und gibt die Wärme an die Luft ab."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "t2",
+      "bild": "kuehlkreislauf",
+      "markiert": "thermostat",
+      "optionen": ["Thermostat", "Wasserpumpe", "Ausgleichsbehälter", "Lüfter"],
+      "richtig": "Thermostat",
+      "erklaerung": "Das Thermostat entscheidet, ob das Kühlmittel durch den Kühler fließt (großer Kreislauf) oder nicht (kleiner Kreislauf)."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t3",
+      "frage": "Was passiert bei kaltem Motor im Kühlsystem?",
+      "optionen": [
+        "Das Thermostat ist zu, der Kühler wird umgangen.",
+        "Der Lüfter läuft sofort mit voller Kraft an.",
+        "Das Kühlmittel fließt nur durch den Kühler.",
+        "Die Wasserpumpe steht so lange still."
+      ],
+      "richtig": "Das Thermostat ist zu, der Kühler wird umgangen.",
+      "erklaerung": "Kleiner Kreislauf: So wird der Motor schnell warm."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "t4",
+      "frage": "Großer Kreislauf: Bring den Weg des Kühlmittels in die richtige Reihenfolge.",
+      "schritte": ["Wasserpumpe", "Motor", "Thermostat", "Kühler"],
+      "erklaerung": "Vom Kühler fließt das abgekühlte Kühlmittel zurück zur Pumpe."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t5",
+      "szenario": "Die Temperatur steigt nur im Stadtverkehr und im Stau, auf der Landstraße ist alles normal.",
+      "frage": "Was prüfst du zuerst?",
+      "optionen": ["Ob der Kühlerlüfter anläuft", "Den Ölfilter", "Die Zündkerzen", "Den Reifendruck"],
+      "richtig": "Ob der Kühlerlüfter anläuft",
+      "erklaerung": "Ohne Fahrtwind übernimmt der Lüfter die Kühlung. Läuft er nicht an, wird es im Stau zu heiß."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t6",
+      "aussage": "Kühlerschutzmittel schützt nicht nur vor Frost, sondern auch vor Korrosion.",
+      "richtig": true,
+      "erklaerung": "Deshalb bleibt es das ganze Jahr im Kühlsystem, nicht nur im Winter."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "t7",
+      "text": "Bei heißem Motor steht das Kühlsystem unter {{Druck}}. Den Deckel öffnet man deshalb nur bei {{kaltem}} Motor.",
+      "ablenker": ["Vakuum", "laufendem"],
+      "erklaerung": "Sonst kann heißes Kühlmittel herausschießen und schwere Verbrühungen verursachen."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t8",
+      "szenario": "Die Heizung bleibt im Winter lauwarm, die Temperaturanzeige kommt kaum aus dem unteren Bereich.",
+      "frage": "Welche Ursache ist am wahrscheinlichsten?",
+      "optionen": ["Das Thermostat klemmt offen", "Der Lüfter ist defekt", "Zu viel Motoröl", "Die Batterie ist alt"],
+      "richtig": "Das Thermostat klemmt offen",
+      "erklaerung": "Das Kühlmittel fließt dauernd durch den Kühler, und der Motor wird nicht richtig warm."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t9",
+      "frage": "Woran erkennst du Kühlmittel in einer Pfütze unter dem Auto?",
+      "optionen": [
+        "Farbig, wässrig und süßlich riechend",
+        "Klar und geruchlos",
+        "Dunkel, zäh und ölig",
+        "Rot und nach Benzin riechend"
+      ],
+      "richtig": "Farbig, wässrig und süßlich riechend",
+      "erklaerung": "Klar und geruchlos ist meist Kondenswasser der Klimaanlage, dunkel und ölig eher Motoröl.",
+      "sicherheitshinweis": "Kühlmittel ist giftig – Pfützen wegen Kindern und Haustieren aufwischen."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t10",
+      "bild": "kuehlkreislauf",
+      "frage": "Tippe auf den Lüfter.",
+      "richtig": "luefter",
+      "erklaerung": "Der Lüfter saugt oder drückt Luft durch den Kühler, wenn der Fahrtwind nicht reicht."
+    }
+  ]
+}

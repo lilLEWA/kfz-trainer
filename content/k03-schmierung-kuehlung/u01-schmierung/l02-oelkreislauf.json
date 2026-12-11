@@ -1,0 +1,105 @@
+{
+  "titel": "Der Ölkreislauf",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Der Weg des Öls",
+      "bild": "oelkreislauf",
+      "text": "Die **Ölpumpe** saugt das Öl über ein **Ansaugsieb** aus der **Ölwanne** an. Sie drückt es durch den **Ölfilter** in den **Hauptölkanal**. Von dort fließt es zu den Kurbelwellenlagern, zur Nockenwelle und zum Ventiltrieb.\n\nDanach läuft das Öl drucklos zurück in die Ölwanne, und der Kreislauf beginnt von vorn. Das nennt man **Druckumlaufschmierung**."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a1",
+      "frage": "Bring den Weg des Öls in die richtige Reihenfolge.",
+      "schritte": ["Ölwanne", "Ansaugsieb", "Ölpumpe", "Ölfilter", "Hauptölkanal", "Lager und Ventiltrieb"],
+      "erklaerung": "Danach tropft das Öl zurück in die Ölwanne. Der Filter sitzt nach der Pumpe, damit nur gereinigtes Öl zu den Lagern kommt."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a2",
+      "bild": "oelkreislauf",
+      "frage": "Tippe auf die Ölpumpe.",
+      "richtig": "oelpumpe",
+      "erklaerung": "Die Ölpumpe wird vom Motor angetrieben und erzeugt den Öldruck. Steht sie still, bekommen die Lager kein Öl mehr."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a3",
+      "bild": "oelkreislauf",
+      "frage": "Wo werden Schmutz und Abrieb aus dem Öl herausgefiltert? Tippe darauf.",
+      "richtig": "oelfilter",
+      "erklaerung": "Der Ölfilter fängt feine Partikel auf, bevor das Öl zu den Lagern gelangt.",
+      "erklaerungen_falsch": {
+        "ansaugsieb": "Das Ansaugsieb hält nur grobe Teile von der Pumpe fern. Die feine Reinigung übernimmt der Ölfilter."
+      }
+    },
+    {
+      "typ": "info",
+      "titel": "Öldruck und Sicherheitsventile",
+      "bild": "oelkreislauf",
+      "text": "Ein **Öldruckschalter** am Hauptölkanal überwacht den Druck. Ist er zu niedrig, leuchtet die rote **Öldruck-Kontrollleuchte**.\n\nEin **Überdruckventil** begrenzt den Druck, z. B. bei kaltem, zähem Öl. Ist der Ölfilter verstopft, öffnet ein **Umgehungsventil**: Dann fließt ungefiltertes Öl. Das ist schlecht, aber immer noch besser als gar keins."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a4",
+      "bild": "oelkreislauf",
+      "frage": "Welches Bauteil schaltet die Öldruck-Kontrollleuchte? Tippe darauf.",
+      "richtig": "oeldruckschalter",
+      "erklaerung": "Der Öldruckschalter meldet, wenn der Druck unter einen Mindestwert fällt. Dann leuchtet die rote Öldruckleuchte, und der Motor sollte sofort (sicher) abgestellt werden."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a5",
+      "bild": "oelkreislauf",
+      "markiert": "hauptoelkanal",
+      "optionen": ["Hauptölkanal", "Rücklauf in die Ölwanne", "Ansaugsieb", "Ölfilter"],
+      "richtig": "Hauptölkanal",
+      "erklaerung": "Der Hauptölkanal ist eine Bohrung im Motorblock. Von ihm zweigen die Kanäle zu den einzelnen Schmierstellen ab."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a6",
+      "aussage": "Ist der Ölfilter völlig verstopft, öffnet ein Ventil, damit der Motor trotzdem Öl bekommt – dann allerdings ungefiltert.",
+      "richtig": true,
+      "erklaerung": "Das Umgehungsventil (Bypass) schützt vor dem Schlimmsten: Ungefiltertes Öl verschleißt den Motor schneller, aber ohne Öl wäre er in kurzer Zeit zerstört. Deshalb den Filter regelmäßig wechseln.",
+      "hinweis_autor": "Bei den meisten Motoren vorhanden, je nach Bauart im Filter oder im Filtergehäuse."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a7",
+      "frage": "Wie gelangt das Öl von den Lagern zurück in die Ölwanne?",
+      "optionen": [
+        "Es läuft drucklos zurück und tropft in die Ölwanne.",
+        "Es wird von einer zweiten Pumpe zurückgesaugt.",
+        "Es verbrennt komplett im Brennraum.",
+        "Es verlässt den Motor über den Auspuff."
+      ],
+      "richtig": "Es läuft drucklos zurück und tropft in die Ölwanne.",
+      "erklaerung": "Die Schwerkraft reicht: Das Öl läuft an den Bauteilen herab und sammelt sich wieder in der Ölwanne. Deshalb muss man nach dem Abstellen kurz warten, bevor man den Ölstand misst.",
+      "hinweis_autor": "Rennmotoren mit Trockensumpfschmierung haben tatsächlich Absaugpumpen – für normale Pkw ist die Aussage korrekt."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a8",
+      "bild": "oelkreislauf",
+      "frage": "Tippe auf das Teil, das grobe Teile von der Ölpumpe fernhält.",
+      "richtig": "ansaugsieb",
+      "erklaerung": "Das Ansaugsieb sitzt unten in der Ölwanne, direkt im Öl. Es hält grobe Teile von der Pumpe fern."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a9",
+      "szenario": "Bei warmem Motor flackert im Leerlauf kurz die rote Öldruckleuchte, beim Gasgeben geht sie aus.",
+      "frage": "Was tust du?",
+      "optionen": [
+        "Anhalten, Ölstand prüfen, Werkstatt aufsuchen",
+        "Ignorieren, sie geht ja beim Gasgeben wieder aus",
+        "Im Leerlauf einfach eine höhere Drehzahl halten",
+        "Ein Additiv aus dem Baumarkt in den Motor füllen"
+      ],
+      "richtig": "Anhalten, Ölstand prüfen, Werkstatt aufsuchen",
+      "erklaerung": "Sobald es sicher geht anhalten und den Motor abstellen. Die Leuchte zeigt: Der Öldruck ist zumindest zeitweise zu niedrig. Mögliche Ursachen sind zu wenig Öl, ein verschlissener Motor, die Ölpumpe oder ein defekter Schalter. Das muss geklärt werden, bevor ein Lagerschaden entsteht."
+    }
+  ]
+}

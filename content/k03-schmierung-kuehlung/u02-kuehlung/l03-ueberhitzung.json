@@ -1,0 +1,128 @@
+{
+  "titel": "Überhitzung erkennen und handeln",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Typische Ursachen",
+      "text": "Wird der Motor zu heiß, steckt meist eins davon dahinter:\n\n• **zu wenig Kühlmittel**, z. B. durch ein Leck an Schlauch, Kühler oder Wasserpumpe\n• **Thermostat öffnet nicht**\n• **Lüfter läuft nicht**: zeigt sich vor allem im Stau\n• **Wasserpumpe** oder ihr Antrieb defekt\n• **Kühler** außen verschmutzt oder innen zugesetzt\n• **Zylinderkopfdichtung** defekt"
+    },
+    {
+      "typ": "info",
+      "titel": "Was tun bei Überhitzung?",
+      "text": "Sobald es sicher möglich ist **anhalten und den Motor abstellen**. Bis dahin kann es etwas helfen, die **Heizung auf warm** und das Gebläse auf hoch zu stellen, weil der Heizungs-Wärmetauscher zusätzlich Wärme abgibt.\n\nDann **abkühlen lassen** und erst danach den Kühlmittelstand prüfen.\n\nWer mit überhitztem Motor weiterfährt, riskiert einen verzogenen Zylinderkopf oder eine defekte Kopfdichtung.",
+      "sicherheitshinweis": "Den Deckel des Ausgleichsbehälters nie bei heißem Motor öffnen – heißes Kühlmittel kann herausschießen."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a1",
+      "frage": "Die Temperaturwarnung leuchtet. Bring die Schritte in die richtige Reihenfolge.",
+      "schritte": [
+        "Sicher anhalten und Motor abstellen",
+        "Motor abkühlen lassen",
+        "Kühlmittelstand am Ausgleichsbehälter prüfen",
+        "Bei Kühlmittelverlust Ursache suchen lassen"
+      ],
+      "erklaerung": "Erst Sicherheit und Motorschutz, dann prüfen. Fehlt viel Kühlmittel, ist irgendwo ein Leck oder ein innerer Schaden – nicht einfach auffüllen und weiterfahren."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a2",
+      "szenario": "Im Stau steigt die Temperaturanzeige deutlich, bei zügiger Fahrt sinkt sie wieder auf normal.",
+      "frage": "Was ist die wahrscheinlichste Ursache?",
+      "optionen": ["Der Kühlerlüfter läuft nicht", "Das Thermostat klemmt offen", "Zu viel Kühlmittel", "Falsches Motoröl"],
+      "richtig": "Der Kühlerlüfter läuft nicht",
+      "erklaerung": "Bei Fahrt kühlt der Fahrtwind, im Stau ist das Auto auf den Lüfter angewiesen. Ursache kann der Lüfter selbst sein, seine Sicherung, ein Relais oder der Temperaturfühler."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a3",
+      "szenario": "Der Kühlmittelstand sinkt seit einigen Wochen langsam.",
+      "befunde": ["Unter dem Auto findest du morgens kleine farbige, wässrige Flecken.", "Es riecht nach der Fahrt leicht süßlich."],
+      "frage": "Was ist am wahrscheinlichsten?",
+      "optionen": [
+        "Eine Undichtigkeit im Kühlsystem",
+        "Kondenswasser der Klimaanlage",
+        "Normaler Verbrauch, nichts tun",
+        "Ein Ölleck an der Ölwanne"
+      ],
+      "richtig": "Eine Undichtigkeit im Kühlsystem",
+      "erklaerung": "Farbige, wässrige, süßlich riechende Tropfen sind typisch für Kühlmittel. Undicht sein können ein Schlauch, eine Schelle, der Kühler oder die Wasserpumpe. Früh reparieren lassen, bevor der Motor überhitzt.",
+      "erklaerungen_falsch": {
+        "Normaler Verbrauch, nichts tun": "Anders als Öl wird Kühlmittel nicht „verbraucht“. Sinkt der Stand, ist irgendwo eine Undichtigkeit."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a4",
+      "aussage": "Bei Überhitzung öffnet man den Deckel des Ausgleichsbehälters sofort, um den Druck abzulassen.",
+      "richtig": false,
+      "erklaerung": "Das ist gefährlich: Fällt der Druck plötzlich weg, kann das über 100 °C heiße Kühlmittel aufkochen und herausschießen. Erst abkühlen lassen.",
+      "sicherheitshinweis": "Verbrühungsgefahr – Deckel nur bei kaltem Motor öffnen."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a5",
+      "frage": "Welche Ursache passt zum Symptom?",
+      "paare": [
+        { "links": "zu heiß nur im Stau", "rechts": "Lüfter defekt" },
+        { "links": "wird nicht richtig warm", "rechts": "Thermostat klemmt offen" },
+        { "links": "schnell zu heiß, Kühlmittel voll", "rechts": "Thermostat öffnet nicht" },
+        { "links": "Pegel sinkt, Flecken unterm Auto", "rechts": "Undichtigkeit" }
+      ],
+      "erklaerung": "Ein Symptom allein beweist nichts, aber es grenzt die Suche stark ein. So arbeitet auch eine Werkstatt."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a6",
+      "frage": "Warum sollte man mit überhitztem Motor nicht weiterfahren?",
+      "optionen": [
+        "Zylinderkopf und Dichtung können sich verziehen.",
+        "Das Auto verbraucht dann etwas mehr Kraftstoff.",
+        "Das Radio fällt aus, sonst passiert nichts.",
+        "Die Reifen verlieren durch die Hitze Luft."
+      ],
+      "richtig": "Zylinderkopf und Dichtung können sich verziehen.",
+      "erklaerung": "Überhitzung kann in kurzer Zeit teure Schäden verursachen: verzogener Zylinderkopf, defekte Kopfdichtung, im schlimmsten Fall festgefressene Kolben."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a7",
+      "frage": "Warum kann es helfen, bei steigender Temperatur die Heizung voll aufzudrehen?",
+      "optionen": [
+        "Der Heizungs-Wärmetauscher gibt zusätzlich Wärme ab.",
+        "Die Heizung schaltet den Kühlerlüfter dauerhaft ab.",
+        "Warme Luft im Innenraum senkt den Öldruck.",
+        "Dadurch füllt sich das Kühlsystem automatisch nach."
+      ],
+      "richtig": "Der Heizungs-Wärmetauscher gibt zusätzlich Wärme ab.",
+      "erklaerung": "Der Wärmetauscher arbeitet wie ein zweiter, kleiner Kühler. Das ersetzt aber nicht das Anhalten, es verschafft höchstens etwas Zeit bis zum nächsten sicheren Halteplatz.",
+      "hinweis_autor": "Verbreiteter Pannenhilfe-Tipp; Wirkung begrenzt."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a8",
+      "szenario": "Unter dem Öleinfülldeckel ist eine hellbraune, mayonnaiseartige Schicht.",
+      "befunde": ["Das Auto fährt fast nur Kurzstrecken.", "Der Kühlmittelstand bleibt konstant, kein weißer Rauch."],
+      "frage": "Was ist die wahrscheinlichste Erklärung?",
+      "optionen": [
+        "Kondenswasser durch viele Kurzstrecken",
+        "Sicher eine defekte Zylinderkopfdichtung",
+        "Falsches Kühlmittel im Ausgleichsbehälter",
+        "Ein defekter Kühlerlüfter"
+      ],
+      "richtig": "Kondenswasser durch viele Kurzstrecken",
+      "erklaerung": "Bei Kurzstrecken wird der Motor nicht warm genug, und Kondenswasser bildet mit dem Öl diese helle Schicht am Deckel. Bleibt der Kühlmittelstand gleich und fehlt weißer Rauch, ist das meist harmlos. Eine längere Fahrt hilft. Sinkt dagegen der Kühlmittelstand, ist die Zylinderkopfdichtung ein ernster Verdacht. Dann in die Werkstatt.",
+      "erklaerungen_falsch": {
+        "Sicher eine defekte Zylinderkopfdichtung": "Möglich, aber nicht „sicher“: Ohne Kühlmittelverlust und weißen Rauch ist Kondenswasser die häufigere Ursache."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a9",
+      "aussage": "Sinkender Kühlmittelstand ohne sichtbare Tropfen, weißer süßlicher Rauch und Überhitzung können auf eine defekte Zylinderkopfdichtung hinweisen.",
+      "richtig": true,
+      "erklaerung": "Dann gelangt Kühlmittel in den Brennraum und verbrennt. Das kennst du schon aus dem Kapitel Motor. Ein Fall für die Werkstatt, und zwar bald."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 370">
+  <!-- Drei Ölmessstäbe nach dem Herausziehen. Die Spitze (rechts) taucht in die Ölwanne:
+       Je höher der Ölstand, desto weiter reicht der gelbe Ölfilm nach links.
+       MIN liegt deshalb näher an der Spitze, MAX weiter davon entfernt.
+       A = zu viel Öl (über MAX), B = zu wenig (unter MIN), C = in Ordnung. -->
+
+  <text x="45" y="16" text-anchor="middle" font-size="11">Griff</text>
+  <text x="370" y="16" text-anchor="end" font-size="11">Spitze (im Öl)</text>
+
+  <!-- A: über MAX -->
+  <g data-teil="zu-hoch" data-name="Ölstand zu hoch (über MAX)">
+    <rect class="hit" x="28" y="28" width="368" height="76" />
+    <circle cx="45" cy="57" r="14" />
+    <circle class="s-kanal" cx="45" cy="57" r="6" />
+    <rect x="58" y="50" width="314" height="14" rx="7" />
+    <rect class="s-oel" x="215" y="50" width="157" height="14" rx="7" />
+    <line x1="250" y1="44" x2="250" y2="70" />
+    <line x1="320" y1="44" x2="320" y2="70" />
+    <text x="250" y="40" text-anchor="middle" font-size="11">MAX</text>
+    <text x="320" y="40" text-anchor="middle" font-size="11">MIN</text>
+  </g>
+  <text x="12" y="62" font-weight="bold">A</text>
+
+  <!-- B: unter MIN -->
+  <g data-teil="zu-niedrig" data-name="Ölstand zu niedrig (unter MIN)">
+    <rect class="hit" x="28" y="143" width="368" height="76" />
+    <circle cx="45" cy="172" r="14" />
+    <circle class="s-kanal" cx="45" cy="172" r="6" />
+    <rect x="58" y="165" width="314" height="14" rx="7" />
+    <rect class="s-oel" x="345" y="165" width="27" height="14" rx="7" />
+    <line x1="250" y1="159" x2="250" y2="185" />
+    <line x1="320" y1="159" x2="320" y2="185" />
+    <text x="250" y="155" text-anchor="middle" font-size="11">MAX</text>
+    <text x="320" y="155" text-anchor="middle" font-size="11">MIN</text>
+  </g>
+  <text x="12" y="177" font-weight="bold">B</text>
+
+  <!-- C: zwischen MIN und MAX -->
+  <g data-teil="in-ordnung" data-name="Ölstand in Ordnung (zwischen MIN und MAX)">
+    <rect class="hit" x="28" y="258" width="368" height="76" />
+    <circle cx="45" cy="287" r="14" />
+    <circle class="s-kanal" cx="45" cy="287" r="6" />
+    <rect x="58" y="280" width="314" height="14" rx="7" />
+    <rect class="s-oel" x="285" y="280" width="87" height="14" rx="7" />
+    <line x1="250" y1="274" x2="250" y2="300" />
+    <line x1="320" y1="274" x2="320" y2="300" />
+    <text x="250" y="270" text-anchor="middle" font-size="11">MAX</text>
+    <text x="320" y="270" text-anchor="middle" font-size="11">MIN</text>
+  </g>
+  <text x="12" y="292" font-weight="bold">C</text>
+
+  <g class="beschriftung">
+    <text x="215" y="92" text-anchor="middle">zu viel Öl – über MAX</text>
+    <text x="215" y="207" text-anchor="middle">zu wenig Öl – unter MIN</text>
+    <text x="215" y="322" text-anchor="middle">in Ordnung – zwischen MIN und MAX</text>
+  </g>
+</svg>

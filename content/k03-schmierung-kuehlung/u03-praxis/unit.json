@@ -1,0 +1,12 @@
+{
+  "titel": "Praxis: Ölstand, Kühlmittel, Ölwechsel",
+  "beschreibung": "Ölstand richtig messen und nachfüllen, Kühlmittel und Bremsflüssigkeit kontrollieren, und wie ein Ölwechsel abläuft.",
+  "quellen": "Praxiswissen aus Betriebsanleitungen und Ratgebern von Automobilclubs. Erstellt aus dem Trainingswissen der KI (Claude). Im Dezember 2026 abgeglichen: Vorgehen beim Ölstand-Messen und Folgen von zu viel Öl (ADAC-Ratgeber „Ölstand richtig messen“), Altöl- und Ölfilter-Rücknahme (Altölverordnung § 8). Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "Ob dein Hersteller den Ölstand bei warmem oder kaltem Motor messen lässt und wie lange man warten soll – Betriebsanleitung.",
+    "Ölmenge zwischen MIN und MAX bei deinem Auto (genannt: „oft etwa ein Liter“).",
+    "Wechselintervall der Bremsflüssigkeit für dein Auto (Serviceheft).",
+    "Ölwechsel-Details: Füllmenge, Drehmoment der Ablassschraube, Ölfilter-Typ – alles fahrzeugspezifisch."
+  ],
+  "lektionen": ["l01-oelstand", "l02-fluessigkeiten", "l03-oelwechsel"]
+}

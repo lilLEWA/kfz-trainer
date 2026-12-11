@@ -1,0 +1,114 @@
+{
+  "titel": "Ölsorten verstehen",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Was „5W-30“ bedeutet",
+      "text": "Die **Viskosität** beschreibt, wie zähflüssig ein Öl ist. Kaltes Öl ist zäh, heißes dünn.\n\nHeutige Motoröle sind **Mehrbereichsöle** und decken Kälte und Hitze ab:\n• Die Zahl **vor dem W** (für „Winter“) beschreibt das Kälteverhalten. Je **kleiner**, desto besser fließt das Öl bei Kälte.\n• Die Zahl **nach dem Bindestrich** beschreibt die Zähigkeit bei Betriebstemperatur. Je **größer**, desto dickflüssiger ist es heiß."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "Wofür steht das „W“ in „5W-30“?",
+      "optionen": ["Winter", "Wasser", "Wärme", "Wechsel"],
+      "richtig": "Winter",
+      "erklaerung": "Die Zahl vor dem W beschreibt, wie gut das Öl bei Kälte fließt, also beim Kaltstart im Winter."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "Je größer die Zahl vor dem W, desto besser fließt das Öl bei Kälte.",
+      "richtig": false,
+      "erklaerung": "Umgekehrt: Je **kleiner** die Zahl vor dem W, desto besser fließt das Öl kalt. Ein 0W-Öl fließt bei Frost besser als ein 15W-Öl."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a3",
+      "text": "Ein 0W-30 fließt bei Kälte {{besser}} als ein 10W-30. Bei Betriebstemperatur liegen beide in {{derselben}} Klasse.",
+      "ablenker": ["schlechter", "einer höheren"],
+      "erklaerung": "Die zweite Zahl (30) ist bei beiden gleich, also verhalten sie sich warm ähnlich. Unterschiedlich ist nur das Kälteverhalten."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a4",
+      "frage": "Warum ist gutes Kälteverhalten (z. B. 0W statt 15W) so wichtig?",
+      "optionen": [
+        "Beim Kaltstart muss das Öl schnell überall hinkommen.",
+        "Kaltes, dickes Öl verbrennt sonst im Auspuff.",
+        "Nur so lässt sich der Motor im Winter abstellen.",
+        "Dickes Öl lädt die Batterie im Winter schlechter."
+      ],
+      "richtig": "Beim Kaltstart muss das Öl schnell überall hinkommen.",
+      "erklaerung": "Direkt nach dem Kaltstart sind die Schmierstellen noch nicht voll mit Öl versorgt. Je flüssiger das kalte Öl ist, desto schneller ist der Schmierfilm überall aufgebaut. Ein großer Teil des Verschleißes entsteht in dieser Phase."
+    },
+    {
+      "typ": "info",
+      "titel": "Freigaben: oft wichtiger als die Viskosität",
+      "text": "Neben der Viskosität verlangen die Hersteller bestimmte **Spezifikationen bzw. Freigaben**, z. B. ACEA-Klassen oder eigene Freigaben des Autoherstellers. Moderne Motoren und ihre Abgasreinigung, etwa ein Partikelfilter, brauchen Öle mit genau passenden Eigenschaften.\n\nWelche Freigabe dein Auto braucht, steht in der **Betriebsanleitung** bzw. im Serviceheft. Auf der Ölflasche steht, welche Freigaben das Öl erfüllt."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a5",
+      "aussage": "Wenn die Viskosität stimmt (z. B. 5W-30), passt jedes Öl mit dieser Angabe zu meinem Auto.",
+      "richtig": false,
+      "erklaerung": "Zwei Öle mit 5W-30 können ganz unterschiedliche Freigaben haben. Maßgeblich ist, dass das Öl die vom Hersteller verlangte Freigabe bzw. Spezifikation erfüllt."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a6",
+      "frage": "Was gehört zusammen?",
+      "paare": [
+        { "links": "5W", "rechts": "Fließverhalten bei Kälte" },
+        { "links": "-30", "rechts": "Zähigkeit im warmen Motor" },
+        { "links": "Freigabe", "rechts": "vom Hersteller verlangte Qualität" },
+        { "links": "Mehrbereichsöl", "rechts": "für Kälte und Hitze geeignet" }
+      ],
+      "erklaerung": "Beim Ölkauf brauchst du beides: die passende Viskosität und die passende Freigabe. Beides steht in der Betriebsanleitung."
+    },
+    {
+      "typ": "info",
+      "titel": "Nachfüllen und Zusätze",
+      "text": "Zum Nachfüllen nimmt man am besten **dasselbe Öl**, das im Motor ist. Tipp: einen Rest vom letzten Ölwechsel aufheben.\n\nMuss es unterwegs ein anderes sein, dann eines mit der **passenden Freigabe**.\n\nZusätzliche **Öl-Additive** aus dem Zubehör sind bei modernen Motorölen in der Regel nicht nötig. Viele Hersteller raten davon ab."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a7",
+      "szenario": "Unterwegs zeigt der Messstab einen Ölstand knapp unter MIN. Du hast kein Öl dabei.",
+      "befunde": ["Die Tankstelle hat ein Öl mit einer anderen Viskosität, das aber die Freigabe deines Herstellers erfüllt."],
+      "frage": "Was ist am sinnvollsten?",
+      "optionen": [
+        "Nachfüllen, bis der Stand wieder zwischen MIN und MAX liegt",
+        "Ohne Nachfüllen weiterfahren, bis zum nächsten Service",
+        "Bis deutlich über MAX füllen, damit es länger reicht",
+        "Irgendein billiges Öl kaufen – Öl ist Öl"
+      ],
+      "richtig": "Nachfüllen, bis der Stand wieder zwischen MIN und MAX liegt",
+      "erklaerung": "Zu wenig Öl ist gefährlicher als ein freigegebenes Öl mit anderer Viskosität. In kleinen Mengen nachfüllen und zwischendurch messen. Beim nächsten Service der Werkstatt sagen, was nachgefüllt wurde.",
+      "erklaerungen_falsch": {
+        "Bis deutlich über MAX füllen, damit es länger reicht": "Zu viel Öl schadet ebenfalls: Es kann aufschäumen und Dichtungen belasten. Der Stand gehört zwischen MIN und MAX."
+      },
+      "hinweis_autor": "Ob eine andere Viskosität zulässig ist, regelt die Betriebsanleitung – manche Hersteller geben mehrere Viskositäten frei."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a8",
+      "aussage": "Zusätzliche Öl-Additive aus dem Zubehör sind bei modernen Motorölen in der Regel nicht nötig.",
+      "richtig": true,
+      "erklaerung": "Moderne Öle enthalten bereits ein genau abgestimmtes Paket an Zusätzen. Zusätzliche Mittel können dieses Gleichgewicht sogar stören."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a9",
+      "frage": "Wo findest du die richtige Ölsorte für dein Auto?",
+      "optionen": [
+        "In der Betriebsanleitung bzw. im Serviceheft",
+        "Eingraviert auf dem Griff des Ölmessstabs",
+        "An der Farbe des alten, abgelassenen Öls",
+        "Auf einem Aufkleber im Tankdeckel"
+      ],
+      "richtig": "In der Betriebsanleitung bzw. im Serviceheft",
+      "erklaerung": "Dort stehen Viskosität und Freigabe. Auch Teilehändler und Werkstätten können die passende Sorte über die Fahrzeugdaten heraussuchen."
+    }
+  ]
+}

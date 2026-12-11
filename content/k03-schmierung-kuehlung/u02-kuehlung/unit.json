@@ -1,0 +1,12 @@
+{
+  "titel": "Das Kühlsystem",
+  "beschreibung": "Wasserpumpe, Thermostat, Kühler und Lüfter, kleiner und großer Kreislauf, Kühlmittel – und was hinter Überhitzung steckt.",
+  "quellen": "Grundlagenwissen zur Motorkühlung (Flüssigkeitskühlung mit Thermostat und Überdruck), wie es in Ausbildungs-Fachbüchern (z. B. „Fachkunde Kraftfahrzeugtechnik“) und Werkstatt-Ratgebern behandelt wird. Erstellt aus dem Trainingswissen der KI (Claude). Im Dezember 2026 abgeglichen: Symptome eines offen bzw. geschlossen klemmenden Thermostats (Werkstatt-Ratgeber, u. a. kfz-dietrich.com). Die Zeichnung „kuehlkreislauf“ ist stark vereinfacht. Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "Öffnungstemperatur des Thermostats (genannt: oft etwa 80–95 °C, je nach Motor; moderne Motoren regeln teils elektronisch).",
+    "Mischungsverhältnis und Sorte des Kühlmittels für dein Auto – Betriebsanleitung.",
+    "Diagnose „heller Schlamm unter dem Öldeckel“: Kondenswasser bei Kurzstrecke vs. Zylinderkopfdichtung.",
+    "Tipp „Heizung voll aufdrehen“ bei steigender Temperatur."
+  ],
+  "lektionen": ["l01-kuehlkreislauf", "l02-thermostat-kuehlmittel", "l03-ueberhitzung"]
+}

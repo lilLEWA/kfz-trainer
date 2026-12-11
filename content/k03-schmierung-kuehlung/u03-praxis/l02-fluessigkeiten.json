@@ -1,0 +1,110 @@
+{
+  "titel": "Kühlmittel, Bremsflüssigkeit, Waschwasser",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Kühlmittel prüfen",
+      "bild": "motorraum",
+      "text": "Den Kühlmittelstand liest du am **Ausgleichsbehälter** ab, und zwar nur bei **kaltem** Motor. Warmes Kühlmittel hat sich ausgedehnt, dann wirkt der Stand höher.\n\nDer Stand soll zwischen **MIN und MAX** liegen. Nachgefüllt wird mit dem freigegebenen Kühlmittel.\n\nMusst du öfter nachfüllen, ist irgendwo eine Undichtigkeit. Dann zur Werkstatt.",
+      "sicherheitshinweis": "Deckel nur bei kaltem Motor und langsam öffnen – Verbrühungsgefahr."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a1",
+      "bild": "motorraum",
+      "frage": "Tippe auf den Behälter, an dem du den Kühlmittelstand abliest.",
+      "richtig": "kuehlmittel",
+      "erklaerung": "Der Kühlmittel-Ausgleichsbehälter ist meist durchscheinend und hat MIN/MAX-Markierungen.",
+      "erklaerungen_falsch": {
+        "bremsfluessigkeit": "Das ist der Bremsflüssigkeitsbehälter. Er hat auch MIN/MAX, gehört aber zur Bremse."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "Den Kühlmittelstand liest man am besten direkt nach einer Autobahnfahrt ab.",
+      "richtig": false,
+      "erklaerung": "Warm ist das Kühlmittel ausgedehnt, und das System steht unter Druck. Richtig ablesen und gefahrlos öffnen kannst du nur bei kaltem Motor."
+    },
+    {
+      "typ": "info",
+      "titel": "Bremsflüssigkeit – nur kontrollieren",
+      "bild": "motorraum",
+      "text": "Den Stand der Bremsflüssigkeit siehst du am kleinen Behälter, meist auf der Fahrerseite an der Spritzwand. Er sinkt mit dem Verschleiß der Bremsbeläge leicht ab, das ist normal.\n\nIst er **deutlich** gesunken oder leuchtet die Bremswarnleuchte, nicht einfach auffüllen: Dann sind die Beläge stark abgenutzt oder die Bremse ist undicht.\n\nBremsflüssigkeit nimmt mit der Zeit Wasser auf. Deshalb wird sie nach dem Intervall des Herstellers gewechselt, meist in der Werkstatt.",
+      "sicherheitshinweis": "Bremsen sind sicherheitskritisch. Bei deutlichem Absinken oder Warnleuchte das Bremssystem prüfen lassen, bevor du weiterfährst."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a3",
+      "bild": "motorraum",
+      "frage": "Tippe auf den Behälter für Bremsflüssigkeit.",
+      "richtig": "bremsfluessigkeit",
+      "erklaerung": "Kleiner Behälter nahe der Spritzwand, oft mit dem Bremssymbol auf dem Deckel."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a4",
+      "frage": "Der Bremsflüssigkeitsstand liegt deutlich unter MIN. Was tust du?",
+      "optionen": [
+        "Bremse prüfen lassen, bevor du weiterfährst",
+        "Bis MAX auffüllen und das Thema vergessen",
+        "Mit Kühlmittel auffüllen, das ist ähnlich",
+        "Nichts tun, das ist normal im Winter"
+      ],
+      "richtig": "Bremse prüfen lassen, bevor du weiterfährst",
+      "erklaerung": "Ein deutlicher Abfall bedeutet stark verschlissene Beläge oder ein Leck. Ein Leck kann zum Ausfall der Bremse führen.",
+      "erklaerungen_falsch": {
+        "Bis MAX auffüllen und das Thema vergessen": "Damit verdeckst du nur das Symptom. Die Ursache, Verschleiß oder ein Leck, bleibt bestehen."
+      },
+      "sicherheitshinweis": "Im Zweifel nicht fahren, sondern Pannenhilfe bzw. Abschleppdienst rufen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a5",
+      "aussage": "Bremsflüssigkeit nimmt mit der Zeit Wasser auf und muss deshalb regelmäßig gewechselt werden.",
+      "richtig": true,
+      "erklaerung": "Wasser senkt den Siedepunkt. Bei starkem Bremsen, z. B. bergab, können sich dann Dampfblasen bilden, und die Bremswirkung lässt nach. Das Wechselintervall steht im Serviceheft."
+    },
+    {
+      "typ": "info",
+      "titel": "Scheibenwaschwasser – darfst du immer",
+      "text": "Den Behälter für Scheibenwaschwasser erkennst du am Scheiben- bzw. Sprühsymbol auf dem Deckel. Hier darfst du jederzeit selbst nachfüllen: Wasser mit Scheibenreiniger, im Winter mit **Scheiben-Frostschutz**.\n\nScheiben-Frostschutz ist **nicht** dasselbe wie Kühler-Frostschutz. Beides nicht verwechseln."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a6",
+      "frage": "Welche Regel gilt für welche Flüssigkeit?",
+      "paare": [
+        { "links": "Motoröl", "rechts": "Messstab, zwischen MIN und MAX" },
+        { "links": "Kühlmittel", "rechts": "nur bei kaltem Motor prüfen" },
+        { "links": "Bremsflüssigkeit", "rechts": "bei Absinken: Werkstatt" },
+        { "links": "Scheibenwaschwasser", "rechts": "jederzeit selbst auffüllen" }
+      ],
+      "erklaerung": "Mit diesen vier Regeln kannst du die regelmäßige Sichtkontrolle unter der Motorhaube selbst übernehmen."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a7",
+      "szenario": "Du musst jede Woche Kühlmittel nachfüllen.",
+      "befunde": ["Unter dem Auto sind keine Flecken zu sehen.", "Gelegentlich weißer Rauch aus dem Auspuff, auch bei warmem Motor."],
+      "frage": "Was ist sinnvoll?",
+      "optionen": [
+        "In der Werkstatt nach der Ursache suchen lassen",
+        "Einfach weiter jede Woche nachfüllen",
+        "Auf reines Wasser umsteigen, das ist billiger",
+        "Den Ausgleichsbehälter bis zum Rand füllen"
+      ],
+      "richtig": "In der Werkstatt nach der Ursache suchen lassen",
+      "erklaerung": "Kühlmittel verschwindet nicht von selbst. Ohne äußere Undichtigkeit, dafür mit weißem Rauch, kann es innen verbrennen, z. B. durch eine defekte Zylinderkopfdichtung. Das sollte bald geklärt werden."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a8",
+      "frage": "Welche Flüssigkeit darfst du als Laie jederzeit selbst nachfüllen, ohne dass ein Absinken auf einen Fehler hinweist?",
+      "optionen": ["Scheibenwaschwasser", "Bremsflüssigkeit", "Kühlmittel", "Getriebeöl"],
+      "richtig": "Scheibenwaschwasser",
+      "erklaerung": "Scheibenwaschwasser wird beim Benutzen einfach verbraucht. Bei Bremsflüssigkeit und Kühlmittel deutet ein sinkender Stand dagegen auf Verschleiß oder ein Leck hin."
+    }
+  ]
+}

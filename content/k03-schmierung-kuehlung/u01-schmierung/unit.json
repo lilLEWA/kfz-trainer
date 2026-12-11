@@ -1,0 +1,11 @@
+{
+  "titel": "Motoröl und Schmierung",
+  "beschreibung": "Die Aufgaben des Motoröls, der Weg des Öls durch den Motor und was Angaben wie „5W-30“ bedeuten.",
+  "quellen": "Grundlagenwissen zur Motorschmierung (Druckumlaufschmierung, Ölviskosität nach SAE J300, Hersteller-Freigaben), wie es in Ausbildungs-Fachbüchern (z. B. „Fachkunde Kraftfahrzeugtechnik“) und in Ratgebern von Automobilclubs behandelt wird. Erstellt aus dem Trainingswissen der KI (Claude). Die Zeichnung „oelkreislauf“ ist stark vereinfacht. Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "Zeichnung „oelkreislauf“: Reihenfolge Ansaugsieb → Ölpumpe → Ölfilter → Hauptölkanal (bei manchen Motoren sitzt der Filter anders, das Prinzip bleibt gleich).",
+    "Aussage zum Umgehungsventil (Bypass) am Ölfilter.",
+    "Welche Ölsorte und Freigabe dein Auto braucht – nur aus der Betriebsanleitung."
+  ],
+  "lektionen": ["l01-aufgaben", "l02-oelkreislauf", "l03-oelsorten"]
+}
