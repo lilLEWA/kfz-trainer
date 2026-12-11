@@ -13,6 +13,8 @@ export interface Settings {
   heartsEnabled: boolean;
   /** Prüfmodus: alle Lektionen frei + Autoren-Hinweise sichtbar */
   unlockAll: boolean;
+  /** Töne bei richtig/falsch/fertig */
+  soundEnabled: boolean;
 }
 
 export interface LessonRecord {
@@ -65,7 +67,7 @@ export interface Progress {
 export function defaultProgress(): Progress {
   return {
     version: 2,
-    settings: { dailyGoal: 20, heartsEnabled: false, unlockAll: false },
+    settings: { dailyGoal: 20, heartsEnabled: false, unlockAll: false, soundEnabled: true },
     xpTotal: 0,
     xpByDay: {},
     answersByDay: {},

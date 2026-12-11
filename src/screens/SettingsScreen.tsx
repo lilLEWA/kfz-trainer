@@ -4,6 +4,8 @@ import { BottomNav } from '../components/BottomNav';
 import { allLessons, probleme } from '../content';
 import { daysBetween, toDayString } from '../engine/dates';
 import { DAILY_GOALS } from '../engine/xp';
+import { isInstalledApp, isIOS } from '../pwa';
+import { playSound } from '../sound';
 import { backupFilename, createBackup, parseBackup } from '../storage/backup';
 import { defaultProgress, type Settings } from '../storage/progress';
 import { useProgress } from '../storage/ProgressContext';
@@ -126,6 +128,24 @@ export function SettingsScreen() {
         <section className="setting">
           <label className="toggle">
             <span>
+              <strong>Töne</strong>
+              <br />
+              <span className="muted small">Kurze Töne bei richtigen und falschen Antworten.</span>
+            </span>
+            <input
+              type="checkbox"
+              checked={settings.soundEnabled}
+              onChange={(e) => {
+                set('soundEnabled', e.target.checked);
+                playSound('richtig', e.target.checked); // Probeton beim Einschalten
+              }}
+            />
+          </label>
+        </section>
+
+        <section className="setting">
+          <label className="toggle">
+            <span>
               <strong>Prüfmodus</strong>
               <br />
               <span className="muted small">
@@ -134,6 +154,31 @@ export function SettingsScreen() {
             </span>
             <input type="checkbox" checked={settings.unlockAll} onChange={(e) => set('unlockAll', e.target.checked)} />
           </label>
+        </section>
+
+        <section className="setting">
+          <h2>Als App installieren</h2>
+          {isInstalledApp() ? (
+            <p className="small">✓ Der KFZ Trainer läuft als installierte App und funktioniert auch offline.</p>
+          ) : isIOS() ? (
+            <ol className="small install-steps">
+              <li>
+                Diese Seite in <strong>Safari</strong> öffnen.
+              </li>
+              <li>
+                Unten auf <strong>Teilen</strong> tippen (Quadrat mit Pfeil nach oben).
+              </li>
+              <li>
+                <strong>„Zum Home-Bildschirm“</strong> wählen und bestätigen.
+              </li>
+              <li>Ab jetzt die App über das Symbol auf dem Home-Bildschirm starten – sie läuft dann auch offline.</li>
+            </ol>
+          ) : (
+            <p className="muted small">
+              Auf dem iPhone: in Safari auf <strong>Teilen → „Zum Home-Bildschirm“</strong>. Auf Android oder am Computer
+              (Chrome/Edge): im Browser-Menü <strong>„App installieren“</strong>. Danach funktioniert die App auch offline.
+            </p>
+          )}
         </section>
 
         <section className="setting">

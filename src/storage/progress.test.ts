@@ -115,7 +115,7 @@ describe('Laden und Speichern', () => {
   it('ergänzt fehlende Einstellungen mit Standardwerten', () => {
     const store = fakeStore({ [STORAGE_KEY]: JSON.stringify({ version: 1, settings: { dailyGoal: 50 } }) });
     const p = loadProgress(store);
-    expect(p.settings).toEqual({ dailyGoal: 50, heartsEnabled: false, unlockAll: false });
+    expect(p.settings).toEqual({ dailyGoal: 50, heartsEnabled: false, unlockAll: false, soundEnabled: true });
     expect(p.lessons).toEqual({});
   });
 });

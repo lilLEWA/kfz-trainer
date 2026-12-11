@@ -11,7 +11,8 @@ Kein Login, keine Werbung, kein Server – der Fortschritt bleibt auf deinem Ger
 
 ## Stand
 
-**Phase 3 von 5 fertig.** Lern-Loop mit Lernpfad, XP, Streak, Tagesziel und optionalen Herzen.
+**Phase 4 von 5 fertig.** Die App ist als Offline-App aufs iPhone installierbar
+(Anleitung: **[VEROEFFENTLICHEN.md](VEROEFFENTLICHEN.md)**), hat abschaltbare Töne und Animationen. Lern-Loop mit Lernpfad, XP, Streak, Tagesziel und optionalen Herzen.
 8 Aufgabentypen plus Info-Karten: Multiple Choice, Richtig/Falsch, Zuordnen, Reihenfolge, Lückentext,
 Bauteil antippen, Bauteil benennen (beide auf SVG-Schemazeichnungen) und Diagnose-Szenarien.
 Dazu: Wiederholungsmodus nach dem Leitner-System, Statistikseite und Sicherung des Fortschritts als Datei.
@@ -24,7 +25,7 @@ Inhalt: Kapitel 1 „Grundlagen“ (3 Units) und Kapitel 2 „Motor“ (3 Units)
 | 1 | Grundgerüst, Lektions-Engine, Lernpfad, XP/Streak, Kapitel 1 | ✅ |
 | 2 | Bild-Aufgaben (SVG), Diagnose-Szenarien, Elektrik-Grundlagen, Kapitel 2 Motor | ✅ |
 | 3 | Wiederholungsmodus (Leitner), Statistik, Export/Import | ✅ |
-| 4 | PWA/Offline, iPhone-Installation, Feinschliff, Töne | ⏳ |
+| 4 | PWA/Offline, iPhone-Installation, Feinschliff, Töne | ✅ |
 | 5 | Weitere Kapitel, einzeln zur Prüfung | ⏳ |
 
 ## Starten
@@ -44,7 +45,11 @@ npm run handy
 
 Im Terminal erscheint eine Zeile `Network: http://192.168.x.x:5173/`. Diese Adresse in Safari auf dem iPhone
 öffnen. Fragt Windows nach der Firewall, für **private Netzwerke** erlauben.
-(Installieren als App und Offline-Nutzung kommen in Phase 4.)
+
+Im Entwicklungsmodus ist die Offline-Funktion absichtlich aus, damit du Änderungen sofort siehst.
+Die echte App mit Offline-Funktion testest du mit `npm run app` (baut die App und startet sie auf Port 4173).
+Fürs dauerhafte Installieren auf dem iPhone braucht es eine HTTPS-Adresse, siehe
+**[VEROEFFENTLICHEN.md](VEROEFFENTLICHEN.md)**.
 
 ## Alle Befehle
 
@@ -58,6 +63,8 @@ Im Terminal erscheint eine Zeile `Network: http://192.168.x.x:5173/`. Diese Adre
 | `npm run typecheck` | TypeScript-Prüfung |
 | `npm run build` | Content prüfen + fertige App nach `dist/` bauen |
 | `npm run preview` | gebaute App lokal ansehen |
+| `npm run app` | bauen + gebaute App starten, auch im WLAN (mit Offline-Funktion) |
+| `npm run icons` | App-Icons aus `public/icon.svg` neu erzeugen (nur nach Änderung am Icon) |
 
 ## Inhalte bearbeiten
 
@@ -70,7 +77,9 @@ Alle Lerninhalte liegen als JSON im Ordner [`content/`](content/). Das Format mi
 content/            Lerninhalte (JSON) – ohne Programmieren bearbeitbar
 content/bilder/     Schemazeichnungen (SVG) mit antippbaren Bauteilen
 content-schema/     Format-Beschreibung für VS Code (Vorschläge + Fehlermarkierung)
-scripts/            check-content.ts (Prüfskript)
+public/             Icons und Manifest der installierbaren App
+scripts/            Prüfskript, Icon-Erzeugung, Vorlage für den Service Worker (Offline)
+.github/workflows/  automatische Veröffentlichung auf GitHub Pages
 src/
   content/          lädt und prüft den Content (build.ts wird auch vom Prüfskript genutzt)
   engine/           reine Logik mit Tests: Lektionsablauf, XP, Streak, Freischalten, Leitner
@@ -88,7 +97,13 @@ stecken dann alle im neuen Ordner.
 ## Technik
 
 React 19 + TypeScript + Vite, Tests mit Vitest. Keine weiteren Laufzeit-Bibliotheken.
-Navigation über `#`-Adressen, damit die App später ohne Server-Konfiguration auf GitHub Pages läuft.
+Navigation über `#`-Adressen, damit die App ohne Server-Konfiguration auf GitHub Pages läuft.
+
+**Offline:** Beim Bauen erzeugt ein kleines Vite-Plugin (`vite.config.ts`) aus `scripts/sw-template.js` den
+Service Worker `dist/sw.js` mit der Liste aller Dateien. Er speichert die App beim ersten Öffnen komplett.
+Bei einer neuen Version zeigt die App „Neue Version installiert – Neu laden“.
+
+**Töne** werden live mit der Web-Audio-Schnittstelle erzeugt (`src/sound.ts`), es gibt keine Audiodateien.
 
 ## Spielregeln
 

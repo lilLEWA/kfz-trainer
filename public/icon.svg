@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- App-Icon: weißes Auto auf orangem Grund. Alles Wichtige liegt im inneren
+       Bereich (Radius ~200 um die Mitte), damit es auch als runde/"maskable"
+       Variante nicht abgeschnitten wird. -->
+  <rect width="512" height="512" fill="#ea580c" />
+  <!-- Karosserie -->
+  <path fill="#ffffff" d="M100 300 Q100 266 134 260 L180 252 L218 200 Q228 186 246 186 L316 186 Q334 186 346 200 L386 252 L404 256 Q420 262 420 280 L420 318 Q420 334 404 334 L116 334 Q100 334 100 318 Z" />
+  <!-- Fenster -->
+  <path fill="#ea580c" d="M232 206 L202 250 L276 250 L276 206 Z" />
+  <path fill="#ea580c" d="M292 206 L292 250 L364 250 L336 210 Q332 206 324 206 Z" />
+  <!-- Räder -->
+  <circle cx="176" cy="336" r="40" fill="#ffffff" stroke="#ea580c" stroke-width="14" />
+  <circle cx="176" cy="336" r="13" fill="#ea580c" />
+  <circle cx="344" cy="336" r="40" fill="#ffffff" stroke="#ea580c" stroke-width="14" />
+  <circle cx="344" cy="336" r="13" fill="#ea580c" />
+</svg>

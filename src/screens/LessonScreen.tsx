@@ -19,6 +19,7 @@ import {
   type Session,
 } from '../engine/session';
 import { navigate } from '../router';
+import { playSound } from '../sound';
 import { applyLessonResult, applyReviewResult, type ApplyResult } from '../storage/progress';
 import { useProgress } from '../storage/ProgressContext';
 import { renderBold } from '../tasks/info/View';
@@ -68,10 +69,13 @@ export function LessonRunner({ lesson, onExit = () => navigate({ seite: 'pfad' }
   const task = currentTask(session);
   const typ = task ? getTaskType(task.typ) : undefined;
 
+  const soundEnabled = progress.settings.soundEnabled;
   const pruefen = useCallback(() => {
     if (!task || !typ) return;
-    setSession((s) => submitAnswer(s, typ.check(task, answer)));
-  }, [task, typ, answer]);
+    const richtig = typ.check(task, answer);
+    playSound(richtig ? 'richtig' : 'falsch', soundEnabled);
+    setSession((s) => submitAnswer(s, richtig));
+  }, [task, typ, answer, soundEnabled]);
 
   function weiter() {
     setAnswer(null);
@@ -115,6 +119,8 @@ export function LessonRunner({ lesson, onExit = () => navigate({ seite: 'pfad' }
           );
     update(() => res.progress);
     setErgebnis(res);
+    // Nicht bestandener Test: kein Jubel-Ton
+    if (res.passed) playSound('fertig', progress.settings.soundEnabled);
   }, [session, progress, lesson, update]);
 
   function abbrechen() {
@@ -272,6 +278,27 @@ function FeedbackPanel({
   );
 }
 
+/** Zählt eine Zahl in ca. 0,7 Sekunden von 0 hoch (bei "weniger Bewegung" sofort). */
+function useCountUp(ziel: number): number {
+  const [wert, setWert] = useState(0);
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setWert(ziel);
+      return;
+    }
+    const start = performance.now();
+    let frame = 0;
+    const schritt = (jetzt: number) => {
+      const anteil = Math.min(1, (jetzt - start) / 700);
+      setWert(Math.round(ziel * (1 - (1 - anteil) ** 3))); // abbremsend
+      if (anteil < 1) frame = requestAnimationFrame(schritt);
+    };
+    frame = requestAnimationFrame(schritt);
+    return () => cancelAnimationFrame(frame);
+  }, [ziel]);
+  return wert;
+}
+
 function ResultView({
   lesson,
   session,
@@ -292,6 +319,7 @@ function ResultView({
   const heute = ergebnis.progress.xpByDay[today] ?? 0;
   const ziel = ergebnis.progress.settings.dailyGoal;
   const testNichtBestanden = lesson.kind === 'test' && !ergebnis.passed;
+  const xpAnzeige = useCountUp(ergebnis.xpGained);
 
   let titel = s.perfect ? 'Fehlerfrei!' : 'Lektion geschafft!';
   let icon = s.perfect ? '🌟' : '🎉';
@@ -317,7 +345,7 @@ function ResultView({
 
       <div className="result-stats">
         <div className="result-stat">
-          <span className="result-value">+{ergebnis.xpGained}</span>
+          <span className="result-value">+{xpAnzeige}</span>
           <span className="result-label">XP</span>
         </div>
         <div className="result-stat">
@@ -326,8 +354,10 @@ function ResultView({
           </span>
           <span className="result-label">auf Anhieb richtig</span>
         </div>
-        <div className="result-stat">
-          <span className="result-value">🔥 {streak}</span>
+        <div className={`result-stat ${ergebnis.streakExtended ? 'is-streak-up' : ''}`}>
+          <span className="result-value">
+            <span className="flame">🔥</span> {streak}
+          </span>
           <span className="result-label">{ergebnis.streakExtended ? 'Serie verlängert!' : 'Tage in Folge'}</span>
         </div>
       </div>

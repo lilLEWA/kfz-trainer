@@ -1059,6 +1059,8 @@ button:disabled {
 }
 .button-small {
   width: auto;
+  flex-shrink: 0;
+  white-space: nowrap;
   min-height: 40px;
   padding: 8px 14px;
   font-size: 0.85rem;
@@ -1305,6 +1307,105 @@ button:disabled {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+
+/* --- Animationen ---------------------------------------------------------- */
+/* Richtige Antwort: kurzes "Aufploppen" */
+.choice.is-correct,
+.gap.is-correct {
+  animation: pop 0.28s ease-out;
+}
+@keyframes pop {
+  50% {
+    transform: scale(1.04);
+  }
+}
+/* Ergebnis: Symbol springt herein, Kacheln erscheinen nacheinander */
+.result-icon {
+  animation: bounce-in 0.6s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+@keyframes bounce-in {
+  from {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+}
+.result h1 {
+  animation: fade-up 0.4s 0.15s both;
+}
+.result-stat {
+  animation: fade-up 0.4s both;
+}
+.result-stat:nth-child(1) {
+  animation-delay: 0.25s;
+}
+.result-stat:nth-child(2) {
+  animation-delay: 0.35s;
+}
+.result-stat:nth-child(3) {
+  animation-delay: 0.45s;
+}
+@keyframes fade-up {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+}
+/* Serie verlängert: Flamme wackelt */
+.flame {
+  display: inline-block;
+}
+.is-streak-up {
+  border-color: var(--accent);
+}
+.is-streak-up .flame {
+  animation: flame 0.8s 0.6s ease-in-out 2;
+}
+@keyframes flame {
+  25% {
+    transform: rotate(-12deg) scale(1.25);
+  }
+  75% {
+    transform: rotate(12deg) scale(1.25);
+  }
+}
+/* Neue Aufgabe gleitet herein */
+.lesson-body > .task {
+  animation: task-in 0.25s ease-out;
+}
+@keyframes task-in {
+  from {
+    transform: translateX(16px);
+    opacity: 0;
+  }
+}
+.install-steps {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+.install-steps li {
+  margin-bottom: 4px;
+}
+
+/* Hinweis auf neue Version */
+.update-banner {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: calc(84px + env(safe-area-inset-bottom));
+  z-index: 30;
+  max-width: calc(var(--max-width) - 24px);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--text);
+  color: var(--bg);
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.25);
+  animation: slide-up 0.25s ease-out;
 }
 
 /* Weniger Bewegung, wenn im System so eingestellt */
