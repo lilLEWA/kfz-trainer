@@ -1,0 +1,108 @@
+{
+  "titel": "Benzin- und Dieselsorten",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Benzin: Oktanzahl und E10",
+      "text": "Die **Oktanzahl (ROZ)** gibt an, wie **klopffest** ein Benzin ist, also wie gut es sich gegen unkontrollierte Selbstentzündung wehrt. Super hat 95, Super Plus 98 oder mehr.\n\n**E10** enthält bis zu 10 % Ethanol, **E5** bis zu 5 %. Die allermeisten neueren Benziner vertragen E10, aber nicht alle.\n\nWelche Oktanzahl dein Auto mindestens braucht und ob es E10 verträgt, steht in der Betriebsanleitung, oft auch im Tankdeckel."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "Was gibt die Oktanzahl an?",
+      "optionen": [
+        "Wie klopffest das Benzin ist",
+        "Wie viel Ethanol im Benzin ist",
+        "Wie viel Energie pro Liter drin ist",
+        "Wie lange das Benzin haltbar ist"
+      ],
+      "richtig": "Wie klopffest das Benzin ist",
+      "erklaerung": "Je höher die Oktanzahl, desto stärker kann das Gemisch verdichtet werden, ohne dass es unkontrolliert von selbst zündet (Klopfen)."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "E10 darf man in jeden Benziner tanken.",
+      "richtig": false,
+      "erklaerung": "Die meisten neueren Benziner vertragen E10, einige ältere Modelle aber nicht. Ob deins dazugehört, steht in der Betriebsanleitung bzw. beim Hersteller. Im Zweifel E5 tanken."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a3",
+      "frage": "Woher weißt du sicher, ob dein Auto E10 verträgt?",
+      "optionen": [
+        "Aus der Betriebsanleitung oder vom Hersteller",
+        "Am Geruch des Benzins an der Zapfsäule",
+        "An der Farbe des Tankdeckels am Auto",
+        "Das merkt man erst nach dem ersten Tanken"
+      ],
+      "richtig": "Aus der Betriebsanleitung oder vom Hersteller",
+      "erklaerung": "Oft steht es auch auf einem Aufkleber in der Tankklappe. Automobilclubs und Hersteller veröffentlichen außerdem Listen der E10-verträglichen Modelle."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a4",
+      "aussage": "Wer Super Plus statt des vorgeschriebenen Super tankt, macht ein normales Auto deutlich schneller.",
+      "richtig": false,
+      "erklaerung": "Ein Motor, der für 95 Oktan ausgelegt ist, kann mit 98 Oktan meist kaum etwas anfangen. Wichtig ist nur, die vorgeschriebene Mindest-Oktanzahl nicht zu unterschreiten.",
+      "hinweis_autor": "Manche Motoren nutzen höhere Oktanzahl über die Klopfregelung minimal aus; „deutlich“ trifft praktisch nie zu."
+    },
+    {
+      "typ": "info",
+      "titel": "Diesel und Kälte",
+      "text": "Diesel enthält **Paraffin**. Bei Kälte flockt es aus, verstopft den Kraftstofffilter, und der Motor bekommt keinen Kraftstoff mehr.\n\nDeshalb gibt es im Winter **Winterdiesel**, der deutlich kältefester ist. Die Tankstellen stellen im Spätherbst automatisch um.\n\nHeutiger Diesel enthält bis zu 7 % Biodiesel (**B7**). Neuere Sorten wie **HVO** nur tanken, wenn der Hersteller sie freigibt.",
+      "hinweis_autor": "Freigaben für HVO/XTL bitte beim Hersteller prüfen; Rechtslage und Angebot können sich ändern."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a5",
+      "szenario": "Bei −18 °C springt ein Diesel morgens nicht an. Er orgelt, startet aber nicht.",
+      "befunde": ["Der Tank wurde zuletzt im Oktober voll getankt.", "Die Batterie ist in Ordnung."],
+      "frage": "Was ist die wahrscheinlichste Ursache?",
+      "optionen": [
+        "Ausgeflocktes Paraffin verstopft den Filter",
+        "Das Benzin im Tank ist gefroren",
+        "Die Zündkerzen sind zu kalt",
+        "Der Ölstand ist zu niedrig"
+      ],
+      "richtig": "Ausgeflocktes Paraffin verstopft den Filter",
+      "erklaerung": "Im Oktober gab es oft noch keinen voll kältefesten Winterdiesel. Bei starkem Frost flockt das Paraffin aus. Abhilfe: das Auto in eine warme Garage bringen lassen und künftig im Winter rechtzeitig nachtanken.",
+      "erklaerungen_falsch": {
+        "Die Zündkerzen sind zu kalt": "Ein Diesel hat keine Zündkerzen, sondern Glühkerzen."
+      }
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a6",
+      "frage": "Was gehört zusammen?",
+      "paare": [
+        { "links": "Oktanzahl", "rechts": "Klopffestigkeit von Benzin" },
+        { "links": "E10", "rechts": "bis zu 10 % Ethanol" },
+        { "links": "Winterdiesel", "rechts": "kältefester" },
+        { "links": "B7", "rechts": "bis zu 7 % Biodiesel" }
+      ],
+      "erklaerung": "Diese Bezeichnungen siehst du an jeder Zapfsäule."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a7",
+      "text": "Diesel enthält {{Paraffin}}, das bei großer Kälte ausflockt und den {{Kraftstofffilter}} verstopfen kann.",
+      "ablenker": ["Ethanol", "Luftfilter"],
+      "erklaerung": "Winterdiesel enthält Zusätze, die das Ausflocken bis zu deutlich tieferen Temperaturen verhindern."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a8",
+      "frage": "Dein Auto verlangt mindestens 95 Oktan. Was darfst du tanken?",
+      "optionen": [
+        "Super (95) oder Super Plus (98)",
+        "Nur Super Plus (98)",
+        "Jedes Benzin, auch mit 91 Oktan",
+        "Benzin oder Diesel, beides geht"
+      ],
+      "richtig": "Super (95) oder Super Plus (98)",
+      "erklaerung": "Mindestens 95 heißt: 95 oder mehr. Weniger als vorgeschrieben kann Klopfen und Motorschäden verursachen. Ob E10 geht, ist eine eigene Frage, siehe Betriebsanleitung."
+    }
+  ]
+}

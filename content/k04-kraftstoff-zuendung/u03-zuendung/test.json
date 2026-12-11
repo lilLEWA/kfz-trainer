@@ -1,0 +1,112 @@
+{
+  "titel": "Abschlusstest: Zündung & Diagnose",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "bild_antippen",
+      "id": "t1",
+      "bild": "zuendkerze",
+      "frage": "Tippe auf die Masseelektrode.",
+      "richtig": "masseelektrode",
+      "erklaerung": "Die Masseelektrode ist der gebogene Haken unten an der Kerze. Zwischen ihr und der Mittelelektrode springt der Funke."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "t2",
+      "bild": "zuendkerze",
+      "markiert": "gewinde",
+      "optionen": ["Gewinde", "Sechskant", "Isolator (Keramik)", "Anschluss (Kontakt zur Zündspule)"],
+      "richtig": "Gewinde",
+      "erklaerung": "Mit dem Gewinde sitzt die Kerze im Zylinderkopf."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t3",
+      "frage": "Was erzeugt die Hochspannung für den Zündfunken?",
+      "optionen": ["Die Zündspule", "Die Lichtmaschine", "Die Batterie direkt", "Die Lambdasonde"],
+      "richtig": "Die Zündspule",
+      "erklaerung": "Sie macht aus 12 Volt mehrere zehntausend Volt."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t4",
+      "aussage": "Gezündet wird kurz vor dem oberen Totpunkt.",
+      "richtig": true,
+      "erklaerung": "So entsteht der höchste Verbrennungsdruck kurz nach OT, im idealen Moment."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t5",
+      "frage": "Was passiert, wenn der Klopfsensor Klopfen meldet?",
+      "optionen": [
+        "Das Steuergerät zündet später.",
+        "Das Steuergerät zündet früher.",
+        "Der Motor wird sofort abgestellt.",
+        "Die Einspritzung wird verdoppelt."
+      ],
+      "richtig": "Das Steuergerät zündet später.",
+      "erklaerung": "Ein späterer Zündzeitpunkt beendet das Klopfen und schützt den Motor."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t6",
+      "szenario": "Der Motor ruckelt, die Motorkontrollleuchte blinkt.",
+      "frage": "Was solltest du vermeiden?",
+      "optionen": [
+        "Mit hoher Last einfach weiterfahren",
+        "Die Betriebsanleitung lesen",
+        "Bald eine Werkstatt aufsuchen",
+        "Langsam und vorsichtig fahren"
+      ],
+      "richtig": "Mit hoher Last einfach weiterfahren",
+      "erklaerung": "Bei Zündaussetzern kann unverbrannter Kraftstoff den Katalysator überhitzen und zerstören."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "t7",
+      "frage": "Bring den Zündkerzenwechsel in die richtige Reihenfolge.",
+      "schritte": [
+        "Motor kalt, Zündung aus",
+        "Zündspule abziehen",
+        "Alte Kerze herausdrehen",
+        "Neue Kerze von Hand eindrehen",
+        "Mit Drehmoment festziehen"
+      ],
+      "erklaerung": "Zum Schluss die Zündspule wieder aufstecken."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "t8",
+      "frage": "Welches Kerzenbild deutet worauf hin?",
+      "paare": [
+        { "links": "rehbraun", "rechts": "normal" },
+        { "links": "ölig", "rechts": "Öl im Brennraum" },
+        { "links": "trocken verrußt", "rechts": "zu fett" }
+      ],
+      "erklaerung": "Kerzenbilder sind Hinweise, keine sichere Diagnose."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t9",
+      "aussage": "Bei eingeschalteter Zündung kann man Zündspulen gefahrlos abziehen.",
+      "richtig": false,
+      "erklaerung": "Die Zündanlage arbeitet mit Hochspannung. Zündspulen nur bei ausgeschalteter Zündung abziehen.",
+      "sicherheitshinweis": "Lebensgefährliche Hochspannung – besonders gefährlich für Menschen mit Herzschrittmacher."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t10",
+      "szenario": "Nach dem Tausch der Zündspulen zweier Zylinder wandert der Fehler „Zündaussetzer“ mit.",
+      "frage": "Was ist defekt?",
+      "optionen": [
+        "Die getauschte Zündspule",
+        "Der Zylinder selbst",
+        "Die Lambdasonde",
+        "Der Kraftstofftank"
+      ],
+      "richtig": "Die getauschte Zündspule",
+      "erklaerung": "Wandert der Fehler mit dem Bauteil mit, liegt er am Bauteil. So grenzt man Fehler ein, ohne Teile auf Verdacht zu tauschen."
+    }
+  ]
+}

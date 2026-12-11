@@ -1,0 +1,113 @@
+{
+  "titel": "Common-Rail und Turbolader",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Common-Rail beim Diesel",
+      "text": "Bei der **Common-Rail**-Einspritzung erzeugt eine **Hochdruckpumpe** einen sehr hohen Druck (über 2000 bar). Ein gemeinsames Rohr, das **Rail**, speichert den Kraftstoff für alle Zylinder.\n\nDie **Injektoren** werden elektrisch angesteuert und können mehrmals pro Arbeitstakt einspritzen. Eine kleine **Voreinspritzung** vor der Haupteinspritzung macht die Verbrennung weicher und den Diesel leiser.",
+      "sicherheitshinweis": "Hochdruckleitungen nie bei laufendem Motor öffnen – der Strahl kann die Haut durchdringen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "Was ist das „Rail“ bei der Common-Rail-Einspritzung?",
+      "optionen": [
+        "Ein Speicherrohr, das alle Injektoren versorgt",
+        "Eine Schiene, auf der der Motor befestigt ist",
+        "Der Riemen, der die Pumpe antreibt",
+        "Der Sensor für den Kraftstoffstand"
+      ],
+      "richtig": "Ein Speicherrohr, das alle Injektoren versorgt",
+      "erklaerung": "„Common Rail“ heißt „gemeinsame Leitung“. Der Druck steht dort ständig bereit, und jeder Injektor nimmt sich, was er braucht."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a2",
+      "frage": "Wozu dient die Voreinspritzung beim Common-Rail-Diesel?",
+      "optionen": [
+        "Sie macht die Verbrennung weicher und leiser.",
+        "Sie kühlt die Einspritzdüsen vor dem Start.",
+        "Sie füllt den Tank mit Kraftstoff nach.",
+        "Sie reinigt den Partikelfilter von Ruß."
+      ],
+      "richtig": "Sie macht die Verbrennung weicher und leiser.",
+      "erklaerung": "Eine winzige Menge wird vorab eingespritzt und entzündet sich. Die Haupteinspritzung brennt dann sanfter an. Daher ist das typische „Nageln“ älterer Diesel heute kaum noch zu hören."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a3",
+      "aussage": "Ein Dieselmotor regelt seine Leistung vor allem über die eingespritzte Kraftstoffmenge.",
+      "richtig": true,
+      "erklaerung": "Mehr Gas heißt beim Diesel: mehr Kraftstoff in die vorhandene Luft. Beim Ottomotor wird dagegen vor allem die Luftmenge über die Drosselklappe geregelt."
+    },
+    {
+      "typ": "info",
+      "titel": "Der Turbolader",
+      "text": "Ein **Turbolader** nutzt die Energie der Abgase: Sie treiben eine **Turbine** an. Auf derselben Welle sitzt ein **Verdichter**, der Frischluft in den Motor drückt.\n\nMehr Luft heißt: Es kann mehr Kraftstoff verbrannt werden, also mehr Leistung aus einem kleineren Motor.\n\nDer **Ladeluftkühler** kühlt die verdichtete, warme Luft. Kühle Luft ist dichter, so passt mehr hinein."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a4",
+      "frage": "Was gehört zusammen?",
+      "paare": [
+        { "links": "Turbine", "rechts": "wird vom Abgas angetrieben" },
+        { "links": "Verdichter", "rechts": "drückt Frischluft in den Motor" },
+        { "links": "Ladeluftkühler", "rechts": "kühlt die verdichtete Luft" },
+        { "links": "Rail", "rechts": "speichert Kraftstoff unter Druck" }
+      ],
+      "erklaerung": "Turbolader gibt es bei Diesel- und Ottomotoren. Heute sind die meisten neuen Verbrenner aufgeladen."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a5",
+      "text": "Beim Turbolader treibt das {{Abgas}} eine Turbine an. Der Verdichter drückt dadurch mehr {{Luft}} in den Motor.",
+      "ablenker": ["Kühlmittel", "Öl"],
+      "erklaerung": "So wird Energie genutzt, die sonst ungenutzt aus dem Auspuff ginge."
+    },
+    {
+      "typ": "info",
+      "titel": "Turbo schonen",
+      "text": "Ein Turbolader dreht sehr schnell und wird sehr heiß. Er wird vom Motoröl geschmiert und gekühlt.\n\n• Bei **kaltem Motor** noch keine Volllast: Das Öl muss erst warm werden und gut fließen.\n• Nach **starker Belastung**, etwa einer schnellen Autobahnfahrt, den Motor nicht sofort abstellen, sondern kurz ruhig fahren oder im Leerlauf laufen lassen.\n\nGenaue Hinweise stehen in der Betriebsanleitung.",
+      "hinweis_autor": "Klassische Empfehlungen; viele moderne Motoren schützen den Turbo z. B. durch Nachlaufpumpen besser."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a6",
+      "szenario": "Ein Turbodiesel hat plötzlich deutlich weniger Leistung. Beim Beschleunigen pfeift es laut.",
+      "befunde": ["Die Motorkontrollleuchte leuchtet.", "Hinter dem Auto ist ab und zu bläulicher Rauch zu sehen."],
+      "frage": "Welcher Verdacht liegt nahe?",
+      "optionen": [
+        "Ein Problem am Turbolader",
+        "Die Zündkerzen sind verschlissen",
+        "Der Kraftstofftank ist zu voll",
+        "Die Bremsbeläge sind abgefahren"
+      ],
+      "richtig": "Ein Problem am Turbolader",
+      "erklaerung": "Lautes Pfeifen und Leistungsverlust passen zu einem undichten Ladeluftschlauch oder einem defekten Turbolader. Blauer Rauch kann auf Öl hindeuten, das über einen verschlissenen Turbo verbrennt. Zeitnah in die Werkstatt, ein defekter Turbo kann den Motor schädigen.",
+      "erklaerungen_falsch": {
+        "Die Zündkerzen sind verschlissen": "Ein Diesel hat keine Zündkerzen."
+      }
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a7",
+      "aussage": "Einen kalten Turbomotor sollte man möglichst sofort voll belasten, damit er schnell warm wird.",
+      "richtig": false,
+      "erklaerung": "Kaltes Öl fließt schlecht, und die Lager des sehr schnell drehenden Turboladers sind dann noch nicht optimal geschmiert. Besser: zügig, aber ohne Volllast fahren, bis der Motor warm ist."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a8",
+      "frage": "Warum hat ein aufgeladener Motor bei gleichem Hubraum mehr Leistung?",
+      "optionen": [
+        "Es gelangt mehr Luft und damit mehr Kraftstoff hinein.",
+        "Weil der Turbolader selbst Kraftstoff verbrennt.",
+        "Weil er mit einem zusätzlichen Elektromotor läuft.",
+        "Weil das Abgas direkt die Räder mit antreibt."
+      ],
+      "richtig": "Es gelangt mehr Luft und damit mehr Kraftstoff hinein.",
+      "erklaerung": "Mehr Luft im Zylinder erlaubt mehr Kraftstoff pro Arbeitstakt, also mehr Kraft. So kann ein kleiner Motor so stark sein wie ein großer ohne Aufladung („Downsizing“)."
+    }
+  ]
+}

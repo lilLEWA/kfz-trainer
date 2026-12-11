@@ -1,0 +1,11 @@
+{
+  "titel": "Kraftstoffversorgung",
+  "beschreibung": "Vom Tank zur Einspritzdüse, Benzin- und Dieselsorten, sicherer Umgang mit Kraftstoff.",
+  "quellen": "Grundlagenwissen zur Kraftstoffanlage und zu Kraftstoffsorten (DIN EN 228 für Benzin, DIN EN 590 für Diesel), wie es in Ausbildungs-Fachbüchern (z. B. „Fachkunde Kraftfahrzeugtechnik“) und Ratgebern von Automobilclubs behandelt wird. Erstellt aus dem Trainingswissen der KI (Claude). Die Zeichnung „kraftstoffsystem“ ist stark vereinfacht (Ottomotor). Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "Ob dein Auto E10 verträgt und welche Oktanzahl es mindestens braucht – Betriebsanleitung, Tankdeckel oder Herstellerliste.",
+    "Aussage, dass eine Kraftstoffpumpe im Tank vom Kraftstoff gekühlt wird und häufiges Fahren mit fast leerem Tank sie belasten kann.",
+    "Ob dein Diesel neuere Kraftstoffe wie HVO verträgt – nur nach Herstellerfreigabe."
+  ],
+  "lektionen": ["l01-weg-des-kraftstoffs", "l02-benzin-diesel", "l03-sicherheit"]
+}

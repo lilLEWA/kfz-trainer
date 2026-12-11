@@ -1,0 +1,102 @@
+{
+  "titel": "Luft und Kraftstoff im richtigen Verhältnis",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Lambda = 1",
+      "text": "Damit Benzin vollständig verbrennt, braucht es viel Luft: etwa **14,7 kg Luft auf 1 kg Kraftstoff**. Dieses ideale Verhältnis nennt man **Lambda = 1** (λ = 1).\n\n**Fett** (λ kleiner als 1): zu viel Kraftstoff im Verhältnis zur Luft.\n**Mager** (λ größer als 1): zu wenig Kraftstoff, also Luftüberschuss.\n\nEin Ottomotor mit geregeltem Katalysator arbeitet meist sehr nah an λ = 1."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a1",
+      "text": "Für eine vollständige Verbrennung braucht Benzin etwa {{14,7}} kg Luft pro kg Kraftstoff. Dieses Verhältnis heißt Lambda = {{1}}.",
+      "ablenker": ["1,5", "0"],
+      "erklaerung": "Luft ist leicht. 14,7 kg Luft sind über 10 Kubikmeter, für ein einziges Kilogramm Benzin."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a2",
+      "frage": "Was bedeutet ein „fettes“ Gemisch?",
+      "optionen": [
+        "Zu viel Kraftstoff im Verhältnis zur Luft",
+        "Zu viel Luft im Verhältnis zum Kraftstoff",
+        "Öl ist in den Kraftstoff gelangt",
+        "Der Kraftstoff ist besonders hochwertig"
+      ],
+      "richtig": "Zu viel Kraftstoff im Verhältnis zur Luft",
+      "erklaerung": "Fett heißt: λ kleiner als 1. Ein Teil des Kraftstoffs verbrennt nicht vollständig, und es entsteht Ruß oder Kohlenmonoxid."
+    },
+    {
+      "typ": "info",
+      "titel": "Die Lambdasonde",
+      "text": "Die **Lambdasonde** sitzt in der Abgasanlage. Sie misst, wie viel **Restsauerstoff** im Abgas ist. Daraus erkennt das Motorsteuergerät, ob das Gemisch zu fett oder zu mager war, und korrigiert die Einspritzmenge laufend.\n\nDas ist ein Regelkreis: messen, vergleichen, nachregeln."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a3",
+      "aussage": "Die Lambdasonde sitzt in der Abgasanlage und misst den Restsauerstoff im Abgas.",
+      "richtig": true,
+      "erklaerung": "Bleibt viel Sauerstoff übrig, war das Gemisch mager. Fehlt Sauerstoff, war es fett. Das Steuergerät regelt dann nach."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a4",
+      "frage": "Was gehört zusammen?",
+      "paare": [
+        { "links": "λ = 1", "rechts": "ideales Verhältnis" },
+        { "links": "fett", "rechts": "zu viel Kraftstoff" },
+        { "links": "mager", "rechts": "Luftüberschuss" },
+        { "links": "Lambdasonde", "rechts": "misst Restsauerstoff" }
+      ],
+      "erklaerung": "Merkhilfe: „Fett“ wie fettes Essen, also zu viel vom Kraftstoff."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Warum arbeitet ein Ottomotor mit Katalysator meist bei λ = 1?",
+      "optionen": [
+        "Der Katalysator reinigt dort am besten.",
+        "Bei λ = 1 ist der Motor am lautesten.",
+        "Weil sonst die Zündkerzen ausfallen.",
+        "Weil das Gemisch dann nicht brennt."
+      ],
+      "richtig": "Der Katalysator reinigt dort am besten.",
+      "erklaerung": "Der geregelte Drei-Wege-Katalysator kann nur bei λ ≈ 1 alle drei Hauptschadstoffe gleichzeitig gut umwandeln. Mehr dazu im Kapitel Abgasanlage."
+    },
+    {
+      "typ": "info",
+      "titel": "Der Diesel ist anders",
+      "text": "Ein Dieselmotor arbeitet immer mit **Luftüberschuss** (λ größer als 1). Er saugt so viel Luft an, wie er bekommt, und regelt seine Leistung vor allem über die **eingespritzte Kraftstoffmenge**.\n\nDeshalb braucht er für die Abgasreinigung andere Techniken als der Ottomotor, z. B. Partikelfilter und Systeme gegen Stickoxide.",
+      "hinweis_autor": "Vereinfacht: Moderne Diesel haben oft dennoch eine Drosselklappe (z. B. für Abgasrückführung, Regeneration, ruhiges Abstellen)."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a6",
+      "aussage": "Ein Dieselmotor arbeitet normalerweise mit Luftüberschuss.",
+      "richtig": true,
+      "erklaerung": "Beim Diesel ist λ fast immer größer als 1. Die Leistung wird über die Kraftstoffmenge geregelt."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a7",
+      "szenario": "Aus dem Auspuff eines Benziners kommt beim Gasgeben schwarzer Rauch, der Verbrauch ist gestiegen.",
+      "frage": "Was deutet das an?",
+      "optionen": [
+        "Das Gemisch ist zu fett",
+        "Das Gemisch ist zu mager",
+        "Der Motor verbrennt Kühlmittel",
+        "Alles normal bei Benzinern"
+      ],
+      "richtig": "Das Gemisch ist zu fett",
+      "erklaerung": "Schwarzer Rauch ist Ruß aus unvollständig verbranntem Kraftstoff. Mögliche Ursachen sind eine undichte Einspritzdüse, eine defekte Lambdasonde, ein falsch messender Sensor oder ein stark verschmutzter Luftfilter. Eine Werkstatt liest den Fehlerspeicher aus."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a8",
+      "text": "Bei einem mageren Gemisch ist {{Sauerstoff}} im Überschuss, bei einem fetten Gemisch {{Kraftstoff}}.",
+      "ablenker": ["Öl", "Kühlmittel"],
+      "erklaerung": "Die Lambdasonde erkennt das am Restsauerstoff im Abgas."
+    }
+  ]
+}

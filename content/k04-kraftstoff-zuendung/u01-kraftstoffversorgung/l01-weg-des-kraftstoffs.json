@@ -1,0 +1,92 @@
+{
+  "titel": "Der Weg des Kraftstoffs",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Vom Tank zum Zylinder",
+      "bild": "kraftstoffsystem",
+      "text": "Eine elektrische **Kraftstoffpumpe**, meist direkt im Tank, fördert den Kraftstoff durch den **Kraftstofffilter** zum Motor. Dort verteilt ein Rohr, der **Kraftstoffverteiler** (auch Rail), den Kraftstoff auf die **Einspritzdüsen**. Die spritzen ihn genau dosiert ein.\n\nBeim Einschalten der Zündung läuft die Pumpe oft kurz an und baut Druck auf. Das ist das leise Summen, das man dann manchmal hört."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a1",
+      "frage": "Bring den Weg des Kraftstoffs in die richtige Reihenfolge.",
+      "schritte": ["Tank", "Kraftstoffpumpe", "Kraftstofffilter", "Kraftstoffverteiler (Rail)", "Einspritzdüse"],
+      "erklaerung": "Der Filter sitzt vor dem Motor, damit kein Schmutz in die empfindlichen Einspritzdüsen gelangt."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a2",
+      "bild": "kraftstoffsystem",
+      "frage": "Tippe auf die Kraftstoffpumpe.",
+      "richtig": "kraftstoffpumpe",
+      "erklaerung": "Bei den meisten heutigen Autos sitzt die elektrische Kraftstoffpumpe im Tank, mitten im Kraftstoff."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a3",
+      "bild": "kraftstoffsystem",
+      "frage": "Wo werden Schmutzpartikel aus dem Kraftstoff herausgefiltert? Tippe darauf.",
+      "richtig": "kraftstofffilter",
+      "erklaerung": "Der Kraftstofffilter schützt Pumpe, Leitungen und vor allem die Einspritzdüsen mit ihren winzigen Öffnungen."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a4",
+      "bild": "kraftstoffsystem",
+      "markiert": "einspritzduesen",
+      "optionen": ["Einspritzdüsen (Injektoren)", "Zündkerzen", "Kraftstofffilter", "Ventile"],
+      "richtig": "Einspritzdüsen (Injektoren)",
+      "erklaerung": "Die Einspritzdüsen hängen am Kraftstoffverteiler. Das Motorsteuergerät öffnet sie elektrisch für Bruchteile einer Sekunde."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Beim Einschalten der Zündung summt es kurz hinten im Auto. Was ist das?",
+      "optionen": [
+        "Die Kraftstoffpumpe baut Druck auf.",
+        "Die Lichtmaschine lädt die Batterie.",
+        "Der Kühlerlüfter testet seine Funktion.",
+        "Das Getriebe wechselt in den Leerlauf."
+      ],
+      "richtig": "Die Kraftstoffpumpe baut Druck auf.",
+      "erklaerung": "Damit der Motor sofort anspringen kann, baut die Pumpe schon vor dem Start Druck auf. Bleibt das Summen plötzlich aus und springt der Motor nicht an, kann die Pumpe oder ihre Sicherung die Ursache sein.",
+      "hinweis_autor": "Nicht bei jedem Auto hörbar."
+    },
+    {
+      "typ": "info",
+      "titel": "Tankentlüftung",
+      "bild": "kraftstoffsystem",
+      "text": "Benzin verdunstet, und im Tank entstehen Dämpfe. Damit sie nicht in die Umwelt gelangen, werden sie im **Aktivkohlefilter** aufgefangen. Bei laufendem Motor saugt der Motor sie ab und verbrennt sie mit.\n\nDeshalb ist ein fest verschlossener **Tankdeckel** wichtig. Bei manchen Autos meldet sogar die Motorkontrollleuchte einen nicht richtig geschlossenen Deckel."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a6",
+      "bild": "kraftstoffsystem",
+      "frage": "Tippe auf das Bauteil, das die Benzindämpfe aus dem Tank auffängt.",
+      "richtig": "aktivkohlefilter",
+      "erklaerung": "Aktivkohle kann Benzindämpfe binden wie ein Schwamm. Der Motor saugt sie später ab und verbrennt sie."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a7",
+      "aussage": "Die Kraftstoffpumpe im Tank wird vom umgebenden Kraftstoff gekühlt.",
+      "richtig": true,
+      "erklaerung": "Deshalb raten viele Fachleute davon ab, ständig mit fast leerem Tank zu fahren. Die Pumpe kann dann wärmer werden, und Schmutz vom Tankboden wird eher angesaugt.",
+      "hinweis_autor": "Verbreitete Empfehlung; wie stark der Effekt ist, hängt von Bauart und Fahrweise ab."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a8",
+      "frage": "Welches Bauteil hat welche Aufgabe?",
+      "paare": [
+        { "links": "Kraftstoffpumpe", "rechts": "fördert den Kraftstoff" },
+        { "links": "Kraftstofffilter", "rechts": "hält Schmutz zurück" },
+        { "links": "Einspritzdüse", "rechts": "spritzt genau dosiert ein" },
+        { "links": "Aktivkohlefilter", "rechts": "fängt Benzindämpfe auf" }
+      ],
+      "erklaerung": "Wie in jedem Kreislauf, den du schon kennst: Pumpe, Filter, Verbraucher. Beim Kraftstoff kommt die Tankentlüftung dazu."
+    }
+  ]
+}

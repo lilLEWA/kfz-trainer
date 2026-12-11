@@ -1,0 +1,111 @@
+{
+  "titel": "Praxis: Zündkerzen",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Wann und welche?",
+      "text": "Zündkerzen verschleißen: Die Elektroden brennen ab, und der Funke wird schwächer. Gewechselt werden sie nach dem **Intervall des Herstellers** (Serviceheft).\n\nNimm nur die vom Hersteller vorgeschriebene Kerze. Kerzen unterscheiden sich in Gewinde, Länge, **Wärmewert** und **Elektrodenabstand**.\n\nBei manchen Motoren sind die Kerzen leicht zu erreichen. Bei vielen muss man aber erst Teile abbauen, dann ist es Werkstattarbeit."
+    },
+    {
+      "typ": "info",
+      "titel": "So läuft der Wechsel ab",
+      "text": "1. Nur bei **kaltem Motor** und **ausgeschalteter Zündung**. Das Gewinde im Zylinderkopf ist oft aus Aluminium und warm empfindlich.\n2. Zündspule abziehen, Schmutz um die Kerze entfernen, damit nichts in den Zylinder fällt.\n3. Alte Kerze mit der Zündkerzennuss herausdrehen.\n4. Neue Kerze zuerst **von Hand** eindrehen, damit sie nicht verkantet.\n5. Mit dem **Drehmoment nach Herstellerangabe** festziehen, Zündspule wieder aufstecken.",
+      "sicherheitshinweis": "Hochspannung: Zündspulen nur bei ausgeschalteter Zündung abziehen und aufstecken."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a1",
+      "frage": "Bring den Zündkerzenwechsel in die richtige Reihenfolge.",
+      "schritte": [
+        "Motor kalt, Zündung aus",
+        "Zündspule abziehen",
+        "Alte Kerze herausdrehen",
+        "Neue Kerze von Hand eindrehen",
+        "Mit Drehmoment festziehen",
+        "Zündspule aufstecken"
+      ],
+      "erklaerung": "Das Eindrehen von Hand ist der wichtigste Trick: So merkst du sofort, wenn die Kerze schief sitzt, bevor das Gewinde Schaden nimmt."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a2",
+      "frage": "Warum dreht man eine neue Zündkerze zuerst von Hand ein?",
+      "optionen": [
+        "Damit sie nicht verkantet und das Gewinde schont.",
+        "Damit sie sich beim Einschrauben schon aufwärmt.",
+        "Weil Werkzeug die Elektroden magnetisieren kann.",
+        "Damit der Elektrodenabstand größer wird."
+      ],
+      "richtig": "Damit sie nicht verkantet und das Gewinde schont.",
+      "erklaerung": "Ein schief eingedrehtes Gewinde im Zylinderkopf kann teuer werden. Von Hand spürst du einen Widerstand, bevor etwas kaputtgeht."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a3",
+      "aussage": "Zündkerzen wechselt man am besten direkt nach der Fahrt bei heißem Motor, dann gehen sie leichter heraus.",
+      "richtig": false,
+      "erklaerung": "Bei heißem Motor besteht Verbrennungsgefahr, und das oft aus Aluminium bestehende Gewinde im Zylinderkopf ist empfindlicher. Zündkerzen wechselt man bei kaltem Motor."
+    },
+    {
+      "typ": "info",
+      "titel": "Was das Kerzenbild verrät",
+      "text": "Das Aussehen der alten Kerze gibt Hinweise auf den Motorzustand:\n\n• **rehbraun bis grau:** normal\n• **schwarz, trocken verrußt:** zu fettes Gemisch oder viele Kurzstrecken\n• **schwarz, ölig:** Öl gelangt in den Brennraum\n• **weiß, glasig:** zu heiß, z. B. zu mager oder falscher Wärmewert\n\nDas sind Hinweise, keine sichere Diagnose."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a4",
+      "frage": "Welches Kerzenbild deutet worauf hin?",
+      "paare": [
+        { "links": "rehbraun", "rechts": "alles in Ordnung" },
+        { "links": "trocken verrußt", "rechts": "zu fett / Kurzstrecke" },
+        { "links": "ölig", "rechts": "Öl im Brennraum" },
+        { "links": "weiß, glasig", "rechts": "zu heiß" }
+      ],
+      "erklaerung": "Interessant ist auch der Vergleich der Kerzen untereinander: Sieht eine anders aus als die anderen, stimmt mit diesem Zylinder vermutlich etwas nicht."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Woher bekommst du die richtige Zündkerze für dein Auto?",
+      "optionen": [
+        "Aus den Herstellerangaben bzw. über die Fahrzeugdaten",
+        "Jede Kerze mit passendem Gewinde funktioniert",
+        "Die mit dem größten Elektrodenabstand nehmen",
+        "Die billigste aus dem Supermarkt-Regal"
+      ],
+      "richtig": "Aus den Herstellerangaben bzw. über die Fahrzeugdaten",
+      "erklaerung": "Teilehändler finden die passende Kerze über Fahrzeugschein-Daten oder die FIN. Eine falsche Kerze, z. B. mit falschem Wärmewert oder falscher Länge, kann den Motor schädigen."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a6",
+      "szenario": "Ein Benziner springt nicht an. Der Anlasser dreht normal schnell.",
+      "befunde": ["Der Tank ist halb voll.", "Beim Einschalten der Zündung ist das Summen der Kraftstoffpumpe nicht zu hören."],
+      "frage": "Welcher Bereich ist der wahrscheinlichste Verdacht?",
+      "optionen": [
+        "Die Kraftstoffversorgung",
+        "Die Batterie, sie ist sicher leer",
+        "Die Bremsanlage und ihre Leitungen",
+        "Der Kühlerlüfter und sein Relais"
+      ],
+      "richtig": "Die Kraftstoffversorgung",
+      "erklaerung": "Der Anlasser dreht normal, also reicht die Batterie. Fehlt das gewohnte Pumpensummen, kommt vermutlich kein Kraftstoff an. Zuerst die Sicherung der Kraftstoffpumpe prüfen (Betriebsanleitung), dann in die Werkstatt.",
+      "hinweis_autor": "Nicht bei jedem Auto ist das Pumpensummen hörbar – nur als Befund sinnvoll, wenn man es sonst hört."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a7",
+      "aussage": "Eine heruntergefallene Zündkerze sollte man nicht mehr einbauen, auch wenn sie unbeschädigt aussieht.",
+      "richtig": true,
+      "erklaerung": "Die Keramik des Isolators kann innen Risse bekommen, die man nicht sieht. Dann können Zündaussetzer entstehen, oder im schlimmsten Fall bricht ein Stück im Zylinder ab."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a8",
+      "text": "Zündkerzen wechselt man nur bei {{kaltem}} Motor und zieht sie mit dem {{Drehmoment}} nach Herstellerangabe fest.",
+      "ablenker": ["heißem", "Bauchgefühl"],
+      "erklaerung": "Zu locker kann die Kerze undicht werden und überhitzen, zu fest kann das Gewinde im Zylinderkopf beschädigt werden."
+    }
+  ]
+}

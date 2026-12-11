@@ -1,0 +1,93 @@
+{
+  "titel": "Zündspule und Zündkerze",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Aus 12 Volt wird ein Funke",
+      "text": "Damit an der Zündkerze ein Funke überspringt, braucht es eine sehr hohe Spannung: **mehrere zehntausend Volt**. Die erzeugt die **Zündspule** aus den 12 Volt des Bordnetzes.\n\nHeute sitzt meist auf jeder Zündkerze eine eigene **Einzelfunkenspule**. Wann sie zündet, bestimmt das **Motorsteuergerät**.",
+      "sicherheitshinweis": "Die Zündanlage arbeitet mit lebensgefährlicher Hochspannung. Bei laufendem Motor oder eingeschalteter Zündung keine Zündspulen, Kabel oder Kerzenstecker anfassen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "Welche Aufgabe hat die Zündspule?",
+      "optionen": [
+        "Sie erzeugt die Hochspannung für den Funken.",
+        "Sie speichert Strom für den Motorstart.",
+        "Sie spritzt Kraftstoff in den Zylinder.",
+        "Sie misst die Temperatur im Brennraum."
+      ],
+      "richtig": "Sie erzeugt die Hochspannung für den Funken.",
+      "erklaerung": "Die Zündspule ist ein Transformator. Aus 12 Volt macht sie im richtigen Moment einen kurzen Hochspannungsimpuls."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "Die Spannung an der Zündkerze ist ungefährlich, weil das Bordnetz nur 12 Volt hat.",
+      "richtig": false,
+      "erklaerung": "Die Zündspule wandelt die 12 Volt in mehrere zehntausend Volt um. Ein Schlag davon ist sehr schmerzhaft und kann gefährlich sein, besonders für Menschen mit Herzproblemen oder Herzschrittmacher.",
+      "sicherheitshinweis": "Zündanlage nur bei ausgeschalteter Zündung anfassen."
+    },
+    {
+      "typ": "info",
+      "titel": "So ist eine Zündkerze aufgebaut",
+      "bild": "zuendkerze",
+      "text": "Oben ist der **Anschluss**, auf den die Zündspule gesteckt wird. Der weiße **Isolator** aus Keramik verhindert, dass die Hochspannung nach außen überspringt.\n\nMit dem **Sechskant** wird die Kerze ein- und ausgeschraubt, das **Gewinde** sitzt im Zylinderkopf. Unten springt der Funke von der **Mittelelektrode** zur **Masseelektrode** über."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a3",
+      "bild": "zuendkerze",
+      "frage": "Tippe auf die Mittelelektrode.",
+      "richtig": "mittelelektrode",
+      "erklaerung": "Die Mittelelektrode führt die Hochspannung bis in den Brennraum. Von ihrer Spitze springt der Funke zur Masseelektrode.",
+      "erklaerungen_falsch": {
+        "masseelektrode": "Das ist die Masseelektrode, der gebogene Haken. Die Mittelelektrode ist der kurze Stift in der Mitte."
+      }
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a4",
+      "bild": "zuendkerze",
+      "frage": "Wo setzt man den Zündkerzenschlüssel an? Tippe darauf.",
+      "richtig": "sechskant",
+      "erklaerung": "Am Sechskant. Spezielle Zündkerzennüsse haben innen einen Gummi, der die Kerze festhält und den empfindlichen Isolator schützt."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a5",
+      "bild": "zuendkerze",
+      "markiert": "isolator",
+      "optionen": ["Isolator (Keramik)", "Gewinde", "Sechskant", "Masseelektrode"],
+      "richtig": "Isolator (Keramik)",
+      "erklaerung": "Die Keramik isoliert die Hochspannung. Sie ist hart, aber spröde. Fällt eine Kerze herunter, kann sie innen einen Riss bekommen, den man nicht sieht."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a6",
+      "frage": "Welcher Teil der Zündkerze hat welche Aufgabe?",
+      "paare": [
+        { "links": "Isolator", "rechts": "verhindert Überschläge nach außen" },
+        { "links": "Sechskant", "rechts": "zum Ein- und Ausschrauben" },
+        { "links": "Gewinde", "rechts": "hält die Kerze im Zylinderkopf" },
+        { "links": "Elektroden", "rechts": "zwischen ihnen springt der Funke" }
+      ],
+      "erklaerung": "Der Abstand zwischen Mittel- und Masseelektrode ist genau festgelegt. Er wird mit der Zeit durch Abbrand größer, deshalb wechselt man Zündkerzen regelmäßig."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a7",
+      "text": "Die {{Zündspule}} erzeugt die Hochspannung. Der Funke springt von der Mittelelektrode zur {{Masseelektrode}}.",
+      "ablenker": ["Lichtmaschine", "Glühkerze"],
+      "erklaerung": "Die Masseelektrode ist mit dem Gehäuse der Kerze verbunden und damit mit dem Motorblock, also Masse. So schließt sich der Stromkreis über den Funken."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a8",
+      "aussage": "Bei vielen modernen Ottomotoren sitzt auf jeder Zündkerze eine eigene Zündspule.",
+      "richtig": true,
+      "erklaerung": "Diese Einzelfunkenspulen ersetzen die früher üblichen Zündkabel und den Zündverteiler. Fällt eine aus, fehlt der Funke nur in einem Zylinder."
+    }
+  ]
+}

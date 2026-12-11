@@ -1,0 +1,108 @@
+{
+  "titel": "Abschlusstest: Gemischbildung & Einspritzung",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "auswahl",
+      "id": "t1",
+      "frage": "Was bedeutet λ = 1?",
+      "optionen": [
+        "Ideales Verhältnis von Luft und Kraftstoff",
+        "Ein Liter Kraftstoff auf ein Liter Luft",
+        "Der Motor läuft im ersten Gang",
+        "Die Lambdasonde ist ausgefallen"
+      ],
+      "richtig": "Ideales Verhältnis von Luft und Kraftstoff",
+      "erklaerung": "Bei Benzin sind das etwa 14,7 kg Luft pro kg Kraftstoff."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "t2",
+      "frage": "Was gehört zusammen?",
+      "paare": [
+        { "links": "fett", "rechts": "zu viel Kraftstoff" },
+        { "links": "mager", "rechts": "zu viel Luft" },
+        { "links": "Lambdasonde", "rechts": "misst im Abgas" }
+      ],
+      "erklaerung": "Das Steuergerät nutzt das Signal der Lambdasonde, um das Gemisch laufend nachzuregeln."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t3",
+      "bild": "einspritzarten",
+      "frage": "Tippe auf die Direkteinspritzung.",
+      "richtig": "direkt",
+      "erklaerung": "Bei der Direkteinspritzung spritzt die Düse direkt in den Brennraum."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t4",
+      "aussage": "Der Luftmassenmesser sitzt in der Abgasanlage.",
+      "richtig": false,
+      "erklaerung": "Der Luftmassenmesser sitzt im Ansaugweg hinter dem Luftfilter. In der Abgasanlage sitzt die Lambdasonde."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t5",
+      "frage": "Woraus berechnet das Steuergerät die Einspritzmenge?",
+      "optionen": [
+        "Aus den Signalen vieler Sensoren",
+        "Nur aus der Uhrzeit",
+        "Aus dem Füllstand des Tanks",
+        "Aus dem Reifendruck"
+      ],
+      "richtig": "Aus den Signalen vieler Sensoren",
+      "erklaerung": "Dazu gehören angesaugte Luft, Drehzahl, Temperatur, Gaspedalstellung und Lambdasonde."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "t6",
+      "text": "Ein Dieselmotor arbeitet mit {{Luftüberschuss}} und regelt seine Leistung vor allem über die {{Kraftstoffmenge}}.",
+      "ablenker": ["Luftmangel", "Zündspannung"],
+      "erklaerung": "Beim Ottomotor wird dagegen vor allem die Luftmenge über die Drosselklappe geregelt."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t7",
+      "szenario": "Ein Benziner verbraucht plötzlich mehr und rußt beim Gasgeben schwarz.",
+      "frage": "Was ist am wahrscheinlichsten?",
+      "optionen": [
+        "Das Gemisch ist zu fett",
+        "Das Gemisch ist zu mager",
+        "Kühlmittel verbrennt",
+        "Der Reifendruck ist zu niedrig"
+      ],
+      "richtig": "Das Gemisch ist zu fett",
+      "erklaerung": "Ruß entsteht, wenn zu viel Kraftstoff für die vorhandene Luft eingespritzt wird. Ursache in der Werkstatt per Fehlerspeicher und Messungen suchen lassen."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "t8",
+      "frage": "Welches Bauteil hat welche Aufgabe?",
+      "paare": [
+        { "links": "Turbine", "rechts": "nutzt die Abgasenergie" },
+        { "links": "Verdichter", "rechts": "presst Luft in den Motor" },
+        { "links": "Ladeluftkühler", "rechts": "macht die Luft dichter" }
+      ],
+      "erklaerung": "Turbine und Verdichter sitzen beim Turbolader auf einer gemeinsamen Welle."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t9",
+      "aussage": "Bei der Common-Rail-Einspritzung kann ein Injektor mehrmals pro Arbeitstakt einspritzen.",
+      "richtig": true,
+      "erklaerung": "Zum Beispiel mit Vor-, Haupt- und Nacheinspritzung. Das macht den Diesel leiser und sauberer."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "t10",
+      "bild": "einspritzarten",
+      "markiert": "direkt",
+      "frage": "Welche Einspritzart ist markiert?",
+      "optionen": ["Direkteinspritzung", "Saugrohreinspritzung", "Vergaser", "Glühkerzen-Einspritzung"],
+      "richtig": "Direkteinspritzung",
+      "erklaerung": "Die Düse ragt in den Brennraum, der Strahl geht direkt in den Zylinder."
+    }
+  ]
+}

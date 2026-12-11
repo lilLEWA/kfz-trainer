@@ -1,0 +1,116 @@
+{
+  "titel": "Zündzeitpunkt, Klopfen und Aussetzer",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Zünden, bevor der Kolben oben ist",
+      "text": "Die Verbrennung braucht etwas Zeit, um sich im Brennraum auszubreiten. Deshalb zündet die Kerze schon **kurz vor dem oberen Totpunkt (OT)**. Der höchste Druck entsteht dann kurz **nach** OT, genau dann, wenn er den Kolben am besten nach unten drücken kann.\n\nBei hoher Drehzahl bleibt weniger Zeit. Deshalb zündet das Steuergerät dann noch **früher**."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "Warum wird kurz vor dem oberen Totpunkt gezündet?",
+      "optionen": [
+        "Damit der höchste Druck kurz nach OT entsteht.",
+        "Damit das Einlassventil noch offen ist.",
+        "Damit der Kolben schneller nach oben läuft.",
+        "Damit die Zündkerze länger abkühlen kann."
+      ],
+      "richtig": "Damit der höchste Druck kurz nach OT entsteht.",
+      "erklaerung": "Die Flamme braucht einige tausendstel Sekunden, um sich auszubreiten. Mit dem Vorlauf trifft der Druckhöhepunkt genau den richtigen Moment."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "Bei höherer Drehzahl zündet das Steuergerät früher.",
+      "richtig": true,
+      "erklaerung": "Bei hoher Drehzahl bewegt sich der Kolben schneller. Damit die Verbrennung trotzdem rechtzeitig ihren Höhepunkt erreicht, muss früher gezündet werden."
+    },
+    {
+      "typ": "info",
+      "titel": "Klopfen und Klopfsensor",
+      "text": "Zündet zu früh oder ist der Kraftstoff nicht klopffest genug, kann sich ein Teil des Gemischs **unkontrolliert selbst entzünden**. Das nennt man **Klopfen**. Es klingt wie ein helles Klingeln und kann Kolben und Zylinderkopf schädigen.\n\nDer **Klopfsensor** am Motorblock „hört“ das Klopfen. Das Steuergerät stellt dann den Zündzeitpunkt etwas **später**, bis das Klopfen aufhört."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a3",
+      "frage": "Was macht das Steuergerät, wenn der Klopfsensor Klopfen meldet?",
+      "optionen": [
+        "Es zündet etwas später.",
+        "Es zündet noch früher.",
+        "Es schaltet den Motor ab.",
+        "Es spritzt kein Öl mehr ein."
+      ],
+      "richtig": "Es zündet etwas später.",
+      "erklaerung": "Ein späterer Zündzeitpunkt senkt die Spitzentemperatur und den Spitzendruck, und das Klopfen verschwindet. Dabei geht etwas Leistung verloren, aber der Motor ist geschützt."
+    },
+    {
+      "typ": "info",
+      "titel": "Zündaussetzer",
+      "text": "Fehlt in einem Zylinder der Funke, verbrennt dort kein Gemisch. Typische Folgen:\n\n• Der Motor **ruckelt** und läuft unrund, die Leistung fehlt.\n• Die **Motorkontrollleuchte** geht an, bei vielen Autos **blinkt** sie.\n• Unverbrannter Kraftstoff gelangt in den **Katalysator** und kann ihn überhitzen und beschädigen.\n\nUrsachen sind oft eine verschlissene Zündkerze oder eine defekte Zündspule.",
+      "hinweis_autor": "Blinkende Motorkontrollleuchte bei Aussetzern: bei vielen, nicht allen Herstellern."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a4",
+      "szenario": "Der Motor ruckelt plötzlich stark beim Beschleunigen, die Motorkontrollleuchte blinkt.",
+      "frage": "Was ist richtig?",
+      "optionen": [
+        "Vorsichtig fahren bzw. anhalten, bald in die Werkstatt",
+        "Vollgas geben, damit sich die Kerzen freibrennen",
+        "Ignorieren, solange der Motor noch läuft",
+        "Den Fehlerspeicher löschen und normal weiterfahren"
+      ],
+      "richtig": "Vorsichtig fahren bzw. anhalten, bald in die Werkstatt",
+      "erklaerung": "Eine blinkende Motorkontrollleuchte zeigt bei vielen Autos Zündaussetzer an. Unverbrannter Kraftstoff kann den Katalysator in kurzer Zeit zerstören. Last vermeiden, Betriebsanleitung lesen und zeitnah in die Werkstatt."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a5",
+      "frage": "Was gehört zusammen?",
+      "paare": [
+        { "links": "Zündzeitpunkt", "rechts": "kurz vor dem oberen Totpunkt" },
+        { "links": "Klopfen", "rechts": "unkontrollierte Selbstzündung" },
+        { "links": "Klopfsensor", "rechts": "hört Klopfen am Motorblock" },
+        { "links": "Zündaussetzer", "rechts": "Funke fehlt, Motor ruckelt" }
+      ],
+      "erklaerung": "Klopfen und Zündaussetzer sind zwei verschiedene Probleme: beim einen zündet es unkontrolliert, beim anderen gar nicht."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a6",
+      "frage": "Warum können Zündaussetzer den Katalysator schädigen?",
+      "optionen": [
+        "Unverbrannter Kraftstoff verbrennt im Katalysator.",
+        "Der Katalysator bekommt zu wenig Kühlmittel.",
+        "Die Zündspule schickt Strom in den Auspuff.",
+        "Der Katalysator friert ohne Abgas ein."
+      ],
+      "richtig": "Unverbrannter Kraftstoff verbrennt im Katalysator.",
+      "erklaerung": "Der heiße Katalysator entzündet das unverbrannte Gemisch. Dabei kann er so heiß werden, dass sein Inneres schmilzt. Das ist eine teure Reparatur."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a7",
+      "text": "Klopft der Motor, stellt das Steuergerät den Zündzeitpunkt {{später}}. Klopfen kann durch Benzin mit zu niedriger {{Oktanzahl}} entstehen.",
+      "ablenker": ["früher", "Viskosität"],
+      "erklaerung": "Deshalb ist die vorgeschriebene Mindest-Oktanzahl wichtig. Mit ihr bleibt die Verbrennung kontrolliert."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a8",
+      "szenario": "Ein Vierzylinder-Benziner läuft im Leerlauf unrund. Die Werkstatt liest aus: „Zündaussetzer Zylinder 3“.",
+      "befunde": ["Alle Zylinder haben eine eigene Zündspule.", "Nach dem Tausch der Zündspulen von Zylinder 3 und 2 meldet das Steuergerät: „Zündaussetzer Zylinder 2“."],
+      "frage": "Was ist die wahrscheinlichste Ursache?",
+      "optionen": [
+        "Die umgesteckte Zündspule",
+        "Die Zündkerze von Zylinder 3",
+        "Die Kraftstoffpumpe im Tank",
+        "Der Kühlerlüfter am Kühler"
+      ],
+      "richtig": "Die umgesteckte Zündspule",
+      "erklaerung": "Der Fehler „wandert“ mit der Spule mit. Also liegt er an der Spule, nicht am Zylinder. Mit diesem einfachen Tauschtest grenzen Werkstätten Fehler gezielt ein, statt Teile auf Verdacht zu kaufen."
+    }
+  ]
+}

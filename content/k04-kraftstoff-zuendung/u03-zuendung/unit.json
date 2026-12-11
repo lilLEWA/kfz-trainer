@@ -1,0 +1,12 @@
+{
+  "titel": "Zündung & Diagnose",
+  "beschreibung": "Zündspule und Zündkerze, Zündzeitpunkt und Klopfen, Zündaussetzer erkennen – und Zündkerzen in der Praxis.",
+  "quellen": "Grundlagenwissen zur Zündanlage des Ottomotors (Einzelfunkenspulen, Zündzeitpunkt, Klopfregelung, Zündkerzenbilder), wie es in Ausbildungs-Fachbüchern (z. B. „Fachkunde Kraftfahrzeugtechnik“) und Unterlagen von Zündkerzenherstellern behandelt wird. Erstellt aus dem Trainingswissen der KI (Claude). Die Zeichnung „zuendkerze“ ist vereinfacht. Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "Zündspannung („mehrere zehntausend Volt“).",
+    "Deutung der Zündkerzenbilder (rehbraun, verrußt, verölt, weiß) – das sind typische Hinweise, keine sicheren Diagnosen.",
+    "Zündkerzenwechsel bei deinem Auto: Intervall, richtige Kerze, Drehmoment, Zugänglichkeit – Herstellerangaben.",
+    "Blinkende Motorkontrollleuchte bei Zündaussetzern – gilt für viele, nicht alle Hersteller."
+  ],
+  "lektionen": ["l01-zuendanlage", "l02-zuendzeitpunkt", "l03-praxis-zuendkerzen"]
+}

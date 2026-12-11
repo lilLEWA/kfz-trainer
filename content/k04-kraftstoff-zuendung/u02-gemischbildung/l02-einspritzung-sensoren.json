@@ -1,0 +1,104 @@
+{
+  "titel": "Einspritzung und Sensoren",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Saugrohr oder direkt?",
+      "bild": "einspritzarten",
+      "text": "**Saugrohreinspritzung:** Die Einspritzdüse spritzt das Benzin in den Einlasskanal, vor das Einlassventil. Luft und Benzin strömen schon gemischt in den Zylinder.\n\n**Direkteinspritzung:** Die Einspritzdüse ragt direkt in den Brennraum, mit deutlich höherem Druck. Das erlaubt eine genauere Dosierung und spart Kraftstoff. Beim Diesel ist die Direkteinspritzung heute Standard."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a1",
+      "bild": "einspritzarten",
+      "frage": "Tippe auf den Motor mit Direkteinspritzung.",
+      "richtig": "direkt",
+      "erklaerung": "Bei B ragt die Einspritzdüse direkt in den Brennraum, und der Strahl geht in den Zylinder.",
+      "erklaerungen_falsch": {
+        "saugrohr": "Bei A spritzt die Düse in den Einlasskanal, vor das Ventil. Das ist Saugrohreinspritzung."
+      }
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a2",
+      "bild": "einspritzarten",
+      "markiert": "saugrohr",
+      "frage": "Welche Einspritzart ist markiert?",
+      "optionen": ["Saugrohreinspritzung", "Direkteinspritzung", "Common-Rail-Diesel", "Vergaser"],
+      "richtig": "Saugrohreinspritzung",
+      "erklaerung": "Die Düse sitzt im Einlasskanal, das Benzin wird vor dem Einlassventil eingespritzt."
+    },
+    {
+      "typ": "info",
+      "titel": "Das Steuergerät rechnet mit",
+      "text": "Wie viel Kraftstoff wann eingespritzt wird, berechnet das **Motorsteuergerät**. Dafür nutzt es viele **Sensoren**:\n\n• **Luftmassenmesser** (oder Saugrohrdrucksensor): wie viel Luft angesaugt wird\n• **Kurbelwellensensor**: Drehzahl und Stellung der Kurbelwelle\n• **Kühlmitteltemperatur**: Ist der Motor kalt oder warm?\n• **Gaspedal**: Wie viel Leistung will der Fahrer?\n• **Lambdasonde**: Wie gut war die Verbrennung?\n\nBeim Ottomotor regelt die **Drosselklappe** die angesaugte Luftmenge."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a3",
+      "frage": "Welcher Sensor meldet was?",
+      "paare": [
+        { "links": "Luftmassenmesser", "rechts": "angesaugte Luft" },
+        { "links": "Kurbelwellensensor", "rechts": "Drehzahl" },
+        { "links": "Temperaturfühler", "rechts": "Motor kalt oder warm" },
+        { "links": "Gaspedalsensor", "rechts": "Leistungswunsch" }
+      ],
+      "erklaerung": "Fällt einer dieser Sensoren aus, läuft der Motor oft schlecht oder im Notlauf, und die Motorkontrollleuchte geht an."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a4",
+      "frage": "Welcher Sensor misst, wie viel Luft der Motor ansaugt?",
+      "optionen": ["Der Luftmassenmesser", "Die Lambdasonde", "Der Klopfsensor", "Der Öldruckschalter"],
+      "richtig": "Der Luftmassenmesser",
+      "erklaerung": "Er sitzt hinter dem Luftfilter im Ansaugweg. Die Lambdasonde misst dagegen erst im Abgas, wie gut die Verbrennung war."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a5",
+      "aussage": "Beim Ottomotor regelt die Drosselklappe die angesaugte Luftmenge und damit die Leistung.",
+      "richtig": true,
+      "erklaerung": "Heute wird sie meist elektronisch vom Gaspedal gesteuert („E-Gas“). Die passende Kraftstoffmenge rechnet das Steuergerät dazu."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a6",
+      "frage": "Warum spritzt das Steuergerät bei kaltem Motor etwas mehr Kraftstoff ein?",
+      "optionen": [
+        "Ein Teil schlägt sich an kalten Wänden nieder.",
+        "Damit der Motor schneller Öl verbraucht.",
+        "Weil kalte Luft weniger Sauerstoff enthält.",
+        "Damit die Lambdasonde schneller abkühlt."
+      ],
+      "richtig": "Ein Teil schlägt sich an kalten Wänden nieder.",
+      "erklaerung": "An kalten Oberflächen verdampft Kraftstoff schlecht. Damit trotzdem genug zündfähiges Gemisch im Zylinder ist, wird beim Kaltstart etwas mehr eingespritzt. Das ist ein Grund, warum Kurzstrecken mehr verbrauchen.",
+      "erklaerungen_falsch": {
+        "Weil kalte Luft weniger Sauerstoff enthält.": "Kalte Luft ist sogar dichter und enthält pro Liter mehr Sauerstoff."
+      }
+    },
+    {
+      "typ": "diagnose",
+      "id": "a7",
+      "szenario": "Der Motor nimmt schlecht Gas, ruckelt beim Beschleunigen und die Motorkontrollleuchte leuchtet.",
+      "befunde": ["Der Fehlerspeicher meldet: „Luftmassenmesser – Signal unplausibel“."],
+      "frage": "Was ist der sinnvollste nächste Schritt?",
+      "optionen": [
+        "Sensor und Leitungen gezielt prüfen lassen",
+        "Sofort alle Sensoren auf Verdacht tauschen",
+        "Fehlerspeicher löschen und weiterfahren",
+        "Mehr Super Plus tanken, das hilft"
+      ],
+      "richtig": "Sensor und Leitungen gezielt prüfen lassen",
+      "erklaerung": "Der Eintrag zeigt die Richtung, beweist aber noch nicht, dass der Sensor selbst defekt ist. Ursache kann auch ein Stecker, ein Kabel oder eine undichte Stelle im Ansaugweg sein. Erst prüfen, dann tauschen."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a8",
+      "bild": "einspritzarten",
+      "frage": "Bei welchem Motor wird das Benzin vor das Einlassventil gespritzt? Tippe darauf.",
+      "richtig": "saugrohr",
+      "erklaerung": "Bei der Saugrohreinspritzung (A) spritzt die Düse in den Einlasskanal. Erst beim Öffnen des Ventils gelangt das Gemisch in den Zylinder."
+    }
+  ]
+}

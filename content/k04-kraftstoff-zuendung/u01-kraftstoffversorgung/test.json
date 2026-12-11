@@ -1,0 +1,112 @@
+{
+  "titel": "Abschlusstest: Kraftstoffversorgung",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "reihenfolge",
+      "id": "t1",
+      "frage": "Bring den Weg des Kraftstoffs in die richtige Reihenfolge.",
+      "schritte": ["Tank", "Kraftstoffpumpe", "Kraftstofffilter", "Einspritzdüse"],
+      "erklaerung": "Vor den Einspritzdüsen verteilt noch der Kraftstoffverteiler (Rail) den Kraftstoff."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t2",
+      "bild": "kraftstoffsystem",
+      "frage": "Tippe auf den Kraftstoffverteiler (Rail).",
+      "richtig": "kraftstoffverteiler",
+      "erklaerung": "Das Rohr über den Einspritzdüsen verteilt den Kraftstoff auf alle Zylinder."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "t3",
+      "bild": "kraftstoffsystem",
+      "markiert": "aktivkohlefilter",
+      "optionen": ["Aktivkohlefilter (Tankentlüftung)", "Kraftstofffilter", "Kraftstoffpumpe (im Tank)", "Luftfilter"],
+      "richtig": "Aktivkohlefilter (Tankentlüftung)",
+      "erklaerung": "Er fängt die Benzindämpfe aus dem Tank auf. Der Motor saugt sie später ab und verbrennt sie."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t4",
+      "frage": "Was bedeutet die Angabe „E10“ an der Zapfsäule?",
+      "optionen": [
+        "Benzin mit bis zu 10 % Ethanol",
+        "Benzin mit 10 Oktan mehr",
+        "Diesel für Temperaturen bis −10 °C",
+        "Benzin, das 10 Jahre haltbar ist"
+      ],
+      "richtig": "Benzin mit bis zu 10 % Ethanol",
+      "erklaerung": "Ob dein Auto E10 verträgt, steht in der Betriebsanleitung bzw. beim Hersteller."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t5",
+      "aussage": "Die vorgeschriebene Mindest-Oktanzahl darf man unterschreiten, wenn man vorsichtig fährt.",
+      "richtig": false,
+      "erklaerung": "Zu wenig Oktan kann zu Klopfen und Motorschäden führen. Mehr Oktan als vorgeschrieben ist erlaubt, weniger nicht."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t6",
+      "szenario": "Bei starkem Frost geht ein Diesel während der Fahrt aus und springt danach nicht mehr an.",
+      "frage": "Was ist ein typischer Verdacht?",
+      "optionen": [
+        "Paraffin hat den Filter zugesetzt",
+        "Die Zündspule ist eingefroren",
+        "Das Kühlmittel ist zu warm",
+        "Der Ölfilter ist zu neu"
+      ],
+      "richtig": "Paraffin hat den Filter zugesetzt",
+      "erklaerung": "Nicht ausreichend kältefester Diesel flockt aus und verstopft den Kraftstofffilter. Wärme hilft, eventuell muss der Filter getauscht werden."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t7",
+      "aussage": "In einer Common-Rail-Einspritzanlage herrscht ein Druck von über 2000 bar.",
+      "richtig": true,
+      "erklaerung": "Deshalb darf man an Hochdruckleitungen nie bei laufendem Motor hantieren.",
+      "sicherheitshinweis": "Ein austretender Strahl kann die Haut durchdringen."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "t8",
+      "frage": "Welches Bauteil hat welche Aufgabe?",
+      "paare": [
+        { "links": "Kraftstoffpumpe", "rechts": "fördert und baut Druck auf" },
+        { "links": "Kraftstofffilter", "rechts": "schützt die Einspritzdüsen" },
+        { "links": "Tankdeckel", "rechts": "hält Dämpfe im System" }
+      ],
+      "erklaerung": "Ein nicht richtig geschlossener Tankdeckel kann bei manchen Autos sogar die Motorkontrollleuchte auslösen."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t9",
+      "szenario": "Unter dem geparkten Auto bildet sich eine Pfütze, die stark nach Benzin riecht.",
+      "frage": "Was ist richtig?",
+      "optionen": [
+        "Nicht fahren, Zündquellen fern, Hilfe rufen",
+        "Schnell zur nächsten Tankstelle fahren",
+        "Die Pfütze mit Wasser wegspülen und fahren",
+        "Motor starten, damit der Druck sinkt"
+      ],
+      "richtig": "Nicht fahren, Zündquellen fern, Hilfe rufen",
+      "erklaerung": "Auslaufender Kraftstoff ist eine Brandgefahr und gehört sofort in Fachhände.",
+      "sicherheitshinweis": "Kein Feuer, nicht rauchen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t10",
+      "frage": "Was solltest du beim Tanken vor allem prüfen, um teure Fehler zu vermeiden?",
+      "optionen": [
+        "Die Sorte auf der Zapfpistole",
+        "Die Farbe des Kraftstoffs",
+        "Den Reifendruck",
+        "Den Ölstand"
+      ],
+      "richtig": "Die Sorte auf der Zapfpistole",
+      "erklaerung": "Falsch getankter Kraftstoff kann teure Schäden verursachen. Ein kurzer Blick vor dem Tanken genügt."
+    }
+  ]
+}

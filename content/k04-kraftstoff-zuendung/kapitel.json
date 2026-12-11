@@ -1,0 +1,5 @@
+{
+  "titel": "Kraftstoff, Einspritzung & Zündung",
+  "beschreibung": "Wie der Kraftstoff vom Tank in den Zylinder kommt, wie Luft und Kraftstoff richtig gemischt werden und wie der Zündfunke entsteht – mit Diagnose und Zündkerzen-Praxis.",
+  "units": ["u01-kraftstoffversorgung", "u02-gemischbildung", "u03-zuendung"]
+}

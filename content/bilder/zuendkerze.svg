@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-70 0 460 300">
+  <!-- Aufbau einer Zündkerze (Seitenansicht, stark vereinfacht). Oben steckt die Zündspule auf,
+       unten ragen die Elektroden in den Brennraum. Der Funke springt zwischen Mittel- und
+       Masseelektrode über (Elektrodenabstand). -->
+
+  <!-- Anschluss -->
+  <g data-teil="anschluss" data-name="Anschluss (Kontakt zur Zündspule)">
+    <rect class="hit" x="100" y="10" width="40" height="38" />
+    <rect class="s-dunkel" x="112" y="16" width="16" height="30" rx="3" />
+  </g>
+
+  <!-- Isolator (Keramik) mit Rippen -->
+  <g data-teil="isolator" data-name="Isolator (Keramik)">
+    <path d="M104,46 L136,46 L140,140 L100,140 Z" />
+    <line x1="102" y1="66" x2="138" y2="66" stroke-width="1.5" />
+    <line x1="101" y1="82" x2="139" y2="82" stroke-width="1.5" />
+    <line x1="101" y1="98" x2="139" y2="98" stroke-width="1.5" />
+  </g>
+
+  <!-- Sechskant -->
+  <g data-teil="sechskant" data-name="Sechskant (für den Zündkerzenschlüssel)">
+    <rect class="s-dunkel" x="90" y="140" width="60" height="30" rx="2" />
+    <line x1="110" y1="140" x2="110" y2="170" stroke-width="1.5" />
+    <line x1="130" y1="140" x2="130" y2="170" stroke-width="1.5" />
+  </g>
+
+  <!-- Gewinde -->
+  <g data-teil="gewinde" data-name="Gewinde">
+    <rect x="100" y="170" width="40" height="70" />
+    <line x1="100" y1="180" x2="140" y2="174" stroke-width="1.5" />
+    <line x1="100" y1="192" x2="140" y2="186" stroke-width="1.5" />
+    <line x1="100" y1="204" x2="140" y2="198" stroke-width="1.5" />
+    <line x1="100" y1="216" x2="140" y2="210" stroke-width="1.5" />
+    <line x1="100" y1="228" x2="140" y2="222" stroke-width="1.5" />
+  </g>
+
+  <!-- Mittelelektrode -->
+  <g data-teil="mittelelektrode" data-name="Mittelelektrode">
+    <rect class="hit" x="80" y="236" width="49" height="40" />
+    <rect class="s-dunkel" x="116" y="240" width="8" height="22" />
+  </g>
+
+  <!-- Masseelektrode -->
+  <g data-teil="masseelektrode" data-name="Masseelektrode">
+    <rect class="hit" x="129" y="236" width="45" height="56" />
+    <path class="s-dunkel" d="M134,240 L141,240 L141,278 L108,278 L108,271 L134,271 Z" />
+  </g>
+
+  <g class="beschriftung">
+    <line x1="130" y1="28" x2="200" y2="28" /><text x="204" y="32">Anschluss (zur Zündspule)</text>
+    <line x1="138" y1="90" x2="200" y2="90" /><text x="204" y="94">Isolator (Keramik)</text>
+    <line x1="150" y1="155" x2="200" y2="155" /><text x="204" y="159">Sechskant</text>
+    <line x1="140" y1="205" x2="200" y2="205" /><text x="204" y="209">Gewinde</text>
+    <line x1="120" y1="252" x2="60" y2="252" /><text x="56" y="256" text-anchor="end">Mittelelektrode</text>
+    <line x1="141" y1="275" x2="200" y2="275" /><text x="204" y="279">Masseelektrode</text>
+    <line x1="120" y1="267" x2="70" y2="290" /><text x="66" y="294" text-anchor="end">Funkenstrecke</text>
+  </g>
+</svg>

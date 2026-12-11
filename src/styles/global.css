@@ -36,6 +36,7 @@
   --schema-oil: #fbbf24;
   --schema-air: #dbeafe;
   --schema-coolant: #3b82f6;
+  --schema-fuel: #8b5cf6;
 
   --radius: 16px;
   --max-width: 560px;
@@ -74,6 +75,7 @@
     --schema-oil: #b45309;
     --schema-air: #1e3a5f;
     --schema-coolant: #60a5fa;
+    --schema-fuel: #a78bfa;
   }
 }
 
@@ -713,7 +715,7 @@ button:disabled {
   stroke-linecap: round;
 }
 /* Flächen von Bauteilen */
-.schema [data-teil] :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-oel):not(.s-kanal):not(.s-luft):not(.s-dunkel):not(.s-pfeil):not(.s-leitung):not(.s-kuehl) {
+.schema [data-teil] :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-oel):not(.s-kanal):not(.s-luft):not(.s-dunkel):not(.s-pfeil):not(.s-leitung):not(.s-kuehl):not(.s-kraftstoff) {
   fill: var(--schema-fill);
 }
 .schema .s-pfeil {
@@ -743,6 +745,12 @@ button:disabled {
   stroke: var(--schema-coolant);
   stroke-width: 6;
 }
+/* Kraftstoff (violett – bewusst keine Farbe, die schon „richtig/falsch“ oder Öl bedeutet) */
+.schema .s-kraftstoff {
+  fill: none;
+  stroke: var(--schema-fuel);
+  stroke-width: 5;
+}
 .schema .s-symbol {
   fill: none;
   stroke-width: 1.5;
@@ -771,11 +779,11 @@ button:disabled {
 .schema [data-teil].is-markiert :is(rect, circle, ellipse, path, polygon, line):not(.hit) {
   stroke: var(--accent);
 }
-.schema [data-teil].is-gewaehlt :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-kanal):not(.s-leitung):not(.s-kuehl) {
+.schema [data-teil].is-gewaehlt :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-kanal):not(.s-leitung):not(.s-kuehl):not(.s-kraftstoff) {
   fill: var(--accent-soft);
 }
 /* Markiert: kräftige Kontur, helle Füllung – Details bleiben erkennbar */
-.schema [data-teil].is-markiert :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-kanal):not(.s-leitung):not(.s-kuehl) {
+.schema [data-teil].is-markiert :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-kanal):not(.s-leitung):not(.s-kuehl):not(.s-kraftstoff) {
   fill: var(--accent-soft);
 }
 .schema [data-teil].is-markiert :is(rect, circle, ellipse, path, polygon, line):not(.hit) {
@@ -784,13 +792,13 @@ button:disabled {
 .schema [data-teil].is-richtig :is(rect, circle, ellipse, path, polygon, line):not(.hit) {
   stroke: var(--ok);
 }
-.schema [data-teil].is-richtig :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-kanal):not(.s-leitung):not(.s-kuehl) {
+.schema [data-teil].is-richtig :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-kanal):not(.s-leitung):not(.s-kuehl):not(.s-kraftstoff) {
   fill: var(--ok-bg);
 }
 .schema [data-teil].is-falsch :is(rect, circle, ellipse, path, polygon, line):not(.hit) {
   stroke: var(--bad);
 }
-.schema [data-teil].is-falsch :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-kanal):not(.s-leitung):not(.s-kuehl) {
+.schema [data-teil].is-falsch :is(rect, circle, ellipse, path, polygon):not(.hit):not(.s-linie):not(.s-kanal):not(.s-leitung):not(.s-kuehl):not(.s-kraftstoff) {
   fill: var(--bad-bg);
 }
 /* Beschriftungen: nur bei Info-Karten und nach dem Prüfen sichtbar */

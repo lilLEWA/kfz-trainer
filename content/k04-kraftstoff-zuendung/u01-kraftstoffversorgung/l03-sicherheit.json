@@ -1,0 +1,106 @@
+{
+  "titel": "Sicher mit Kraftstoff umgehen",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Benzin ist leicht entzündlich",
+      "text": "Benzindämpfe entzünden sich schon durch einen kleinen Funken. Sie sind schwerer als Luft und sammeln sich am Boden.\n\n• Beim Tanken den **Motor abstellen**, nicht rauchen.\n• Kraftstoff nur in **zugelassenen Kanistern** transportieren.\n• Riecht es im Auto oder unter dem Auto deutlich nach Kraftstoff, kann irgendwo etwas undicht sein.",
+      "sicherheitshinweis": "Deutlicher Kraftstoffgeruch oder tropfender Kraftstoff: nicht fahren, Zündquellen fernhalten, Werkstatt bzw. Pannenhilfe rufen."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a1",
+      "frage": "Bring die Schritte beim Tanken in eine sinnvolle Reihenfolge.",
+      "schritte": [
+        "Motor abstellen",
+        "Tankdeckel öffnen",
+        "Richtige Sorte an der Zapfpistole prüfen",
+        "Tanken",
+        "Tankdeckel fest verschließen"
+      ],
+      "erklaerung": "Der wichtigste Schritt gegen teure Fehler ist der Blick auf die Zapfpistole. Falsch tanken passiert schneller, als man denkt."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a2",
+      "szenario": "Nach dem Tanken riecht es stark nach Benzin. Unter dem Auto, in Höhe des Tanks, tropft es.",
+      "frage": "Was tust du?",
+      "optionen": [
+        "Nicht fahren, Zündquellen fern, Hilfe rufen",
+        "Zügig losfahren, der Fahrtwind trocknet das",
+        "Die Stelle mit einem Feuerzeug genauer ansehen",
+        "Abwarten, bis es von selbst aufhört zu tropfen"
+      ],
+      "richtig": "Nicht fahren, Zündquellen fern, Hilfe rufen",
+      "erklaerung": "Auslaufender Kraftstoff ist eine Brandgefahr. Ursachen können ein undichter Einfüllstutzen, eine Leitung oder der Tank sein. Das gehört sofort in Fachhände.",
+      "sicherheitshinweis": "Kein offenes Feuer, nicht rauchen, keine Funken."
+    },
+    {
+      "typ": "info",
+      "titel": "Diesel-Einspritzung: enormer Druck",
+      "text": "Moderne Diesel arbeiten mit **Common-Rail**-Einspritzung. Dort steht der Kraftstoff unter einem Druck von **über 2000 bar**. Das ist ein Vielfaches des Reifendrucks.\n\nEin Strahl aus einer undichten Hochdruckleitung kann die Haut durchdringen und schwere Verletzungen verursachen. Auch Benzin-Direkteinspritzer arbeiten mit hohem Druck.",
+      "sicherheitshinweis": "Leitungen der Einspritzanlage niemals bei laufendem Motor lösen oder anfassen. Arbeiten daran sind Sache der Werkstatt."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a3",
+      "aussage": "Die Leitungen einer Common-Rail-Einspritzung darf man bei laufendem Motor kurz lösen, um zu sehen, ob Kraftstoff kommt.",
+      "richtig": false,
+      "erklaerung": "Bei über 2000 bar kann der austretende Strahl in die Haut eindringen. Solche Verletzungen sind gefährlich und brauchen sofort ärztliche Hilfe.",
+      "sicherheitshinweis": "Hochdruck-Kraftstoffleitungen nie selbst öffnen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a4",
+      "aussage": "Beim Tanken sollte der Motor abgestellt sein.",
+      "richtig": true,
+      "erklaerung": "Ein laufender Motor mit heißen Teilen und elektrischen Funken in der Nähe von Benzindämpfen ist ein unnötiges Risiko. An Tankstellen ist das Abstellen auch vorgeschrieben."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Warum nur zugelassene Kanister für Kraftstoff?",
+      "optionen": [
+        "Sie sind dicht, stabil und für Kraftstoff geeignet.",
+        "Weil Kraftstoff in Kanistern sonst schneller altert.",
+        "Weil man sonst an der Tankstelle nicht zahlen darf.",
+        "Damit der Kraftstoff im Kanister nicht gefriert."
+      ],
+      "richtig": "Sie sind dicht, stabil und für Kraftstoff geeignet.",
+      "erklaerung": "Getränkeflaschen oder ungeeignete Behälter können undicht werden oder sich auflösen. Dämpfe im Innenraum sind gefährlich."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a6",
+      "text": "Benzindämpfe sind {{schwerer}} als Luft und können schon durch einen kleinen {{Funken}} entzündet werden.",
+      "ablenker": ["leichter", "Luftzug"],
+      "erklaerung": "Deshalb sammeln sie sich in Gruben und am Boden. Dort sind sie besonders gefährlich."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a7",
+      "frage": "Welche Regel gilt?",
+      "paare": [
+        { "links": "Tanken", "rechts": "Motor aus, nicht rauchen" },
+        { "links": "Transport", "rechts": "nur zugelassene Kanister" },
+        { "links": "Kraftstoffgeruch", "rechts": "Ursache prüfen lassen" },
+        { "links": "Hochdruckleitung", "rechts": "nie selbst öffnen" }
+      ],
+      "erklaerung": "Mit Kraftstoff gilt: lieber einmal zu vorsichtig als einmal zu wenig."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a8",
+      "frage": "Im Innenraum riecht es seit einigen Tagen deutlich nach Kraftstoff. Was ist sinnvoll?",
+      "optionen": [
+        "Bald in der Werkstatt nach einem Leck suchen lassen",
+        "Ein Duftbäumchen aufhängen, dann ist es weg",
+        "Ignorieren, das ist bei älteren Autos normal",
+        "Fenster zu, damit der Geruch nicht stärker wird"
+      ],
+      "richtig": "Bald in der Werkstatt nach einem Leck suchen lassen",
+      "erklaerung": "Kraftstoffgeruch kann von einer Undichtigkeit an Leitungen, Tank oder Einspritzanlage kommen. Das ist eine Brand- und Gesundheitsgefahr. Bei starkem Geruch oder Tropfen gar nicht mehr fahren."
+    }
+  ]
+}

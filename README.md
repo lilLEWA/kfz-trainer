@@ -17,8 +17,9 @@ Kein Login, keine Werbung, kein Server – der Fortschritt bleibt auf deinem Ger
 Bauteil antippen, Bauteil benennen (beide auf SVG-Schemazeichnungen) und Diagnose-Szenarien.
 Dazu: Wiederholungsmodus nach dem Leitner-System, Statistikseite und Sicherung des Fortschritts als Datei.
 
-Inhalt: Kapitel 1 „Grundlagen“, Kapitel 2 „Motor“ und Kapitel 3 „Schmierung & Kühlung“ (je 3 Units):
-27 Lektionen und 9 Abschlusstests mit insgesamt 423 Aufgaben bzw. Karten, alle noch „ungeprüft“.
+Inhalt: Kapitel 1 „Grundlagen“, 2 „Motor“, 3 „Schmierung & Kühlung“ und 4 „Kraftstoff, Einspritzung &
+Zündung“ (je 3 Units): 36 Lektionen und 12 Abschlusstests mit insgesamt 547 Aufgaben bzw. Karten,
+alle noch „ungeprüft“.
 
 | Phase | Inhalt | Status |
 |---|---|---|
@@ -26,7 +27,7 @@ Inhalt: Kapitel 1 „Grundlagen“, Kapitel 2 „Motor“ und Kapitel 3 „Schmi
 | 2 | Bild-Aufgaben (SVG), Diagnose-Szenarien, Elektrik-Grundlagen, Kapitel 2 Motor | ✅ |
 | 3 | Wiederholungsmodus (Leitner), Statistik, Export/Import | ✅ |
 | 4 | PWA/Offline, iPhone-Installation, Feinschliff, Töne | ✅ |
-| 5 | Weitere Kapitel, einzeln zur Prüfung | 🔄 Kapitel 3 fertig |
+| 5 | Weitere Kapitel, einzeln zur Prüfung | 🔄 Kapitel 3 und 4 fertig |
 
 ## Starten
 

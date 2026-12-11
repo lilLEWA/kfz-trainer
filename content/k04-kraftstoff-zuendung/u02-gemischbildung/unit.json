@@ -1,0 +1,11 @@
+{
+  "titel": "Gemischbildung & Einspritzung",
+  "beschreibung": "Das richtige Verhältnis von Luft und Kraftstoff, Lambdasonde, Saugrohr- und Direkteinspritzung, Sensoren und Steuergerät, Common-Rail und Turbolader.",
+  "quellen": "Grundlagenwissen zur Gemischbildung (Luftverhältnis Lambda, stöchiometrisches Verhältnis ca. 14,7 : 1 bei Benzin), zu Einspritzsystemen und zur Aufladung, wie es in Ausbildungs-Fachbüchern (z. B. „Fachkunde Kraftfahrzeugtechnik“) behandelt wird. Erstellt aus dem Trainingswissen der KI (Claude). Die Zeichnung „einspritzarten“ ist stark vereinfacht. Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "Zahlen: stöchiometrisches Verhältnis ca. 14,7 : 1 (Benzin), Common-Rail-Druck „über 2000 bar“.",
+    "Aussage, dass der Diesel seine Leistung vor allem über die eingespritzte Kraftstoffmenge regelt (moderne Diesel haben trotzdem oft eine Drosselklappe, z. B. für die Abgasrückführung).",
+    "Turbo-Pflegetipps (nicht kalt voll belasten, nach starker Belastung nicht sofort abstellen) – bei modernen Motoren teils weniger kritisch, Herstellerangaben beachten."
+  ],
+  "lektionen": ["l01-luft-und-kraftstoff", "l02-einspritzung-sensoren", "l03-diesel-turbo"]
+}
