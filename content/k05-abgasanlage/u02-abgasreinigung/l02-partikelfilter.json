@@ -1,0 +1,104 @@
+{
+  "titel": "Der Partikelfilter",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Ruß auffangen",
+      "bild": "diesel-abgas",
+      "text": "Der **Dieselpartikelfilter (DPF)** fängt Rußpartikel auf. Sein Inneres besteht aus feinen Kanälen, die abwechselnd verschlossen sind. Das Abgas muss durch die porösen Wände strömen, der Ruß bleibt hängen.\n\nVor dem DPF sitzt meist ein **Oxidationskatalysator**. Er wandelt CO und HC um und erzeugt Wärme, die dem Filter hilft.\n\nViele neuere Benzin-Direkteinspritzer haben ebenfalls einen Partikelfilter."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a1",
+      "bild": "diesel-abgas",
+      "frage": "Tippe auf den Dieselpartikelfilter.",
+      "richtig": "dpf",
+      "erklaerung": "Der DPF sitzt hinter dem Oxidationskatalysator und fängt den Ruß auf.",
+      "erklaerungen_falsch": {
+        "oxikat": "Das ist der Oxidationskatalysator. Er sitzt vor dem DPF und wandelt CO und HC um."
+      }
+    },
+    {
+      "typ": "info",
+      "titel": "Regeneration: den Filter freibrennen",
+      "text": "Mit der Zeit füllt sich der Filter mit Ruß. Er muss dann **regeneriert** werden: Bei etwa 550–600 °C verbrennt der Ruß zu CO₂.\n\nSolche Temperaturen erreicht das Abgas bei längerer, zügiger Fahrt, etwa auf Autobahn oder Landstraße. Reicht das nicht, hebt das Steuergerät die Abgastemperatur gezielt an (**aktive Regeneration**). Dazu braucht es einige Minuten gleichmäßiger Fahrt.\n\nÜbrig bleibt mit der Zeit nur nicht brennbare **Asche**.",
+      "hinweis_autor": "Temperaturbereich 550–600 °C ohne Zusätze; mit Additiv-Systemen niedriger."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a2",
+      "frage": "Was passiert bei der Regeneration des Partikelfilters?",
+      "optionen": [
+        "Der gesammelte Ruß wird verbrannt.",
+        "Der Filter wird mit Wasser ausgespült.",
+        "Der Filter wird automatisch ausgetauscht.",
+        "Der Ruß wird in den Tank zurückgeleitet."
+      ],
+      "richtig": "Der gesammelte Ruß wird verbrannt.",
+      "erklaerung": "Bei hoher Abgastemperatur verbrennt der Ruß zu CO₂. So bleibt der Filter durchlässig."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a3",
+      "aussage": "Ein Diesel, der fast nur kurze Strecken fährt, kann Probleme mit dem Partikelfilter bekommen.",
+      "richtig": true,
+      "erklaerung": "Bei Kurzstrecken wird das Abgas nicht heiß genug, und aktive Regenerationen werden oft abgebrochen. Der Filter füllt sich immer weiter."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a4",
+      "szenario": "Bei einem Diesel, der meist in der Stadt fährt, leuchtet die Partikelfilter-Warnleuchte.",
+      "befunde": ["Das Auto fährt noch normal, keine weiteren Warnleuchten."],
+      "frage": "Was ist meist der richtige erste Schritt?",
+      "optionen": [
+        "Betriebsanleitung lesen, oft hilft längere Fahrt",
+        "Den Partikelfilter sofort ausbauen lassen",
+        "Weiter Kurzstrecke fahren, das gibt sich",
+        "Den Motor sofort abstellen und abschleppen"
+      ],
+      "richtig": "Betriebsanleitung lesen, oft hilft längere Fahrt",
+      "erklaerung": "Viele Hersteller empfehlen dann eine Fahrt von einigen Minuten bei gleichmäßig höherer Geschwindigkeit, damit die Regeneration ablaufen kann. Geht die Leuchte danach nicht aus oder kommen weitere Warnungen dazu, in die Werkstatt.",
+      "hinweis_autor": "Genaue Empfehlung (Dauer, Geschwindigkeit, Gang) ist herstellerabhängig."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a5",
+      "frage": "Was gehört zusammen?",
+      "paare": [
+        { "links": "Oxidationskatalysator", "rechts": "wandelt CO und HC um" },
+        { "links": "Partikelfilter", "rechts": "fängt Ruß auf" },
+        { "links": "Regeneration", "rechts": "verbrennt den Ruß" },
+        { "links": "Asche", "rechts": "bleibt im Filter zurück" }
+      ],
+      "erklaerung": "Asche verbrennt nicht. Deshalb hat ein Partikelfilter eine begrenzte Lebensdauer. Auch das richtige, aschearme Motoröl hilft, siehe Freigaben."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a6",
+      "text": "Für die Regeneration braucht der Partikelfilter hohe {{Abgastemperaturen}}. Die erreicht man am ehesten bei längerer, {{gleichmäßiger}} Fahrt.",
+      "ablenker": ["Öltemperaturen", "stockender"],
+      "erklaerung": "Wer hauptsächlich Kurzstrecken fährt, sollte ab und zu eine längere Strecke einplanen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a7",
+      "frage": "Warum hat ein Partikelfilter trotz Regeneration nur eine begrenzte Lebensdauer?",
+      "optionen": [
+        "Nicht brennbare Asche sammelt sich darin.",
+        "Die Edelmetalle verdunsten mit der Zeit.",
+        "Der Filter schmilzt bei jeder Regeneration.",
+        "Ruß lässt sich gar nicht verbrennen."
+      ],
+      "richtig": "Nicht brennbare Asche sammelt sich darin.",
+      "erklaerung": "Die Asche stammt vor allem aus Zusätzen im Motoröl. Deshalb verlangen Diesel mit DPF oft ein Öl mit wenig Asche („Low SAPS“) – Freigabe beachten."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a8",
+      "aussage": "Auch viele neuere Benziner mit Direkteinspritzung haben einen Partikelfilter.",
+      "richtig": true,
+      "erklaerung": "Benzin-Direkteinspritzer erzeugen ebenfalls feine Partikel. Seit strengeren Abgasnormen haben viele von ihnen einen Ottopartikelfilter."
+    }
+  ]
+}

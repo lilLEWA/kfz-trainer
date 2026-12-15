@@ -1,0 +1,5 @@
+{
+  "titel": "Abgasanlage",
+  "beschreibung": "Wie die Abgasanlage aufgebaut ist, welche Schadstoffe entstehen und wie Katalysator, Partikelfilter und AdBlue sie verringern – plus typische Geräusche, Gerüche und die Abgasuntersuchung.",
+  "units": ["u01-aufbau", "u02-abgasreinigung", "u03-praxis"]
+}

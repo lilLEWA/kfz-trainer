@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190">
+  <!-- Abgasanlage eines Ottomotors, stark vereinfacht (Seitenansicht, Motor links, Heck rechts):
+       Krümmer → Lambdasonde vor Kat → Katalysator → Lambdasonde nach Kat → Mittelschalldämpfer
+       → Endschalldämpfer → Endrohr. Viele neuere Benziner haben zusätzlich einen Partikelfilter. -->
+
+  <!-- Motor (nicht antippbar) -->
+  <rect x="10" y="40" width="60" height="110" rx="6" />
+  <text x="40" y="100" text-anchor="middle" font-size="12">Motor</text>
+
+  <!-- Abgasrohr (nicht antippbar) -->
+  <line x1="118" y1="110" x2="412" y2="110" stroke-width="10" />
+
+  <!-- Krümmer -->
+  <g data-teil="kruemmer" data-name="Abgaskrümmer">
+    <rect class="hit" x="68" y="50" width="56" height="76" />
+    <path class="s-linie" d="M70,62 Q100,64 118,108" stroke-width="9" />
+    <path class="s-linie" d="M70,90 Q100,92 118,110" stroke-width="9" />
+    <path class="s-linie" d="M70,118 Q100,116 118,112" stroke-width="9" />
+  </g>
+
+  <!-- Lambdasonde vor dem Kat -->
+  <g data-teil="lambda-vor" data-name="Lambdasonde vor dem Katalysator">
+    <rect class="hit" x="124" y="74" width="24" height="36" />
+    <rect class="s-dunkel" x="131" y="80" width="10" height="26" rx="2" />
+  </g>
+
+  <!-- Katalysator -->
+  <g data-teil="kat" data-name="Katalysator">
+    <rect x="150" y="92" width="62" height="36" rx="10" />
+    <line x1="162" y1="96" x2="162" y2="124" stroke-width="1.5" />
+    <line x1="174" y1="96" x2="174" y2="124" stroke-width="1.5" />
+    <line x1="186" y1="96" x2="186" y2="124" stroke-width="1.5" />
+    <line x1="198" y1="96" x2="198" y2="124" stroke-width="1.5" />
+  </g>
+
+  <!-- Lambdasonde nach dem Kat -->
+  <g data-teil="lambda-nach" data-name="Lambdasonde nach dem Katalysator">
+    <rect class="hit" x="214" y="74" width="24" height="36" />
+    <rect class="s-dunkel" x="221" y="80" width="10" height="26" rx="2" />
+  </g>
+
+  <!-- Mittelschalldämpfer -->
+  <g data-teil="mittelschalldaempfer" data-name="Mittelschalldämpfer">
+    <rect x="252" y="97" width="54" height="26" rx="12" />
+  </g>
+
+  <!-- Endschalldämpfer -->
+  <g data-teil="endschalldaempfer" data-name="Endschalldämpfer">
+    <rect x="336" y="88" width="76" height="44" rx="16" />
+  </g>
+
+  <!-- Endrohr -->
+  <g data-teil="endrohr" data-name="Endrohr">
+    <rect class="hit" x="410" y="96" width="44" height="28" />
+    <line class="s-linie" x1="412" y1="110" x2="444" y2="110" stroke-width="10" />
+    <ellipse class="s-dunkel" cx="446" cy="110" rx="4" ry="7" />
+  </g>
+
+  <g class="beschriftung">
+    <text x="96" y="38" text-anchor="middle">Krümmer</text>
+    <text x="128" y="70">Lambdasonde (vor Kat)</text>
+    <text x="226" y="50" text-anchor="middle">Lambdasonde (nach Kat)</text>
+    <text x="181" y="148" text-anchor="middle">Katalysator</text>
+    <text x="279" y="142" text-anchor="middle">Mittel-</text>
+    <text x="279" y="157" text-anchor="middle">schalldämpfer</text>
+    <text x="374" y="152" text-anchor="middle">Endschall-</text>
+    <text x="374" y="167" text-anchor="middle">dämpfer</text>
+    <text x="456" y="86" text-anchor="end">Endrohr</text>
+  </g>
+</svg>

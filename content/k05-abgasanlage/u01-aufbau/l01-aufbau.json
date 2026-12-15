@@ -1,0 +1,109 @@
+{
+  "titel": "Vom Krümmer zum Endrohr",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Der Weg des Abgases",
+      "bild": "abgasanlage",
+      "text": "Der **Abgaskrümmer** sammelt das Abgas aus allen Zylindern. Danach folgt der **Katalysator**. Er wandelt Schadstoffe um. Vor und hinter ihm sitzt je eine **Lambdasonde**.\n\n**Schalldämpfer** machen das Abgas leiser. Am **Endrohr** verlässt es das Auto.\n\nDie Anlage hat drei Aufgaben: Schadstoffe verringern, Lärm dämpfen und die Abgase sicher hinter das Auto leiten."
+    },
+    {
+      "typ": "reihenfolge",
+      "id": "a1",
+      "frage": "Bring den Weg des Abgases in die richtige Reihenfolge.",
+      "schritte": ["Abgaskrümmer", "Katalysator", "Mittelschalldämpfer", "Endschalldämpfer", "Endrohr"],
+      "erklaerung": "Der Katalysator sitzt möglichst nah am Motor, weil er heiß sein muss, um zu arbeiten."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a2",
+      "bild": "abgasanlage",
+      "frage": "Tippe auf den Katalysator.",
+      "richtig": "kat",
+      "erklaerung": "Der Katalysator ist ein Gehäuse mit einem wabenförmigen Inneren. Dort werden Schadstoffe chemisch umgewandelt.",
+      "erklaerungen_falsch": {
+        "mittelschalldaempfer": "Das ist der Mittelschalldämpfer. Er macht das Abgas leiser, reinigt es aber nicht."
+      }
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a3",
+      "bild": "abgasanlage",
+      "frage": "Tippe auf das Bauteil, das das Abgas aus allen Zylindern sammelt.",
+      "richtig": "kruemmer",
+      "erklaerung": "Der Abgaskrümmer führt die Rohre der einzelnen Zylinder zu einem Rohr zusammen. Er wird sehr heiß."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a4",
+      "bild": "abgasanlage",
+      "markiert": "lambda-vor",
+      "optionen": [
+        "Lambdasonde vor dem Katalysator",
+        "Lambdasonde nach dem Katalysator",
+        "Abgaskrümmer",
+        "Endschalldämpfer"
+      ],
+      "richtig": "Lambdasonde vor dem Katalysator",
+      "erklaerung": "Die erste Lambdasonde misst den Restsauerstoff direkt hinter dem Motor. Mit ihrem Signal regelt das Steuergerät das Gemisch."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Warum sitzt der Katalysator möglichst nah am Motor?",
+      "optionen": [
+        "Er muss heiß sein, um zu arbeiten.",
+        "Dort ist im Auto am meisten Platz.",
+        "Damit er den Motor zusätzlich kühlt.",
+        "Damit man ihn beim Ölwechsel sieht."
+      ],
+      "richtig": "Er muss heiß sein, um zu arbeiten.",
+      "erklaerung": "Ein Katalysator beginnt erst bei einigen hundert Grad richtig zu wirken. Nah am Motor wird er nach dem Kaltstart schnell warm."
+    },
+    {
+      "typ": "info",
+      "titel": "Schalldämpfer und Hitze",
+      "bild": "abgasanlage",
+      "text": "Ohne Schalldämpfer wäre ein Motor ohrenbetäubend laut. Schalldämpfer bremsen die Druckwellen im Abgas durch Kammern, umgelenkte Rohre und Dämmstoff.\n\nDie ganze Anlage wird **sehr heiß**: Krümmer und Katalysator erreichen mehrere hundert Grad. **Hitzeschutzbleche** schützen den Unterboden. Wenn sie sich lockern, klappern sie.",
+      "sicherheitshinweis": "Nach der Fahrt nicht an Auspuff oder Katalysator fassen. Nicht über trockenem Gras oder Laub parken – Brandgefahr."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a6",
+      "aussage": "Ein Auto mit heißer Abgasanlage über trockenem Gras zu parken, kann einen Brand auslösen.",
+      "richtig": true,
+      "erklaerung": "Katalysator und Partikelfilter können so heiß werden, dass trockenes Gras oder Laub darunter Feuer fängt. Besonders im Sommer auf Wiesen-Parkplätzen aufpassen."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a7",
+      "frage": "Welches Bauteil hat welche Aufgabe?",
+      "paare": [
+        { "links": "Krümmer", "rechts": "sammelt das Abgas der Zylinder" },
+        { "links": "Katalysator", "rechts": "wandelt Schadstoffe um" },
+        { "links": "Schalldämpfer", "rechts": "macht das Abgas leiser" },
+        { "links": "Hitzeschutzblech", "rechts": "schützt den Unterboden" }
+      ],
+      "erklaerung": "Die Abgasanlage ist mehr als ein Rohr: Sie reinigt, dämpft und schützt."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a8",
+      "aussage": "Tropft nach dem Kaltstart etwas Wasser aus dem Endrohr, ist das meist normal.",
+      "richtig": true,
+      "erklaerung": "Bei der Verbrennung entsteht Wasserdampf. Im kalten Auspuff kondensiert er und tropft heraus. Sobald die Anlage warm ist, hört das auf."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a9",
+      "bild": "abgasanlage",
+      "frage": "Welche Lambdasonde überwacht, ob der Katalysator noch richtig arbeitet? Tippe darauf.",
+      "richtig": "lambda-nach",
+      "erklaerung": "Die zweite Sonde hinter dem Kat vergleicht: Arbeitet der Katalysator gut, schwankt ihr Signal kaum. Ein Fehler hier wird über die Motorkontrollleuchte gemeldet.",
+      "erklaerungen_falsch": {
+        "lambda-vor": "Die Sonde vor dem Kat regelt das Gemisch. Die Überwachung des Kats übernimmt die zweite Sonde dahinter."
+      }
+    }
+  ]
+}

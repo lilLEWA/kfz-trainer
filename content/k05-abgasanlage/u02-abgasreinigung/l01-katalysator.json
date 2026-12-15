@@ -1,0 +1,93 @@
+{
+  "titel": "Der Drei-Wege-Katalysator",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Drei Schadstoffe auf einmal",
+      "text": "Im Katalysator ist ein Keramik- oder Metallkörper mit tausenden feinen Kanälen. Er ist mit Edelmetallen wie Platin, Palladium und Rhodium beschichtet.\n\nDer **Drei-Wege-Katalysator** des Ottomotors wandelt drei Schadstoffe gleichzeitig um:\n• **CO** → CO₂\n• **HC** → CO₂ und Wasser\n• **NOx** → Stickstoff (N₂)\n\nDas klappt nur gut, wenn das Gemisch sehr genau bei **λ = 1** liegt."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a1",
+      "frage": "Wozu wandelt der Drei-Wege-Kat die Schadstoffe um?",
+      "paare": [
+        { "links": "CO", "rechts": "Kohlendioxid" },
+        { "links": "HC", "rechts": "Kohlendioxid und Wasser" },
+        { "links": "NOx", "rechts": "Stickstoff" }
+      ],
+      "erklaerung": "Daher der Name „Drei-Wege“: drei Schadstoffe, die gleichzeitig behandelt werden."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a2",
+      "frage": "Bei welchem Gemisch arbeitet der Drei-Wege-Katalysator am besten?",
+      "optionen": ["λ = 1", "deutlich fett", "deutlich mager", "Das ist egal"],
+      "richtig": "λ = 1",
+      "erklaerung": "Ist das Gemisch zu mager, fehlt die Umwandlung der Stickoxide. Ist es zu fett, bleiben CO und HC übrig. Deshalb regelt die Lambdasonde so genau."
+    },
+    {
+      "typ": "info",
+      "titel": "Zwei Lambdasonden",
+      "bild": "abgasanlage",
+      "text": "Die **Sonde vor dem Kat** misst den Restsauerstoff. Mit ihrem Signal hält das Steuergerät das Gemisch nah an λ = 1.\n\nDie **Sonde hinter dem Kat** überwacht den Katalysator: Ein guter Kat speichert Sauerstoff, und das Signal hinter ihm bleibt ruhig. Schwankt es genauso wie vorne, arbeitet der Kat nicht mehr richtig, und die Motorkontrollleuchte geht an."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a3",
+      "bild": "abgasanlage",
+      "frage": "Mit welcher Sonde regelt das Steuergerät das Gemisch? Tippe darauf.",
+      "richtig": "lambda-vor",
+      "erklaerung": "Die Sonde vor dem Kat ist die Regelsonde. Die zweite hinter dem Kat dient zur Überwachung."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a4",
+      "aussage": "Ein Katalysator wirkt erst richtig, wenn er einige hundert Grad heiß ist.",
+      "richtig": true,
+      "erklaerung": "Deshalb entsteht ein großer Teil der Schadstoffe in den ersten Minuten nach dem Kaltstart, bevor der Kat warm ist. Ein weiterer Grund, warum Kurzstrecken ungünstig sind."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Was kann einen Katalysator zerstören?",
+      "optionen": [
+        "Unverbrannter Kraftstoff durch Zündaussetzer",
+        "Regelmäßige Fahrten auf der Autobahn",
+        "Das Tanken von E10 bei geeigneten Autos",
+        "Ein frischer Ölwechsel nach Vorschrift"
+      ],
+      "richtig": "Unverbrannter Kraftstoff durch Zündaussetzer",
+      "erklaerung": "Der Kraftstoff verbrennt im heißen Kat und überhitzt ihn. Auch verbrennendes Öl oder Kühlmittel schaden ihm auf Dauer."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a6",
+      "text": "Die Lambdasonde {{vor}} dem Kat regelt das Gemisch, die Sonde {{hinter}} dem Kat überwacht ihn.",
+      "ablenker": ["über", "neben"],
+      "erklaerung": "Ein Fehler des Kats oder einer Sonde wird gespeichert und über die Motorkontrollleuchte gemeldet."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a7",
+      "szenario": "Die Motorkontrollleuchte leuchtet. Das Auto fährt sich ganz normal.",
+      "befunde": ["Der Fehlerspeicher meldet: „Katalysator – Wirkungsgrad unter Schwellwert“."],
+      "frage": "Was ist sinnvoll?",
+      "optionen": [
+        "Prüfen lassen: Kat, Sonde oder z. B. ein Leck?",
+        "Sofort einen neuen Katalysator kaufen",
+        "Die Kontrollleuchte abkleben",
+        "Nichts tun, das Auto fährt ja normal"
+      ],
+      "richtig": "Prüfen lassen: Kat, Sonde oder z. B. ein Leck?",
+      "erklaerung": "Der Eintrag kann vom verbrauchten Kat kommen. Er kann aber auch von einer fehlerhaften Lambdasonde oder einem Leck in der Abgasanlage stammen. Erst prüfen, dann tauschen: Ein Kat ist teuer."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a8",
+      "aussage": "Im Katalysator stecken Edelmetalle wie Platin, Palladium und Rhodium.",
+      "richtig": true,
+      "erklaerung": "Diese Metalle beschleunigen die chemischen Reaktionen, ohne sich dabei selbst zu verbrauchen. Deshalb sind Katalysatoren wertvoll."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "titel": "Abgasreinigung",
+  "beschreibung": "Drei-Wege-Katalysator und Lambdasonden, Partikelfilter mit Regeneration, AdBlue und SCR sowie Abgasrückführung.",
+  "quellen": "Grundlagenwissen zur Abgasnachbehandlung (Drei-Wege-Katalysator, Oxidationskatalysator, Partikelfilter, SCR mit Harnstofflösung nach ISO 22241 / „AdBlue“, Abgasrückführung), wie es in Ausbildungs-Fachbüchern (z. B. „Fachkunde Kraftfahrzeugtechnik“) und Ratgebern von Automobilclubs behandelt wird. Erstellt aus dem Trainingswissen der KI (Claude). Die Zeichnung „diesel-abgas“ ist stark vereinfacht; die Reihenfolge der Bauteile variiert je nach Hersteller. Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "Temperaturangaben (Katalysator wirkt ab „einigen hundert Grad“, Ruß verbrennt im DPF bei etwa 550–600 °C).",
+    "Was die Betriebsanleitung deines Diesels bei leuchtender DPF-Warnleuchte empfiehlt.",
+    "AdBlue: Harnstoffanteil 32,5 %, gefriert bei etwa −11 °C; dass der Motor bei leerem AdBlue-Tank nach dem Abstellen nicht mehr startet (mit Vorwarnung).",
+    "Reihenfolge Oxi-Kat → DPF → SCR in der Zeichnung (bei manchen Fahrzeugen anders angeordnet oder kombiniert)."
+  ],
+  "lektionen": ["l01-katalysator", "l02-partikelfilter", "l03-adblue-agr"]
+}

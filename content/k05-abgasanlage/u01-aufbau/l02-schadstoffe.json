@@ -1,0 +1,100 @@
+{
+  "titel": "Was aus dem Auspuff kommt",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Bei perfekter Verbrennung …",
+      "text": "… würde aus Kraftstoff und Luft nur **Kohlendioxid (CO₂)**, **Wasserdampf (H₂O)** und der Stickstoff der Luft entstehen.\n\nIn Wirklichkeit verbrennt nie alles vollständig. Deshalb entstehen auch **Schadstoffe**, die die Abgasreinigung verringern soll.\n\nCO₂ ist kein Giftstoff wie die anderen, aber ein Treibhausgas. Gegen CO₂ hilft nur: weniger Kraftstoff verbrauchen."
+    },
+    {
+      "typ": "info",
+      "titel": "Die wichtigsten Schadstoffe",
+      "text": "**Kohlenmonoxid (CO):** entsteht bei Sauerstoffmangel, unsichtbar, geruchlos und giftig.\n**Kohlenwasserstoffe (HC):** unverbrannte Reste des Kraftstoffs.\n**Stickoxide (NOx):** entstehen bei hohen Verbrennungstemperaturen, vor allem beim Diesel ein Thema.\n**Partikel (Ruß):** feine Teilchen, besonders bei Diesel und Benzin-Direkteinspritzern."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a1",
+      "frage": "Welcher Stoff passt zu welcher Beschreibung?",
+      "paare": [
+        { "links": "CO", "rechts": "giftig, geruchlos, Sauerstoffmangel" },
+        { "links": "HC", "rechts": "unverbrannter Kraftstoff" },
+        { "links": "NOx", "rechts": "entsteht bei großer Hitze" },
+        { "links": "Partikel", "rechts": "feiner Ruß" }
+      ],
+      "erklaerung": "Diese vier Stoffe begrenzen die Abgasnormen (Euro 1 bis Euro 6 und folgende)."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a2",
+      "frage": "Was entsteht bei einer vollständigen Verbrennung hauptsächlich?",
+      "optionen": [
+        "Kohlendioxid und Wasserdampf",
+        "Kohlenmonoxid und Ruß",
+        "Stickoxide und Wasserstoff",
+        "Öl und Kohlenwasserstoffe"
+      ],
+      "richtig": "Kohlendioxid und Wasserdampf",
+      "erklaerung": "Der Kohlenstoff im Kraftstoff wird zu CO₂, der Wasserstoff zu H₂O. Daher das Wasser, das nach dem Kaltstart aus dem Endrohr tropft."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a3",
+      "aussage": "Der Katalysator verringert den CO₂-Ausstoß deutlich.",
+      "richtig": false,
+      "erklaerung": "Der Katalysator macht aus giftigem CO sogar CO₂. Weniger CO₂ gibt es nur, wenn weniger Kraftstoff verbrannt wird."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a4",
+      "text": "Stickoxide entstehen vor allem bei hohen {{Temperaturen}} in der Verbrennung. Kohlenmonoxid entsteht bei {{Sauerstoffmangel}}.",
+      "ablenker": ["Drehzahlen", "Ölmangel"],
+      "erklaerung": "Bei großer Hitze verbindet sich der Stickstoff der Luft mit Sauerstoff. Fehlt dagegen Sauerstoff, bleibt der Kohlenstoff beim halbfertigen CO stehen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Warum ist Kohlenmonoxid so tückisch?",
+      "optionen": [
+        "Man kann es weder sehen noch riechen.",
+        "Es riecht stark nach faulen Eiern.",
+        "Es färbt den Rauch sichtbar schwarz.",
+        "Es reizt sofort stark die Augen."
+      ],
+      "richtig": "Man kann es weder sehen noch riechen.",
+      "erklaerung": "Deshalb merkt man eine Vergiftung oft erst, wenn es zu spät ist. Motor nie in geschlossenen Räumen laufen lassen.",
+      "sicherheitshinweis": "Riecht es im Innenraum nach Abgas, kann auch CO hereinkommen: Fenster auf und die Abgasanlage prüfen lassen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a6",
+      "aussage": "Partikel (Ruß) entstehen vor allem bei Dieselmotoren und bei Benzinern mit Direkteinspritzung.",
+      "richtig": true,
+      "erklaerung": "Deshalb haben Diesel seit Langem einen Partikelfilter, und viele neuere Benzin-Direkteinspritzer ebenfalls einen Ottopartikelfilter."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a7",
+      "frage": "Was hilft wirklich gegen den CO₂-Ausstoß?",
+      "optionen": [
+        "Weniger Kraftstoff verbrauchen",
+        "Einen größeren Katalysator einbauen",
+        "Einen neuen Partikelfilter einbauen",
+        "Öfter das Motoröl wechseln"
+      ],
+      "richtig": "Weniger Kraftstoff verbrauchen",
+      "erklaerung": "Jeder Liter Kraftstoff ergibt beim Verbrennen eine feste Menge CO₂. Spritsparend fahren, Reifendruck prüfen und unnötiges Gewicht vermeiden helfen."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a8",
+      "frage": "Schadstoff oder nicht?",
+      "paare": [
+        { "links": "Wasserdampf", "rechts": "harmlos" },
+        { "links": "Kohlendioxid", "rechts": "Treibhausgas" },
+        { "links": "Kohlenmonoxid", "rechts": "giftig" }
+      ],
+      "erklaerung": "CO₂ ist für Menschen in den üblichen Mengen nicht giftig, aber klimaschädlich. CO ist schon in kleinen Mengen lebensgefährlich."
+    }
+  ]
+}

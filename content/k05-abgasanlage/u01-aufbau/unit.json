@@ -1,0 +1,10 @@
+{
+  "titel": "Aufbau und Schadstoffe",
+  "beschreibung": "Vom Krümmer bis zum Endrohr – und was eigentlich aus dem Auspuff kommt.",
+  "quellen": "Grundlagenwissen zu Abgasanlage und Abgaszusammensetzung, wie es in Ausbildungs-Fachbüchern (z. B. „Fachkunde Kraftfahrzeugtechnik“) behandelt wird. Erstellt aus dem Trainingswissen der KI (Claude). Die Zeichnung „abgasanlage“ ist stark vereinfacht (Ottomotor); die Anordnung unterscheidet sich je nach Fahrzeug. Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "Bei deinem Auto: Gibt es einen Mittelschalldämpfer? Hat ein neuerer Benziner zusätzlich einen Partikelfilter?",
+    "Aussage, dass Wasser aus dem Endrohr nach dem Kaltstart normal ist."
+  ],
+  "lektionen": ["l01-aufbau", "l02-schadstoffe"]
+}

@@ -1,0 +1,12 @@
+{
+  "titel": "Praxis: Auspuff-Diagnose, AdBlue, AU",
+  "beschreibung": "Geräusche und Gerüche aus der Abgasanlage richtig deuten, AdBlue nachfüllen und was bei der Abgasuntersuchung passiert.",
+  "quellen": "Praxiswissen aus Betriebsanleitungen und Ratgebern von Automobilclubs und Prüforganisationen. Erstellt aus dem Trainingswissen der KI (Claude). Stand: Dezember 2026.",
+  "gegenpruefen": [
+    "HU/AU-Fristen: erstmals nach 3 Jahren, danach alle 2 Jahre (für Pkw) – aktuelle Regeln bei der Prüforganisation.",
+    "Was bei der Abgasuntersuchung bei deinem Auto genau geprüft wird (Diagnose über OBD und Messung am Endrohr).",
+    "AdBlue-Nachfüllen bei deinem Auto: wo der Einfüllstutzen sitzt und welche Mengen – Betriebsanleitung.",
+    "Deutung „Geruch nach faulen Eiern“ (Schwefelwasserstoff aus dem Kat)."
+  ],
+  "lektionen": ["l01-geraeusche-gerueche", "l02-adblue-au"]
+}

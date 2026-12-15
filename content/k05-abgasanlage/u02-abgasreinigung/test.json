@@ -1,0 +1,104 @@
+{
+  "titel": "Abschlusstest: Abgasreinigung",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "zuordnen",
+      "id": "t1",
+      "frage": "Wozu wandelt der Drei-Wege-Kat um?",
+      "paare": [
+        { "links": "CO", "rechts": "Kohlendioxid" },
+        { "links": "HC", "rechts": "Kohlendioxid und Wasser" },
+        { "links": "NOx", "rechts": "Stickstoff" }
+      ],
+      "erklaerung": "Das funktioniert nur, wenn das Gemisch sehr genau bei λ = 1 liegt."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t2",
+      "bild": "diesel-abgas",
+      "frage": "Tippe auf den AdBlue-Tank.",
+      "richtig": "adblue-tank",
+      "erklaerung": "AdBlue hat einen eigenen Tank, meist mit blauem Deckel."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "t3",
+      "bild": "diesel-abgas",
+      "markiert": "oxikat",
+      "optionen": ["Oxidationskatalysator", "SCR-Katalysator", "Dieselpartikelfilter (DPF)", "AdBlue-Dosierventil"],
+      "richtig": "Oxidationskatalysator",
+      "erklaerung": "Er sitzt als Erstes hinter dem Motor und wandelt CO und HC um."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t4",
+      "frage": "Warum hat ein Diesel keinen Drei-Wege-Kat wie der Benziner?",
+      "optionen": [
+        "Er arbeitet mit Luftüberschuss statt λ = 1.",
+        "Diesel-Abgas enthält gar keine Schadstoffe.",
+        "Der Katalysator wäre für Diesel zu klein.",
+        "Diesel-Abgase sind dafür nicht heiß genug."
+      ],
+      "richtig": "Er arbeitet mit Luftüberschuss statt λ = 1.",
+      "erklaerung": "Bei Luftüberschuss kann der Drei-Wege-Kat die Stickoxide nicht umwandeln. Dafür gibt es beim Diesel SCR und AGR."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t5",
+      "aussage": "Bei der Regeneration des Partikelfilters wird der gesammelte Ruß verbrannt.",
+      "richtig": true,
+      "erklaerung": "Dafür braucht es hohe Abgastemperaturen, am ehesten bei längerer, gleichmäßiger Fahrt."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t6",
+      "szenario": "Die Partikelfilter-Warnleuchte eines Diesels leuchtet, das Auto fährt fast nur Kurzstrecke.",
+      "frage": "Was ist meist der erste sinnvolle Schritt?",
+      "optionen": [
+        "Betriebsanleitung lesen, längere Fahrt einplanen",
+        "Den Filter mit dem Gartenschlauch ausspülen",
+        "AdBlue in den Dieseltank nachfüllen",
+        "Weiter nur Kurzstrecken fahren"
+      ],
+      "richtig": "Betriebsanleitung lesen, längere Fahrt einplanen",
+      "erklaerung": "Oft reicht eine Fahrt von einigen Minuten bei gleichmäßig höherer Geschwindigkeit, damit die Regeneration ablaufen kann. Geht die Leuchte nicht aus, in die Werkstatt."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "t7",
+      "text": "Die Abgasrückführung senkt die {{Verbrennungstemperatur}} und verringert so die {{Stickoxide}}.",
+      "ablenker": ["Öltemperatur", "Partikel"],
+      "erklaerung": "Stickoxide entstehen vor allem bei großer Hitze."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t8",
+      "aussage": "AdBlue ist ein Zusatz, der in den Dieseltank gegeben wird.",
+      "richtig": false,
+      "erklaerung": "AdBlue gehört ausschließlich in den eigenen AdBlue-Tank. Im Dieseltank kann es die Einspritzanlage beschädigen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t9",
+      "frage": "Was meldet die zweite Lambdasonde hinter dem Kat?",
+      "optionen": [
+        "Ob der Katalysator noch richtig arbeitet",
+        "Wie viel AdBlue noch im Tank ist",
+        "Wie hoch der Öldruck im Motor ist",
+        "Ob der Partikelfilter voll ist"
+      ],
+      "richtig": "Ob der Katalysator noch richtig arbeitet",
+      "erklaerung": "Ein guter Kat speichert Sauerstoff. Das Signal hinter ihm bleibt dann ruhig."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t10",
+      "bild": "diesel-abgas",
+      "frage": "Tippe auf das Bauteil, das den Ruß auffängt.",
+      "richtig": "dpf",
+      "erklaerung": "Der Dieselpartikelfilter hält den Ruß in seinen porösen Wänden fest."
+    }
+  ]
+}

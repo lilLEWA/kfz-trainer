@@ -1,0 +1,116 @@
+{
+  "titel": "Abschlusstest: Praxis Abgasanlage",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "zuordnen",
+      "id": "t1",
+      "frage": "Was deutet worauf hin?",
+      "paare": [
+        { "links": "Dröhnen beim Gasgeben", "rechts": "Leck in der Anlage" },
+        { "links": "Klappern unterm Auto", "rechts": "loses Hitzeschutzblech" },
+        { "links": "Abgasgeruch innen", "rechts": "CO-Gefahr" }
+      ],
+      "erklaerung": "Abgasgeruch im Innenraum ist das ernsteste dieser Symptome: Fenster auf und bald prüfen lassen."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t2",
+      "szenario": "Während der Fahrt bekommst du Kopfschmerzen, und es riecht nach Abgas.",
+      "frage": "Was tust du?",
+      "optionen": [
+        "Anhalten, aussteigen, frische Luft",
+        "Lüftung auf Umluft stellen",
+        "Schneller fahren, damit der Wind hilft",
+        "Ein Kopfschmerzmittel nehmen und weiterfahren"
+      ],
+      "richtig": "Anhalten, aussteigen, frische Luft",
+      "erklaerung": "Kopfschmerzen bei Abgasgeruch können ein Zeichen einer Kohlenmonoxid-Vergiftung sein. Die Abgasanlage muss geprüft werden, bevor du weiterfährst.",
+      "sicherheitshinweis": "Bei Übelkeit, Schwindel oder Benommenheit ärztliche Hilfe holen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t3",
+      "aussage": "Läuft der AdBlue-Tank leer, startet der Motor nach dem Abstellen nicht mehr.",
+      "richtig": true,
+      "erklaerung": "Das Auto warnt lange vorher. Rechtzeitig normgerechtes AdBlue nachfüllen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t4",
+      "frage": "Was ist bei verschüttetem AdBlue richtig?",
+      "optionen": [
+        "Mit Wasser abwischen",
+        "Eintrocknen lassen, das schützt den Lack",
+        "Mit Benzin wegputzen",
+        "Mit Motoröl neutralisieren"
+      ],
+      "richtig": "Mit Wasser abwischen",
+      "erklaerung": "AdBlue ist wasserlöslich. Eingetrocknet bildet es weiße Kristalle und kann Lack und Metall angreifen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t5",
+      "frage": "Wie oft ist die HU mit Abgasuntersuchung bei einem älteren Pkw fällig?",
+      "optionen": ["Alle 2 Jahre", "Jedes Jahr", "Alle 4 Jahre", "Nur nach Unfällen"],
+      "richtig": "Alle 2 Jahre",
+      "erklaerung": "Bei Neuwagen erstmals nach 3 Jahren, danach alle 2 Jahre."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t6",
+      "szenario": "Nach früheren Zündaussetzern verliert ein Benziner zunehmend Leistung, und es riecht nach faulen Eiern.",
+      "frage": "Was ist ein naheliegender Verdacht?",
+      "optionen": [
+        "Ein beschädigter Katalysator",
+        "Zu viel Kühlmittel",
+        "Ein loser Tankdeckel",
+        "Neue Bremsbeläge"
+      ],
+      "richtig": "Ein beschädigter Katalysator",
+      "erklaerung": "Unverbrannter Kraftstoff kann den Kat überhitzen, bis er schmilzt und den Abgasweg verstopft."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t7",
+      "aussage": "Bei der Abgasuntersuchung wird auch der Fehlerspeicher über die Fahrzeugdiagnose (OBD) ausgelesen.",
+      "richtig": true,
+      "erklaerung": "Dazu kommt eine Messung am Endrohr. Eine leuchtende Motorkontrollleuchte ist in der Regel ein Mangel."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "t8",
+      "text": "Ein metallisches Klappern unter dem Auto stammt oft von einem losen {{Hitzeschutzblech}}. Lautes Dröhnen deutet eher auf ein {{Leck}} hin.",
+      "ablenker": ["Lenkrad", "Kühlmittel"],
+      "erklaerung": "Beides sollte repariert werden – ein Leck zügig, weil Abgas an der falschen Stelle austreten kann."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t9",
+      "frage": "Warum lässt man die Abgasanlage vor dem Anfassen abkühlen?",
+      "optionen": [
+        "Sie wird mehrere hundert Grad heiß.",
+        "Weil sie sonst ihre Farbe verändert.",
+        "Weil sie unter Hochspannung steht.",
+        "Damit die Lambdasonden nicht brechen."
+      ],
+      "richtig": "Sie wird mehrere hundert Grad heiß.",
+      "erklaerung": "Krümmer, Kat und Partikelfilter bleiben lange nach dem Abstellen sehr heiß."
+    },
+    {
+      "typ": "diagnose",
+      "id": "t10",
+      "szenario": "Die Motorkontrollleuchte leuchtet, und bald ist HU/AU.",
+      "frage": "Was ist sinnvoll?",
+      "optionen": [
+        "Fehler vorher auslesen und beheben lassen",
+        "Kurz vorher die Batterie für eine Stunde abklemmen",
+        "Die Leuchte vor der Prüfung mit Klebeband abdecken",
+        "Nichts tun und hoffen, dass es niemand bemerkt"
+      ],
+      "richtig": "Fehler vorher auslesen und beheben lassen",
+      "erklaerung": "Verstecken funktioniert nicht: Gelöschte Speicher fallen als „nicht bereit“ auf."
+    }
+  ]
+}

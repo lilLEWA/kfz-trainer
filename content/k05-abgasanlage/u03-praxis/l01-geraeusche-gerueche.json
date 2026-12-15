@@ -1,0 +1,117 @@
+{
+  "titel": "Geräusche und Gerüche deuten",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Was die Abgasanlage verrät",
+      "text": "**Lautes Dröhnen oder Brummen**, besonders beim Gasgeben: ein Loch oder eine undichte Verbindung.\n**Klappern oder Scheppern** unterm Auto: oft ein loses Hitzeschutzblech oder eine abgerissene Halterung.\n**Abgasgeruch im Innenraum:** Leck an der Anlage – gefährlich wegen Kohlenmonoxid.\n**Geruch nach faulen Eiern:** Schwefelwasserstoff aus dem Kat, z. B. bei zu fettem Gemisch.",
+      "sicherheitshinweis": "Abgasgeruch im Innenraum: Fenster öffnen und die Abgasanlage bald prüfen lassen. Kohlenmonoxid ist unsichtbar und geruchlos."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a1",
+      "szenario": "Seit gestern ist das Auto beim Gasgeben deutlich lauter, es brummt und dröhnt von unten.",
+      "frage": "Was ist am wahrscheinlichsten?",
+      "optionen": [
+        "Ein Loch oder Leck in der Abgasanlage",
+        "Ein verschlissener Zahnriemen",
+        "Zu wenig Scheibenwaschwasser",
+        "Eine leere Batterie"
+      ],
+      "richtig": "Ein Loch oder Leck in der Abgasanlage",
+      "erklaerung": "Durchgerostete Rohre oder Schalldämpfer und undichte Verbindungen lassen Abgas ungedämpft austreten. Bald reparieren lassen – auch weil Abgas an der falschen Stelle austreten kann."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a2",
+      "szenario": "Unterm Auto klappert es metallisch, vor allem bei bestimmten Drehzahlen und auf holpriger Straße.",
+      "befunde": ["Das Auto ist nicht lauter als sonst.", "Keine Warnleuchte."],
+      "frage": "Was ist ein typischer Verdacht?",
+      "optionen": [
+        "Ein loses Hitzeschutzblech",
+        "Ein defekter Katalysator",
+        "Zu wenig Motoröl",
+        "Ein Problem der Zündkerzen"
+      ],
+      "richtig": "Ein loses Hitzeschutzblech",
+      "erklaerung": "Hitzeschutzbleche sind oft nur dünn befestigt. Rostet eine Halterung durch, klappern sie. Das ist meist harmlos und günstig zu reparieren, sollte aber gemacht werden, bevor das Blech abfällt."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a3",
+      "szenario": "Im Innenraum riecht es während der Fahrt nach Abgas.",
+      "frage": "Was ist richtig?",
+      "optionen": [
+        "Fenster auf, bald die Anlage prüfen lassen",
+        "Lüftung auf Umluft und weiterfahren",
+        "Das ist bei älteren Autos völlig normal",
+        "Ein Duftbäumchen löst das Problem"
+      ],
+      "richtig": "Fenster auf, bald die Anlage prüfen lassen",
+      "erklaerung": "Wo Abgas zu riechen ist, kann auch geruchloses Kohlenmonoxid hereinkommen. Ursache kann ein Leck vorne an der Anlage oder eine undichte Karosserie sein.",
+      "sicherheitshinweis": "Bei Kopfschmerzen, Übelkeit oder Schwindel sofort anhalten und an die frische Luft."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a4",
+      "frage": "Was deutet worauf hin?",
+      "paare": [
+        { "links": "Dröhnen beim Gasgeben", "rechts": "Loch oder Leck" },
+        { "links": "Metallisches Klappern", "rechts": "loses Hitzeschutzblech" },
+        { "links": "Abgasgeruch innen", "rechts": "Leck – CO-Gefahr" },
+        { "links": "Geruch nach faulen Eiern", "rechts": "Schwefel aus dem Kat" }
+      ],
+      "erklaerung": "Ohren und Nase sind gute erste Diagnosewerkzeuge. Die genaue Ursache findet dann die Werkstatt."
+    },
+    {
+      "typ": "info",
+      "titel": "Leistungsverlust und Warnleuchten",
+      "text": "Ein **verstopfter Katalysator oder Partikelfilter** kann den Abgasweg blockieren. Der Motor bekommt dann schlecht Luft „heraus“ und verliert deutlich Leistung.\n\nFehler an Lambdasonden, Katalysator, AdBlue-System oder Partikelfilter zeigt das Auto meist über die **Motorkontrollleuchte** oder eigene Warnleuchten an. Der Fehlerspeicher hilft der Werkstatt."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a5",
+      "szenario": "Ein Benziner hat seit Wochen immer weniger Leistung, vor allem bergauf. Unter dem Auto riecht es nach der Fahrt heiß und nach faulen Eiern.",
+      "befunde": ["Die Motorkontrollleuchte leuchtet.", "Vor einiger Zeit hatte der Motor Zündaussetzer."],
+      "frage": "Welcher Verdacht liegt nahe?",
+      "optionen": [
+        "Der Katalysator ist beschädigt",
+        "Der Kühlmittelstand ist zu hoch",
+        "Die Reifen haben zu viel Luft",
+        "Die Batterie ist zu schwach"
+      ],
+      "richtig": "Der Katalysator ist beschädigt",
+      "erklaerung": "Unverbrannter Kraftstoff durch Zündaussetzer kann den Kat überhitzen. Sein Inneres schmilzt teilweise und verstopft den Abgasweg. Werkstatt: Fehlerspeicher auslesen und den Abgasgegendruck prüfen lassen."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a6",
+      "aussage": "Ein leiser Geruch nach faulen Eiern bei einem ganz neuen Auto kann vorkommen und ist nicht automatisch ein Defekt.",
+      "richtig": true,
+      "erklaerung": "Bei neuen Katalysatoren oder kurzzeitig fettem Gemisch kann etwas Schwefelwasserstoff entstehen. Bleibt der Geruch stark und dauerhaft oder kommen Warnleuchten dazu, sollte die Werkstatt nachsehen.",
+      "hinweis_autor": "Verbreitete Erklärung; hängt auch vom Schwefelgehalt des Kraftstoffs ab."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a7",
+      "frage": "Warum solltest du nicht selbst an der Abgasanlage herumdrücken, kurz nachdem du gefahren bist?",
+      "optionen": [
+        "Die Teile sind mehrere hundert Grad heiß.",
+        "Die Anlage steht dann unter Hochspannung.",
+        "Dann tritt AdBlue unter hohem Druck aus.",
+        "Weil sich die Lambdasonden sonst verstellen."
+      ],
+      "richtig": "Die Teile sind mehrere hundert Grad heiß.",
+      "erklaerung": "Krümmer, Kat und Partikelfilter bleiben lange nach dem Abstellen sehr heiß. Verbrennungsgefahr. Erst abkühlen lassen.",
+      "sicherheitshinweis": "Für einen Blick unter das Auto gelten die Regeln zum sicheren Anheben."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a8",
+      "text": "Ein zugesetzter Katalysator oder Partikelfilter führt zu deutlichem {{Leistungsverlust}}, weil das Abgas nicht mehr gut {{abfließen}} kann.",
+      "ablenker": ["Ölverlust", "einströmen"],
+      "erklaerung": "Der Motor muss gegen den Widerstand im Abgasweg arbeiten. Dadurch fehlt Leistung, und der Verbrauch steigt."
+    }
+  ]
+}

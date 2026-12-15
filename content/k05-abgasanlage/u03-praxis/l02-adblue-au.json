@@ -1,0 +1,113 @@
+{
+  "titel": "AdBlue nachfüllen und Abgasuntersuchung",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "AdBlue nachfüllen",
+      "text": "Ein Diesel mit SCR verbraucht AdBlue, grob einige Prozent der Dieselmenge. Das Auto meldet rechtzeitig, wenn nachgefüllt werden muss, oft mit einer Restreichweite.\n\n• Der Einfüllstutzen sitzt meist neben dem Dieselstutzen (blauer Deckel) oder im Kofferraum bzw. Motorraum – siehe Betriebsanleitung.\n• Nur **normgerechtes AdBlue** verwenden (ISO 22241), aus Kanister oder von der Zapfsäule.\n• AdBlue ist nicht giftig, kann aber Lack und manche Metalle angreifen und hinterlässt weiße Kristalle. Verschüttetes mit Wasser abwischen.",
+      "hinweis_autor": "Verbrauchsangabe „einige Prozent“ ist ein grober Richtwert."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a1",
+      "frage": "Woran erkennst du meist den Einfüllstutzen für AdBlue?",
+      "optionen": [
+        "Am blauen Deckel bzw. der Aufschrift AdBlue",
+        "Er ist immer im Motorraum unter dem Ölstab",
+        "Er ist derselbe wie der Diesel-Einfüllstutzen",
+        "Am roten Deckel mit Flammensymbol"
+      ],
+      "richtig": "Am blauen Deckel bzw. der Aufschrift AdBlue",
+      "erklaerung": "Wo genau er sitzt, steht in der Betriebsanleitung. Oft ist er neben dem Dieselstutzen unter der Tankklappe."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a2",
+      "aussage": "Verschüttetes AdBlue sollte man mit Wasser abwischen.",
+      "richtig": true,
+      "erklaerung": "AdBlue trocknet zu weißen Kristallen ein und kann Lack und manche Metalle angreifen. Mit Wasser lässt es sich leicht entfernen."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a3",
+      "szenario": "Im Display steht: „AdBlue nachfüllen – Motorstart in 800 km nicht mehr möglich“.",
+      "frage": "Was tust du?",
+      "optionen": [
+        "Bald normgerechtes AdBlue nachfüllen",
+        "Ignorieren, der Diesel reicht ja noch",
+        "Wasser in den AdBlue-Tank füllen",
+        "AdBlue in den Dieseltank füllen"
+      ],
+      "richtig": "Bald normgerechtes AdBlue nachfüllen",
+      "erklaerung": "Läuft der AdBlue-Tank leer, lässt sich der Motor nach dem Abstellen nicht mehr starten. Nachfüllen ist einfach: Kanister an der Tankstelle oder Zapfsäule für Pkw.",
+      "erklaerungen_falsch": {
+        "Wasser in den AdBlue-Tank füllen": "Wasser verdünnt die Lösung. Das System erkennt die falsche Qualität und kann trotzdem den Start sperren. Außerdem kann es Schäden geben."
+      }
+    },
+    {
+      "typ": "info",
+      "titel": "Die Abgasuntersuchung (AU)",
+      "text": "Die **Abgasuntersuchung** ist Teil der Hauptuntersuchung (HU, „TÜV“). Bei Pkw ist sie erstmals nach **3 Jahren** fällig, danach alle **2 Jahre**.\n\nGeprüft wird, ob die Abgasreinigung funktioniert: über die **Fahrzeugdiagnose (OBD)**, also gespeicherte Fehler und Messwerte, und mit einer **Messung am Endrohr**.\n\nEine leuchtende Motorkontrollleuchte führt in der Regel dazu, dass die Untersuchung nicht bestanden wird.",
+      "hinweis_autor": "Fristen und Prüfumfang können sich ändern – aktuelle Infos bei Prüforganisationen."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a4",
+      "frage": "Wann ist bei einem neuen Pkw die erste Hauptuntersuchung mit AU fällig?",
+      "optionen": ["Nach 3 Jahren", "Nach 1 Jahr", "Nach 5 Jahren", "Erst nach 100 000 km"],
+      "richtig": "Nach 3 Jahren",
+      "erklaerung": "Danach alle 2 Jahre. Der Termin steht auf der Prüfplakette am hinteren Kennzeichen."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a5",
+      "frage": "Was gehört zusammen?",
+      "paare": [
+        { "links": "AU", "rechts": "prüft die Abgasreinigung" },
+        { "links": "OBD", "rechts": "Fahrzeugdiagnose mit Fehlerspeicher" },
+        { "links": "Endrohrmessung", "rechts": "misst das Abgas direkt" },
+        { "links": "Prüfplakette", "rechts": "zeigt den nächsten Termin" }
+      ],
+      "erklaerung": "Mehr zur Fahrzeugdiagnose (OBD) und zu Fehlercodes kommt im Kapitel Diagnose."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a6",
+      "aussage": "Mit leuchtender Motorkontrollleuchte besteht man die Abgasuntersuchung in der Regel trotzdem.",
+      "richtig": false,
+      "erklaerung": "Eine leuchtende Motorkontrollleuchte ist in der Regel ein Mangel. Den Fehler vor der Untersuchung beheben lassen."
+    },
+    {
+      "typ": "diagnose",
+      "id": "a7",
+      "szenario": "In zwei Wochen ist HU/AU. Seit einigen Tagen leuchtet die Motorkontrollleuchte, das Auto fährt normal.",
+      "frage": "Was ist sinnvoll?",
+      "optionen": [
+        "Vorher Fehlerspeicher auslesen und beheben lassen",
+        "Kurz vor der Prüfung die Batterie abklemmen",
+        "Die Kontrollleuchte mit Klebeband abdecken",
+        "Nichts tun, die Prüfer übersehen das"
+      ],
+      "richtig": "Vorher Fehlerspeicher auslesen und beheben lassen",
+      "erklaerung": "Den Fehler zu verstecken bringt nichts: Die Prüfer lesen den Fehlerspeicher und die Bereitschaft der Diagnosesysteme aus. Nach dem Batterie-Abklemmen meldet das Auto oft „nicht bereit“, und auch das fällt auf.",
+      "erklaerungen_falsch": {
+        "Kurz vor der Prüfung die Batterie abklemmen": "Damit werden auch die Prüfbereitschafts-Daten gelöscht. Das System meldet „nicht bereit“, und die AU kann so nicht bestanden werden."
+      },
+      "hinweis_autor": "Readiness-Code / Prüfbereitschaft: bitte gegenprüfen, wie streng das aktuell gehandhabt wird."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a8",
+      "frage": "Welches AdBlue darfst du verwenden?",
+      "optionen": [
+        "Normgerechtes AdBlue (ISO 22241)",
+        "Jede Harnstofflösung aus dem Gartencenter",
+        "Destilliertes Wasser, das reicht auch",
+        "Scheibenreiniger mit blauer Farbe"
+      ],
+      "richtig": "Normgerechtes AdBlue (ISO 22241)",
+      "erklaerung": "Das SCR-System ist empfindlich: Schon geringe Verunreinigungen können den Katalysator oder das Dosiersystem schädigen. Deshalb nur normgerechtes AdBlue."
+    }
+  ]
+}

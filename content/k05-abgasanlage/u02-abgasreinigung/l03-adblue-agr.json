@@ -1,0 +1,95 @@
+{
+  "titel": "AdBlue und Abgasrückführung",
+  "status": "ungeprüft",
+  "aufgaben": [
+    {
+      "typ": "info",
+      "titel": "Stickoxide beim Diesel",
+      "bild": "diesel-abgas",
+      "text": "Weil der Diesel mit Luftüberschuss arbeitet, funktioniert der Drei-Wege-Kat bei ihm nicht. Gegen Stickoxide (NOx) nutzen moderne Diesel das **SCR-Verfahren**:\n\nEin **Dosierventil** spritzt **AdBlue** ins Abgas. Das ist eine Lösung aus Harnstoff und Wasser. Daraus entsteht Ammoniak, und im **SCR-Katalysator** werden die Stickoxide damit zu harmlosem Stickstoff und Wasser umgewandelt.\n\nAdBlue hat einen **eigenen Tank** mit meist blauem Deckel."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "a1",
+      "bild": "diesel-abgas",
+      "frage": "Wo wird AdBlue ins Abgas eingespritzt? Tippe darauf.",
+      "richtig": "dosierventil",
+      "erklaerung": "Das Dosierventil sitzt vor dem SCR-Katalysator. Das Steuergerät bestimmt, wie viel AdBlue eingespritzt wird."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "a2",
+      "bild": "diesel-abgas",
+      "markiert": "scr",
+      "optionen": ["SCR-Katalysator", "Oxidationskatalysator", "Dieselpartikelfilter (DPF)", "Schalldämpfer"],
+      "richtig": "SCR-Katalysator",
+      "erklaerung": "Im SCR-Katalysator reagieren die Stickoxide mit dem Ammoniak aus dem AdBlue zu Stickstoff und Wasser."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a3",
+      "frage": "Was ist AdBlue?",
+      "optionen": [
+        "Eine Lösung aus Harnstoff und Wasser",
+        "Ein Zusatz, der in den Diesel kommt",
+        "Ein besonders sauberer Dieselkraftstoff",
+        "Ein Kühlmittel für die Abgasanlage"
+      ],
+      "richtig": "Eine Lösung aus Harnstoff und Wasser",
+      "erklaerung": "AdBlue enthält 32,5 % Harnstoff in sehr reinem Wasser. Es ist ungiftig, aber kein Kraftstoff, und gehört nur in den AdBlue-Tank."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a4",
+      "aussage": "AdBlue kann man notfalls auch direkt in den Dieseltank füllen.",
+      "richtig": false,
+      "erklaerung": "AdBlue im Dieseltank kann die Einspritzanlage schwer beschädigen. Nicht starten, Tank leeren lassen. AdBlue gehört nur in den eigenen Tank mit dem meist blauen Deckel.",
+      "sicherheitshinweis": "Versehentlich AdBlue in den Dieseltank gefüllt: Motor nicht starten, Pannenhilfe rufen."
+    },
+    {
+      "typ": "info",
+      "titel": "Abgasrückführung (AGR)",
+      "text": "Ein zweiter Weg gegen Stickoxide ist die **Abgasrückführung**. Ein Teil des Abgases wird wieder in den Ansaugtrakt geleitet. Das Abgas verbrennt nicht mehr, „verdünnt“ aber die Füllung und senkt so die Verbrennungstemperatur. Bei niedrigerer Temperatur entstehen weniger Stickoxide.\n\nNachteil: Ruß aus dem Abgas kann sich im AGR-Ventil und im Ansaugtrakt ablagern."
+    },
+    {
+      "typ": "auswahl",
+      "id": "a5",
+      "frage": "Wie verringert die Abgasrückführung die Stickoxide?",
+      "optionen": [
+        "Sie senkt die Verbrennungstemperatur.",
+        "Sie filtert Stickoxide aus dem Abgas.",
+        "Sie spritzt Harnstoff ins Abgas ein.",
+        "Sie erhöht die Menge an Sauerstoff."
+      ],
+      "richtig": "Sie senkt die Verbrennungstemperatur.",
+      "erklaerung": "Stickoxide entstehen vor allem bei großer Hitze. Weniger Hitze in der Verbrennung bedeutet weniger NOx."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "a6",
+      "frage": "Was gehört zusammen?",
+      "paare": [
+        { "links": "AdBlue", "rechts": "Harnstofflösung, eigener Tank" },
+        { "links": "SCR-Kat", "rechts": "NOx wird zu Stickstoff" },
+        { "links": "AGR", "rechts": "Abgas zurück in den Ansaugtrakt" },
+        { "links": "DPF", "rechts": "fängt Ruß auf" }
+      ],
+      "erklaerung": "Ein moderner Diesel nutzt meist mehrere dieser Systeme zusammen."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "a7",
+      "text": "Im SCR-Katalysator werden Stickoxide mit Hilfe von {{AdBlue}} zu {{Stickstoff}} und Wasser umgewandelt.",
+      "ablenker": ["Motoröl", "Kohlenmonoxid"],
+      "erklaerung": "Stickstoff ist der Hauptbestandteil unserer Luft und völlig harmlos."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "a8",
+      "aussage": "Ist der AdBlue-Tank leer, lässt sich der Motor nach dem Abstellen nicht mehr starten.",
+      "richtig": true,
+      "erklaerung": "Das schreiben die Abgasvorschriften so vor, damit niemand ohne Stickoxid-Reinigung fährt. Das Auto warnt lange vorher mit Meldungen und einer Restreichweite.",
+      "hinweis_autor": "Vorwarnung und genaues Verhalten sind herstellerabhängig."
+    }
+  ]
+}

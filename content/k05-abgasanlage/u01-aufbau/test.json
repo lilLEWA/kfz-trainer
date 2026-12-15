@@ -1,0 +1,97 @@
+{
+  "titel": "Abschlusstest: Aufbau und Schadstoffe",
+  "status": "ungeprüft",
+  "bestehensgrenze": 0.8,
+  "aufgaben": [
+    {
+      "typ": "reihenfolge",
+      "id": "t1",
+      "frage": "Bring den Weg des Abgases in die richtige Reihenfolge.",
+      "schritte": ["Abgaskrümmer", "Katalysator", "Endschalldämpfer", "Endrohr"],
+      "erklaerung": "Bei vielen Autos sitzt zwischen Kat und Endschalldämpfer noch ein Mittelschalldämpfer."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t2",
+      "bild": "abgasanlage",
+      "frage": "Tippe auf den Endschalldämpfer.",
+      "richtig": "endschalldaempfer",
+      "erklaerung": "Der Endschalldämpfer ist der größte Topf, kurz vor dem Endrohr."
+    },
+    {
+      "typ": "bild_benennen",
+      "id": "t3",
+      "bild": "abgasanlage",
+      "markiert": "kat",
+      "optionen": ["Katalysator", "Mittelschalldämpfer", "Abgaskrümmer", "Endrohr"],
+      "richtig": "Katalysator",
+      "erklaerung": "Er sitzt nah am Motor, zwischen den beiden Lambdasonden."
+    },
+    {
+      "typ": "zuordnen",
+      "id": "t4",
+      "frage": "Welcher Stoff passt?",
+      "paare": [
+        { "links": "CO", "rechts": "giftig und geruchlos" },
+        { "links": "NOx", "rechts": "entsteht bei großer Hitze" },
+        { "links": "CO₂", "rechts": "Treibhausgas" }
+      ],
+      "erklaerung": "Gegen CO, HC, NOx und Partikel hilft die Abgasreinigung. Gegen CO₂ hilft nur weniger Verbrauch."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t5",
+      "aussage": "Der Katalysator arbeitet schon direkt nach dem Kaltstart mit voller Wirkung.",
+      "richtig": false,
+      "erklaerung": "Er braucht einige hundert Grad. Deshalb sitzt er nah am Motor, damit er schnell warm wird."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t6",
+      "frage": "Wozu dient die Lambdasonde hinter dem Katalysator?",
+      "optionen": [
+        "Sie überwacht, ob der Kat richtig arbeitet.",
+        "Sie spritzt zusätzlichen Kraftstoff ein.",
+        "Sie dämpft die Geräusche des Abgases.",
+        "Sie kühlt den Katalysator bei Volllast."
+      ],
+      "richtig": "Sie überwacht, ob der Kat richtig arbeitet.",
+      "erklaerung": "Die erste Sonde regelt das Gemisch, die zweite überwacht den Katalysator."
+    },
+    {
+      "typ": "richtig_falsch",
+      "id": "t7",
+      "aussage": "Etwas Wasser aus dem Endrohr nach dem Kaltstart ist meist normal.",
+      "richtig": true,
+      "erklaerung": "Das ist kondensierter Wasserdampf aus der Verbrennung."
+    },
+    {
+      "typ": "lueckentext",
+      "id": "t8",
+      "text": "Bei vollständiger Verbrennung entstehen vor allem {{Kohlendioxid}} und {{Wasserdampf}}.",
+      "ablenker": ["Kohlenmonoxid", "Stickoxide"],
+      "erklaerung": "Die Schadstoffe entstehen, weil die Verbrennung in der Praxis nie ganz vollständig ist."
+    },
+    {
+      "typ": "auswahl",
+      "id": "t9",
+      "frage": "Warum sollte man nicht über trockenem Gras parken?",
+      "optionen": [
+        "Die heiße Abgasanlage kann es entzünden.",
+        "Das Gras verstopft sonst den Auspuff.",
+        "Gras beschädigt die Lambdasonden.",
+        "Die Reifen sinken dort zu tief ein."
+      ],
+      "richtig": "Die heiße Abgasanlage kann es entzünden.",
+      "erklaerung": "Katalysator und Partikelfilter werden mehrere hundert Grad heiß."
+    },
+    {
+      "typ": "bild_antippen",
+      "id": "t10",
+      "bild": "abgasanlage",
+      "frage": "Tippe auf den Abgaskrümmer.",
+      "richtig": "kruemmer",
+      "erklaerung": "Er sammelt das Abgas aller Zylinder direkt am Motor."
+    }
+  ]
+}
